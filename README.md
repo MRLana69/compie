@@ -7,7 +7,7 @@ Este repositório contém somente o servidor Node.js de sinalização WebRTC par
 Use a raiz deste repositório, sem Root Directory adicional:
 
 ```text
-Build Command: npm ci
+Build Command: npm install --omit=dev
 Start Command: npm start
 Healthcheck Path: /healthz
 MAX_GUESTS=9
