@@ -2,7 +2,7 @@ namespace SYBO.Components.Utilities
 {
 	public class EnvironmentUtility
 	{
-		public const ActiveTargetPlatform ActiveTargetPlatform = ActiveTargetPlatform.Android;
+		public const ActiveTargetPlatform ActiveTargetPlatform = global::SYBO.Components.Utilities.ActiveTargetPlatform.Android;
 
 		public const string ActiveTargetPlatformString = "android";
 

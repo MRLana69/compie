@@ -12,20 +12,10 @@ namespace SYBO.Components.Utilities
 
 		public ICollection<TValue> Values => null;
 
-		// C# has no syntax for parameterized property 'Item'.
-		public TValue get_Item(TKey key)
+		public TValue this[TKey key]
 		{
-			return default;
-		}
-
-		// C# has no syntax for parameterized property 'System.Collections.Generic.IDictionary<TKey,TValue>.Item'.
-		TValue IDictionary<TKey, TValue>.get_Item(TKey key)
-		{
-			return default;
-		}
-
-		void IDictionary<TKey, TValue>.set_Item(TKey key, TValue value)
-		{
+			get => default;
+			set => throw ReadOnlyException();
 		}
 
 		public int Count => 0;
@@ -90,7 +80,7 @@ namespace SYBO.Components.Utilities
 
 		private static Exception ReadOnlyException()
 		{
-			return null;
+			return new NotSupportedException("This dictionary is read-only.");
 		}
 	}
 }

@@ -10,14 +10,10 @@ namespace SYBO.Components.Pooling
 
 		public int Count => 0;
 
-		// C# has no syntax for parameterized property 'Item'.
-		public SpawnPool get_Item(string key)
+		public SpawnPool this[string key]
 		{
-			return null;
-		}
-
-		public void set_Item(string key, SpawnPool value)
-		{
+			get => null;
+			set { }
 		}
 
 		public ICollection<string> Keys => null;
