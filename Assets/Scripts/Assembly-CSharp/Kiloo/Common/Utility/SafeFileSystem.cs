@@ -35,7 +35,7 @@ namespace Kiloo.Common.Utility
 		{
 			public override bool exists => false;
 
-			public FileSystemFile(SafeFileSystem fileSystem, string absolutePath)
+			public FileSystemFile(SafeFileSystem fileSystem, string absolutePath) : base(fileSystem, absolutePath)
 			{
 			}
 
@@ -105,7 +105,7 @@ namespace Kiloo.Common.Utility
 		{
 			public override bool exists => false;
 
-			public FileSystemDirectory(SafeFileSystem fileSystem, string absolutePath)
+			public FileSystemDirectory(SafeFileSystem fileSystem, string absolutePath) : base(fileSystem, absolutePath)
 			{
 			}
 
