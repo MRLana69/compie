@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: Bonnie_Default_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 1a621390f93fd9d4aaba59284c05deae, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 7907556b954cb944d9b5be260949456e, type: 2}
+    MainMesh: {fileID: 4300000, guid: b67531d0b8f85884c8b6ddeb1708194a, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 11400000, guid: e21aebec5bcc3f14eb45a7954aa3251f, type: 2}
+  _props: {fileID: 1709254077376921, guid: 77a4f7316ecfbd447ab955f5b57ae309, type: 2}
+  _animatorIndexParameter: 0
+  _idleAnimator: {fileID: 9100000, guid: ee11c16b74b3be148977c270414a8fad, type: 2}

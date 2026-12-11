@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e57b8846dc6d564715858142c4d0a9a0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _selectionParameter: RandomLaneChange
+  _animations:
+  - {fileID: 7400000, guid: b5196152fdf8a704899bc36d1406b3f4, type: 2}
+  - {fileID: 7400000, guid: faffae7ee4bed424aa32ae7968db3cef, type: 2}
+  - {fileID: 7400000, guid: a1540870c5f1d794e9e44ae044d35581, type: 2}
+  _state: LaneChangeRight
+  _onAnimationSelected:
+    m_PersistentCalls:
+      m_Calls: []
+  _defaultToFirst: 0

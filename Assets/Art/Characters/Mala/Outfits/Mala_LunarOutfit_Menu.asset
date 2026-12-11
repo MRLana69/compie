@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Mala_LunarOutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 1dc85bcfc7aae3c4da89c574f1dcc8de, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 14ac5e3ae2e5ea04b8aa38abeb529230, type: 2}
+    MainMesh: {fileID: 4300000, guid: e7cdef498e7b221479cc3548f1ad2891, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 11400000, guid: e5897243d7921b04ca0b944fe66f733a, type: 2}
+  _props: {fileID: 1709254077376921, guid: 766d4912f4efcdd4b868cb4a7788a28d, type: 2}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 3135be4b6e080f14da8d933af7b71794, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 2
+    _position: {x: 0.8, y: 0.2, z: 1}
+    _rotation: {x: 10, y: 0, z: 0}
+    _scale: {x: 0, y: 0, z: 0}
+    _useScale: 0
+  - _placement: 7
+    _position: {x: -0.26, y: -6.11, z: -3.02}
+    _rotation: {x: -0, y: 185, z: 0}
+    _scale: {x: 1.4, y: 1.4, z: 1.4}
+    _useScale: 1

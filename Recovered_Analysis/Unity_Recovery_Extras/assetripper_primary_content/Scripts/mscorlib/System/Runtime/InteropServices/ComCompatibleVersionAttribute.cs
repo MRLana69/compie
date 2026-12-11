@@ -1,0 +1,16 @@
+namespace System.Runtime.InteropServices;
+
+public sealed class ComCompatibleVersionAttribute : Attribute
+{
+	internal int _major;
+
+	internal int _minor;
+
+	internal int _build;
+
+	internal int _revision;
+
+	public ComCompatibleVersionAttribute(int major, int minor, int build, int revision)
+	{
+	}
+}

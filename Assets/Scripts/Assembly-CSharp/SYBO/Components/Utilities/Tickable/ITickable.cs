@@ -4,6 +4,6 @@ namespace SYBO.Components.Utilities.Tickable
 	{
 		bool IsTickable { get; }
 
-		void OnTick(bool isApplicationFocused, bool isApplicationPaused, float deltaTime);
+		void OnTick(bool isApplicationFocused, bool isApplicationPaused, float deltaTime, float unscaledDeltaTime, float unscaledDeltaTimeWhilePlaying);
 	}
 }

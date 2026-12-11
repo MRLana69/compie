@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Akira_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 2502c6b07ea81fa4194dea3986c993a6, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 9407c6cff752d0c4b8a459b97fe11f52, type: 2}
+    MainMesh: {fileID: 4300000, guid: 5b7f9cbcfeac69c4d9e8640414032435, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 11400000, guid: e62b528667a9fb74fb1a7425e774fb1c, type: 2}
+  _props: {fileID: 1709254077376921, guid: 5f6ecb60c1b172841868f032f5fb0519, type: 2}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: bd719c956059fb64294fa2112b88f1ce, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 1
+    _position: {x: 1, y: 0, z: 0}
+    _rotation: {x: -8, y: -25, z: 8}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 1
+  - _placement: 7
+    _position: {x: -1.06, y: -6, z: -2.97}
+    _rotation: {x: -14.70001, y: 144.65, z: 6.729996}
+    _scale: {x: 1.4, y: 1.4, z: 1.4}
+    _useScale: 1
+  - _placement: 2
+    _position: {x: -0.1, y: 0.8, z: 0.6}
+    _rotation: {x: 15, y: 0, z: 3}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0

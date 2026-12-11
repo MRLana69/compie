@@ -1,0 +1,19 @@
+using System.Runtime.Serialization;
+
+namespace System.Reflection;
+
+[Serializable]
+public class CustomAttributeFormatException : FormatException
+{
+	public CustomAttributeFormatException()
+	{
+	}
+
+	public CustomAttributeFormatException(string message)
+	{
+	}
+
+	protected CustomAttributeFormatException(SerializationInfo info, StreamingContext context)
+	{
+	}
+}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d652ce8b8025bd29565069608b1a5e5, type: 3}
+  m_Name: Plus10ScoreModifierPowerConfig
+  m_EditorClassIdentifier:
+  DurationType: 0
+  ActivationType: 0
+  BaseDuration: 15
+  BaseCooldown: 0
+  PowerId: Plus10Score
+  EffectPrefabs:
+  - {fileID: 114724804207875695, guid: 98c24c45ecf3f974aa01db129a4b1e93, type: 2}
+  MutexGroupName: Plus10Score
+  PauseGroupName:
+  PausedByGroupName:
+  PausedBy: []
+  PausedByHeadstart: 0
+  ActivePropertyValues: []
+  PassivePropertyValues: []
+  OnActivated:
+  - {fileID: 11400000, guid: d05a9e903c7421447875b75fc1a70040, type: 2}
+  OnDeactivated: []
+  OnExpired:
+  - {fileID: 11400000, guid: 78f2a8d093355a54c8dc507b55a2c80d, type: 2}
+  IsRegularBoard: 0
+  IsRandomBoard: 0
+  IsFlightPower: 0

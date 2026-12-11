@@ -21,6 +21,11 @@ namespace SYBO.Components.Utilities
 			return false;
 		}
 
+		public static bool IsAttributeDefined(MemberInfo member, Type attributeType)
+		{
+			return false;
+		}
+
 		public static Attribute GetCustomAttribute(MemberInfo type, Type attributeType)
 		{
 			return null;
@@ -61,7 +66,17 @@ namespace SYBO.Components.Utilities
 			return null;
 		}
 
+		public static IEnumerable<Type> GetTypesWithAttribute(Type attributeType)
+		{
+			return null;
+		}
+
 		public static bool DerivesFrom(Type type, Type parentType)
+		{
+			return false;
+		}
+
+		public static bool IsDerivedOrEqual(Type a, Type b)
 		{
 			return false;
 		}
@@ -91,6 +106,11 @@ namespace SYBO.Components.Utilities
 			return false;
 		}
 
+		public static bool IsNullablePrimitive(Type type)
+		{
+			return false;
+		}
+
 		public static bool IsGenericType(Type type)
 		{
 			return false;
@@ -107,6 +127,11 @@ namespace SYBO.Components.Utilities
 		}
 
 		public static bool IsEnum(Type type)
+		{
+			return false;
+		}
+
+		public static bool IsCompilerGenerated(Type type)
 		{
 			return false;
 		}

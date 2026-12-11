@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: Nicolai_FrostOutfit_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 3edd853ec6d841b41934f3f9b107fe8e, type: 2}
+    HeadMesh: {fileID: 4300000, guid: d10954569134edf4f9319caed1066900, type: 2}
+    MainMesh: {fileID: 4300000, guid: b11620984a849e74aa7f3cbd847afbdd, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 11400000, guid: f4531eeb390738e46bf00464404bb18e, type: 2}
+  _props: {fileID: 1709254077376921, guid: 58db9163b6eaba94e830b64c6a42f7eb, type: 2}
+  _animatorIndexParameter: 1
+  _idleAnimator: {fileID: 9100000, guid: 007bf96d9ff39094c9cadd244422eb9a, type: 2}

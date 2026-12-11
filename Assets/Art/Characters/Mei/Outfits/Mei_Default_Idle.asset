@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: Mei_Default_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: c6274c44500df344db14032c5772d190, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 6df96b9dee02bee4ba3546a2f4d5fc04, type: 2}
+    MainMesh: {fileID: 4300000, guid: 48d18f1fd805cee4c9fd3a717974efad, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: 7f0016e0731e33245b35ce5b493efffe, type: 2}
+  _animatorIndexParameter: 0
+  _idleAnimator: {fileID: 9100000, guid: fee1756e221271748b2255bf32b6e4d6, type: 2}

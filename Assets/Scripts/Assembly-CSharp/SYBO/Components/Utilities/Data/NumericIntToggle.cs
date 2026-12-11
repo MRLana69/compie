@@ -10,8 +10,8 @@ namespace SYBO.Components.Utilities.Data
 		[SerializeField]
 		private int _value;
 
-		[SerializeField]
 		[HideInInspector]
+		[SerializeField]
 		private int _valueOriginal;
 
 		public int Value

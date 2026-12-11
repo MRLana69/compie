@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b38bc20f65b804b186b53613402ea381, type: 3}
+  m_Name: CharacterAnimationConfig
+  m_EditorClassIdentifier:
+  _startTransitionDuration: 1.208
+  _guardCatchLayer: 7
+  _catchLayerWeightSmoothTime: 0.15
+  _superSneakersOverride:
+    _overrideMode: 2
+    _overrideController: {fileID: 0}
+    _layerIndex: 3
+  _pogostickOverride:
+    _overrideMode: 2
+    _overrideController: {fileID: 0}
+    _layerIndex: 1
+  _jetpackOverride:
+    _overrideMode: 2
+    _overrideController: {fileID: 0}
+    _layerIndex: 2
+  _hoverboardOverride:
+    _overrideMode: 2
+    _overrideController: {fileID: 0}
+    _layerIndex: 4
+  _trainConfig: {fileID: 0}
+  _magnetEnabled: {fileID: 11400000, guid: 88817ed9c9aaf004f8f004220c0ccab2, type: 2}
+  _magnetDisabled: {fileID: 11400000, guid: ba362a855055dca4ab9ec44c1454d262, type: 2}
+  _pogostickEnabled: {fileID: 11400000, guid: 9998bc77932b8a44ea33aa50a71ff999, type: 2}
+  _pogostickDisabled: {fileID: 11400000, guid: c6466e27b60210a4088229c72168d5f5, type: 2}
+  _superSneakersEnabled: {fileID: 11400000, guid: 69618069ae409fb41ba1259884ed5d4e, type: 2}
+  _superSneakersDisabled: {fileID: 11400000, guid: ad3de931ad0c08b4aabc99f28f814132, type: 2}
+  _hoverboardEnabled: {fileID: 11400000, guid: e21a5745b978bb0429a170059a1eba9d, type: 2}
+  _hoverboardDisabled: {fileID: 11400000, guid: d439f75cb2619e24a856027f869f25f4, type: 2}

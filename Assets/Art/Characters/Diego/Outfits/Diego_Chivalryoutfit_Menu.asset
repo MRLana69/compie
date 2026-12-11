@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Diego_Chivalryoutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 5384d572a1c1d9e4d97814ba67fcc7ad, type: 2}
+    HeadMesh: {fileID: 4300000, guid: b7f140654573da14bb2b4713399afc00, type: 2}
+    MainMesh: {fileID: 4300000, guid: d68cedc036eef8740a820d2c1cf473f8, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: 68fda529ec9b4ca4f8a23e307719263d, type: 2}
+  _animatorIndexParameter: 2
+  _poseAnimator: {fileID: 22100000, guid: f7c9d08379b18844e9c99527ea77dae3, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 22100000, guid: b32e0c8ab7685cc4e91ebf072873c029, type: 2}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets: []

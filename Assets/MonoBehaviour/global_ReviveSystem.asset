@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641f04286a4770aeb859acf66a82ddd1, type: 3}
+  m_Name: global_ReviveSystem
+  m_EditorClassIdentifier:
+  _cleanupDistance: 250
+  _mainCharacterSystem: {fileID: 11400000, guid: 6c58ff7c924c9d846b6f6b4a63bb69e2, type: 2}
+  _currentReviveCost: {fileID: 11400000, guid: 59d83f1e88fcb704c8fcd42217d1296f, type: 2}
+  _reviveWithAdsCount: {fileID: 11400000, guid: 36d67f0da005d884badfec6e27ea3a8d, type: 2}
+  _gateEntityType: {fileID: 11400000, guid: 8ba3ed655a31afe4b9088bf992ef65a0, type: 2}
+  _bonusIdsToEventChannels:
+    _ids:
+    - magnet
+    - superSneakers
+    - jetpack
+    - doubleScore
+    - hoverboard
+    - headstart
+    - scoreBooster
+    - mystery_box
+    - super_mystery_box
+    _eventChannels:
+    - {fileID: 11400000, guid: 9bb6af2ba6052f84bb8115b3fb951dc6, type: 2}
+    - {fileID: 11400000, guid: c4f5b1f55e82db44f846d78c07396330, type: 2}
+    - {fileID: 11400000, guid: 4253656f939e22f42ac2c8d444bba9e0, type: 2}
+    - {fileID: 11400000, guid: 35e092bf2f6c8794280e4184550349f5, type: 2}
+    - {fileID: 11400000, guid: 6e71c30b179ea7847b49c0e6147660d8, type: 2}
+    - {fileID: 11400000, guid: 1857bb9632a60d84589e7d2affb9635c, type: 2}
+    - {fileID: 11400000, guid: 516e7673fca8b104f9a35e5764ea4143, type: 2}
+    - {fileID: 11400000, guid: 64f08735856b0a545a5b412d0d44cdd7, type: 2}
+    - {fileID: 11400000, guid: 37a8a443cc99095408d7a19de0858221, type: 2}

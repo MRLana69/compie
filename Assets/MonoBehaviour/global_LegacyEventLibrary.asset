@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92701a37000504e097b3e74c5adf122b, type: 3}
+  m_Name: global_LegacyEventLibrary
+  m_EditorClassIdentifier:
+  Initialized: {fileID: 11400000, guid: 90cc328e5202afe4193933c84ea1530f, type: 2}
+  GameCountdownStarted: {fileID: 11400000, guid: 248fd262c9632054eb7ee7b11f541042, type: 2}
+  PlayerStartedRun: {fileID: 11400000, guid: 73d510f33e04ccf4da947afaba87c2a3, type: 2}
+  GameStartedRun: {fileID: 11400000, guid: baa27bc5df0b7db438162403e3779237, type: 2}
+  PlayerStartedRevive: {fileID: 11400000, guid: d1b9d1c79c0564e429463c3887896d89, type: 2}
+  PlayerStartedReviveAd: {fileID: 11400000, guid: 74914c8c8689bcb42be5825e04e71b88, type: 2}
+  GameReviveAdWatchSuccess: {fileID: 11400000, guid: 4cf1425dca756e54f85d222212f4a421, type: 2}
+  GameReviveAdWatchFailure: {fileID: 11400000, guid: 1932e0e602ce2de44a184f0c4734ba7e, type: 2}
+  CharacterDied: {fileID: 11400000, guid: f374f5cc28165b646bbe0f7a3ed4139c, type: 2}
+  PlayerRevived: {fileID: 11400000, guid: 951f328a98f4396458633d6a3b901dff, type: 2}
+  GameUnpaused: {fileID: 11400000, guid: 84f605fe077a9594c86f04d0bb63a8d8, type: 2}
+  PlayerPausedRun: {fileID: 11400000, guid: 8d83d33f68aa8f1458c597a5c21d78b4, type: 2}
+  PlayerUnpausedRun: {fileID: 11400000, guid: ffe3af37d880ca84c91d78f3f82be236, type: 2}
+  GamedEndedRun: {fileID: 11400000, guid: 7a8710e7b27174e4eaba1d6b9ff8801e, type: 2}
+  PlayerQuitRun: {fileID: 11400000, guid: dd98e2eebf6d67f42bf1d755dbe831d1, type: 2}
+  StartBeingMoved: {fileID: 11400000, guid: 2a39125724a50264fbc35d57d86902f1, type: 2}
+  EndBeingMoved: {fileID: 11400000, guid: 8fc54f1b351c75c46b0bd1374fe09a99, type: 2}
+  PlayerGetCurrencyPause: {fileID: 11400000, guid: a5075126b63070d4fa0101cb6db1c27d, type: 2}
+  PlayerGetCurrencyUnpause: {fileID: 11400000, guid: 0f6cdcd84b947384590d5a67f088252f, type: 2}
+  HoverboardEnabled: {fileID: 11400000, guid: 3b4c3f0bbb9afb2468984c20fe50393d, type: 2}
+  RunStatePlayEntered: {fileID: 11400000, guid: 8a668ab3c8dc66145918b120cca8966f, type: 2}
+  BackHandling: {fileID: 11400000, guid: 4c381a07737281f459152358552064a6, type: 2}
+  StopAllGameAudio: {fileID: 11400000, guid: 378aaf456d43b214b9ef293c25d6e5e1, type: 2}
+  PlayBagOpenAudioEvent: {fileID: 11400000, guid: f6d1277a79e615946ae18e0bc867aebb, type: 2}
+  PlayNewHighScoreEvent: {fileID: 11400000, guid: e747b01255d2ee14f984452ef707a8d9, type: 2}
+  PlayUnlockTierEvent: {fileID: 11400000, guid: b0b445a5e98f02845bdf377e76917476, type: 2}
+  PlayPlingAudioEvent: {fileID: 11400000, guid: 0eda2b4c83ecce8458a1a327411e9d42, type: 2}
+  PlayGuiTapAudioEvent: {fileID: 11400000, guid: 938a647bdc49bf845baee8e8a32f0c5a, type: 2}
+  SeasonTokenPickedUp: {fileID: 11400000, guid: 766abf0c00e1a3a458359328c419a1b2, type: 2}
+  PopMultiplier: {fileID: 11400000, guid: f92e233e85b971f4fb1bcde22ce3747f, type: 2}
+  PlayCoinsCountup: {fileID: 11400000, guid: c9743459f5b0db94597ec66e0f02a40c, type: 2}
+  StopCoinsCountup: {fileID: 11400000, guid: 28dcc15b081489b4cbfc791716952588, type: 2}
+  PlayKeysCountup: {fileID: 11400000, guid: b13c54b4a414c44489b2bb4620b7e9b5, type: 2}
+  StopKeysCountup: {fileID: 11400000, guid: 15df0e0522277974b8a097029e376354, type: 2}
+  MainMenuFullyShown: {fileID: 11400000, guid: 0efa21ac60c22244ea525bd09cf59df7, type: 2}
+  SkipMissionEvent: {fileID: 11400000, guid: 029ec289755e76d4a998bc1a3fd282c9, type: 2}
+  BoostersOpenWindow: {fileID: 11400000, guid: 7994bac57cf7da346b71ba79c87cdd23, type: 2}
+  BoxOpenedEvent: {fileID: 11400000, guid: f32ed086324032f419c50eebfce3cdb4, type: 2}
+  OnRewardMultiplier: {fileID: 11400000, guid: 37103fe3bdabee04382a13cde025e89d, type: 2}
+  UserWarning: {fileID: 11400000, guid: 78a901cb1a6f36241b2e76dec69347cd, type: 2}
+  GenericDropdownShow: {fileID: 11400000, guid: 6560e2b6a84eed14cacdbfb30880d589, type: 2}
+  DoubleCoinsEnabled: {fileID: 11400000, guid: 0bbe8617b003ce145b4c7cd6de9bcc78, type: 2}
+  DoubleJumpEnabled: {fileID: 11400000, guid: 6657362038e121a49bfaae9880b7e7a8, type: 2}
+  RandomBoardEnabled: {fileID: 11400000, guid: 156db50a20369314ea81867530e75898, type: 2}
+  PlusTenScoreMultiplierEnabled: {fileID: 11400000, guid: d05a9e903c7421447875b75fc1a70040, type: 2}
+  Score2XPickedUp: {fileID: 11400000, guid: 35e092bf2f6c8794280e4184550349f5, type: 2}
+  MagnetPickedUp: {fileID: 11400000, guid: 9bb6af2ba6052f84bb8115b3fb951dc6, type: 2}
+  SneakersPickedUp: {fileID: 11400000, guid: c4f5b1f55e82db44f846d78c07396330, type: 2}
+  DebugTriggerAllMysteryPowerups: {fileID: 11400000, guid: 7bbba2f105f675c4081855809b85a6fa, type: 2}
+  DisplayFreshMoves: {fileID: 11400000, guid: bd69b542c2a82ae469eaa5e9e9c5e520, type: 2}
+  DisplayDoubleTapForHoverboard: {fileID: 11400000, guid: 21d1c6e08ebc4094dbe388bace8de436, type: 2}
+  DisplayYouRock: {fileID: 11400000, guid: 1531a804e51bb5a409df9e49cf1be535, type: 2}
+  HeadstartEndedEvent: {fileID: 11400000, guid: 35e759bf22db33240995f915e70fa88e, type: 2}
+  BoostersOpenWindowEvent: {fileID: 11400000, guid: 7994bac57cf7da346b71ba79c87cdd23, type: 2}
+  JetpackStarted: {fileID: 11400000, guid: 4253656f939e22f42ac2c8d444bba9e0, type: 2}
+  PogostickStarted: {fileID: 11400000, guid: 4fb11552f8bfcea429b2e83c70223930, type: 2}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: Tasha_GymOutfit_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 59d3fc2392454dc43b7696279c022357, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 7e1c8272a5ee96b4589afac50f1dcc66, type: 2}
+    MainMesh: {fileID: 4300000, guid: efaeb4465b90fc148931ec076f276734, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 4300000, guid: 921e7159438f16c4591e4535f669c01b, type: 2}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _idleAnimator: {fileID: 9100000, guid: d401d606241e12a46a1a37637cb328ae, type: 2}

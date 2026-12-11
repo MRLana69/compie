@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: prideSpike_Default_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: d21734fc167228043ba57cf1a2abf631, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 9e6b51699075e1d4ca7e35cd8dade7fa, type: 2}
+    MainMesh: {fileID: 4300000, guid: 520c9c29194fb6142a95d3657e09f921, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _idleAnimator: {fileID: 9100000, guid: b597c0422a599d14bb7422d8ed6f6e88, type: 2}

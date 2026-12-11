@@ -15,5 +15,7 @@ namespace SYBO.Components.Utilities
 		public const string Prefab = ".prefab";
 
 		public const string Scene = ".unity";
+
+		public const string Manifest = ".manifest";
 	}
 }

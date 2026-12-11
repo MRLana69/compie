@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 672d718b0f8b3458192ab6ec8ff5649f, type: 3}
+  m_Name: PowerSystem
+  m_EditorClassIdentifier:
+  _onPowerActivated: {fileID: 0}
+  _onGameEndedRun: {fileID: 11400000, guid: 7a8710e7b27174e4eaba1d6b9ff8801e, type: 2}
+  _onHeadstartStart: {fileID: 11400000, guid: cda49e7ed158ab84398420483698f63f, type: 2}
+  _onHeadstartEnd: {fileID: 11400000, guid: 35e759bf22db33240995f915e70fa88e, type: 2}
+  _powerPrefab: {fileID: 114724804207875695, guid: 7d4cd9ce51ae88e478063c2240dd5c2c, type: 2}

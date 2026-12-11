@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: PrideMissMaia_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: efa89318436c434459a6fc7f8c48081c, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 85cb8ad6020ab644a84291f8b3a899a6, type: 2}
+    MainMesh: {fileID: 4300000, guid: 57037ad0b4375ee4babc51886aebeaec, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: 8ccc1c940ee43de409d78c0f0d2ccb01, type: 2}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 7fd8c58ed79514f419be6f76acf98f9a, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 1
+    _position: {x: -0.51, y: 0.43, z: 0.55}
+    _rotation: {x: 348.20096, y: 22.003677, z: 356.73962}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0
+  - _placement: 6
+    _position: {x: -0.14, y: 0.9, z: 0.55}
+    _rotation: {x: 357.38742, y: 4.9151835, z: 0.43256977}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0
+  - _placement: 2
+    _position: {x: -1.8, y: 4.2, z: 0}
+    _rotation: {x: 0, y: 30, z: 0}
+    _scale: {x: 1.05, y: 1.05, z: 1.05}
+    _useScale: 1
+  - _placement: 7
+    _position: {x: 0.76, y: -2.36, z: 0}
+    _rotation: {x: -0, y: 180, z: 0}
+    _scale: {x: 1.2, y: 1.2, z: 1.2}
+    _useScale: 1

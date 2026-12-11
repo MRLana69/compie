@@ -1,0 +1,23 @@
+using System.Runtime.Serialization;
+
+namespace System.Runtime.Remoting;
+
+[Serializable]
+public class RemotingException : SystemException
+{
+	public RemotingException()
+	{
+	}
+
+	public RemotingException(string message)
+	{
+	}
+
+	protected RemotingException(SerializationInfo info, StreamingContext context)
+	{
+	}
+
+	public RemotingException(string message, Exception InnerException)
+	{
+	}
+}

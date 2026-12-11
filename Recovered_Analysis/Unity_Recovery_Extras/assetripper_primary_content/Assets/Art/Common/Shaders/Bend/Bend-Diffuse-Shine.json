@@ -1,0 +1,1722 @@
+{
+	"m_CompileInfo": {
+		"m_HasFixedFunctionShaders": false,
+		"m_HasSurfaceShaders": false,
+		"m_MeshComponentsFromSnippets": 0,
+		"m_Snippets": []
+	},
+	"m_CompileSmokeTestAfterImport": false,
+	"m_CompressedBlob": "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",
+	"m_CompressedLengths": [
+		[
+			2366
+		],
+		[
+			2834
+		],
+		[
+			6764
+		]
+	],
+	"m_CorrespondingSourceObject": { "m_Collection": "cab-715f26deee1055695ab627faf5faa233", "m_PathID": 0 },
+	"m_DecompressedLengths": [
+		[
+			23748
+		],
+		[
+			28792
+		],
+		[
+			19200
+		]
+	],
+	"m_DefaultTextures": {},
+	"m_Dependencies": [],
+	"m_HideFlags": 0,
+	"m_Name": "SYBO/Bend/Legacy/Diffuse-Shine",
+	"m_NonModifiableTextures": {},
+	"m_Offsets": [
+		[
+			0
+		],
+		[
+			2366
+		],
+		[
+			5200
+		]
+	],
+	"m_ParsedForm": {
+		"m_CustomEditorName": "SYBO.Common.MaterialInspector.BaseMaterialInspector",
+		"m_Dependencies": [],
+		"m_DisableNoSubshadersMessage": false,
+		"m_FallbackName": "",
+		"m_Name": "SYBO/Bend/Legacy/Diffuse-Shine",
+		"m_PropInfo": {
+			"m_Props": [
+				{
+					"m_Attributes": [],
+					"m_DefTexture": {
+						"m_DefaultName": "white",
+						"m_TexDim": 2
+					},
+					"m_DefValue_0_": 0,
+					"m_DefValue_1_": 0,
+					"m_DefValue_2_": 0,
+					"m_DefValue_3_": 0,
+					"m_Description": "Texture",
+					"m_Flags": 4,
+					"m_Name": "_MainTex",
+					"m_Type": 4
+				},
+				{
+					"m_Attributes": [],
+					"m_DefTexture": {
+						"m_DefaultName": "black",
+						"m_TexDim": 2
+					},
+					"m_DefValue_0_": 0,
+					"m_DefValue_1_": 0,
+					"m_DefValue_2_": 0,
+					"m_DefValue_3_": 0,
+					"m_Description": "Shine",
+					"m_Flags": 4,
+					"m_Name": "_ShineTex",
+					"m_Type": 4
+				},
+				{
+					"m_Attributes": [
+						"Toggle(RIM_ENABLED)"
+					],
+					"m_DefTexture": {
+						"m_DefaultName": "",
+						"m_TexDim": 1
+					},
+					"m_DefValue_0_": 0,
+					"m_DefValue_1_": 0,
+					"m_DefValue_2_": 0,
+					"m_DefValue_3_": 0,
+					"m_Description": "Rim Enabled",
+					"m_Flags": 0,
+					"m_Name": "_RimEnabled",
+					"m_Type": 2
+				},
+				{
+					"m_Attributes": [
+						"Toggle(VERTEX_COLORS_ENABLED)"
+					],
+					"m_DefTexture": {
+						"m_DefaultName": "",
+						"m_TexDim": 1
+					},
+					"m_DefValue_0_": 0,
+					"m_DefValue_1_": 0,
+					"m_DefValue_2_": 0,
+					"m_DefValue_3_": 0,
+					"m_Description": "Vertex Colors Enabled",
+					"m_Flags": 0,
+					"m_Name": "_VertexColors",
+					"m_Type": 2
+				},
+				{
+					"m_Attributes": [
+						"Toggle(TINT_ENABLED)"
+					],
+					"m_DefTexture": {
+						"m_DefaultName": "",
+						"m_TexDim": 1
+					},
+					"m_DefValue_0_": 1,
+					"m_DefValue_1_": 0,
+					"m_DefValue_2_": 0,
+					"m_DefValue_3_": 0,
+					"m_Description": "Tint Enabled",
+					"m_Flags": 0,
+					"m_Name": "_TintEnabled",
+					"m_Type": 2
+				},
+				{
+					"m_Attributes": [],
+					"m_DefTexture": {
+						"m_DefaultName": "",
+						"m_TexDim": 1
+					},
+					"m_DefValue_0_": 1,
+					"m_DefValue_1_": 1,
+					"m_DefValue_2_": 1,
+					"m_DefValue_3_": 1,
+					"m_Description": "Tint",
+					"m_Flags": 0,
+					"m_Name": "_Color",
+					"m_Type": 0
+				}
+			]
+		},
+		"m_SubShaders": [
+			{
+				"m_LOD": 0,
+				"m_PackageRequirements": {
+					"m_CombinedStatus": 0,
+					"m_Requirements": [],
+					"m_StatusMessage": ""
+				},
+				"m_Passes": [
+					{
+						"m_EditorDataHash": [
+							{
+								"m_Bytes__0": 191,
+								"m_Bytes__1": 213,
+								"m_Bytes__2": 37,
+								"m_Bytes__3": 137,
+								"m_Bytes__4": 215,
+								"m_Bytes__5": 71,
+								"m_Bytes__6": 236,
+								"m_Bytes__7": 179,
+								"m_Bytes__8": 35,
+								"m_Bytes__9": 199,
+								"m_Bytes_10": 69,
+								"m_Bytes_11": 9,
+								"m_Bytes_12": 99,
+								"m_Bytes_13": 147,
+								"m_Bytes_14": 50,
+								"m_Bytes_15": 194
+							},
+							{
+								"m_Bytes__0": 153,
+								"m_Bytes__1": 213,
+								"m_Bytes__2": 231,
+								"m_Bytes__3": 164,
+								"m_Bytes__4": 161,
+								"m_Bytes__5": 180,
+								"m_Bytes__6": 203,
+								"m_Bytes__7": 46,
+								"m_Bytes__8": 76,
+								"m_Bytes__9": 78,
+								"m_Bytes_10": 186,
+								"m_Bytes_11": 78,
+								"m_Bytes_12": 237,
+								"m_Bytes_13": 117,
+								"m_Bytes_14": 149,
+								"m_Bytes_15": 223
+							},
+							{
+								"m_Bytes__0": 61,
+								"m_Bytes__1": 255,
+								"m_Bytes__2": 76,
+								"m_Bytes__3": 120,
+								"m_Bytes__4": 57,
+								"m_Bytes__5": 99,
+								"m_Bytes__6": 154,
+								"m_Bytes__7": 113,
+								"m_Bytes__8": 86,
+								"m_Bytes__9": 142,
+								"m_Bytes_10": 35,
+								"m_Bytes_11": 55,
+								"m_Bytes_12": 103,
+								"m_Bytes_13": 91,
+								"m_Bytes_14": 166,
+								"m_Bytes_15": 66
+							}
+						],
+						"m_GlobalKeywordMask": [
+							2,
+							3,
+							1,
+							0,
+							4,
+							5
+						],
+						"m_HasInstancingVariant": false,
+						"m_HasProceduralInstancingVariant": false,
+						"m_LocalKeywordMask": [],
+						"m_Name": "",
+						"m_NameIndices": {
+							"FOG_EXP": 2,
+							"FOG_EXP2": 3,
+							"FOG_LINEAR": 1,
+							"RIM_ENABLED": 0,
+							"TINT_ENABLED": 4,
+							"VERTEX_COLORS_ENABLED": 5
+						},
+						"m_PackageRequirements": {
+							"m_CombinedStatus": 0,
+							"m_Requirements": [],
+							"m_StatusMessage": ""
+						},
+						"m_Platforms": "BQkS",
+						"m_ProgDomain": {
+							"m_CommonParameters": {
+								"m_BufferParams": [],
+								"m_ConstantBufferBindings": [],
+								"m_ConstantBuffers": [],
+								"m_MatrixParams": [],
+								"m_Samplers": [],
+								"m_TextureParams": [],
+								"m_UAVParams": [],
+								"m_VectorParams": []
+							},
+							"m_SubPrograms": []
+						},
+						"m_ProgFragment": {
+							"m_CommonParameters": {
+								"m_BufferParams": [],
+								"m_ConstantBufferBindings": [],
+								"m_ConstantBuffers": [],
+								"m_MatrixParams": [],
+								"m_Samplers": [],
+								"m_TextureParams": [],
+								"m_UAVParams": [],
+								"m_VectorParams": []
+							},
+							"m_SubPrograms": []
+						},
+						"m_ProgGeometry": {
+							"m_CommonParameters": {
+								"m_BufferParams": [],
+								"m_ConstantBufferBindings": [],
+								"m_ConstantBuffers": [],
+								"m_MatrixParams": [],
+								"m_Samplers": [],
+								"m_TextureParams": [],
+								"m_UAVParams": [],
+								"m_VectorParams": []
+							},
+							"m_SubPrograms": []
+						},
+						"m_ProgHull": {
+							"m_CommonParameters": {
+								"m_BufferParams": [],
+								"m_ConstantBufferBindings": [],
+								"m_ConstantBuffers": [],
+								"m_MatrixParams": [],
+								"m_Samplers": [],
+								"m_TextureParams": [],
+								"m_UAVParams": [],
+								"m_VectorParams": []
+							},
+							"m_SubPrograms": []
+						},
+						"m_ProgramMask": 6,
+						"m_ProgRayTracing": {
+							"m_CommonParameters": {
+								"m_BufferParams": [],
+								"m_ConstantBufferBindings": [],
+								"m_ConstantBuffers": [],
+								"m_MatrixParams": [],
+								"m_Samplers": [],
+								"m_TextureParams": [],
+								"m_UAVParams": [],
+								"m_VectorParams": []
+							},
+							"m_SubPrograms": []
+						},
+						"m_ProgVertex": {
+							"m_CommonParameters": {
+								"m_BufferParams": [],
+								"m_ConstantBufferBindings": [],
+								"m_ConstantBuffers": [],
+								"m_MatrixParams": [],
+								"m_Samplers": [],
+								"m_TextureParams": [],
+								"m_UAVParams": [],
+								"m_VectorParams": []
+							},
+							"m_SubPrograms": [
+								{
+									"m_BlobIndex": 0,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 0,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 0,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 1,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										0
+									],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 1,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										0
+									],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 1,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										0
+									],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 2,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [
+										1
+									],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 2,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [
+										1
+									],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 2,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [
+										1
+									],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 3,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										1,
+										0
+									],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 3,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										1,
+										0
+									],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 3,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										1,
+										0
+									],
+									"m_GpuProgramType": 5,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 0,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 0,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 0,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 1,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										0
+									],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 1,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										0
+									],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 1,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										0
+									],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 2,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [
+										1
+									],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 2,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [
+										1
+									],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 2,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [
+										1
+									],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 3,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										1,
+										0
+									],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 3,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										1,
+										0
+									],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 3,
+									"m_Channels": {
+										"m_Channels": [],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										1,
+										0
+									],
+									"m_GpuProgramType": 4,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 0,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											}
+										],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 0,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											}
+										],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 0,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											}
+										],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 1,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											},
+											{
+												"m_Source": 1,
+												"m_Target": 15
+											}
+										],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										0
+									],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 1,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											},
+											{
+												"m_Source": 1,
+												"m_Target": 15
+											}
+										],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										0
+									],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 1,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											},
+											{
+												"m_Source": 1,
+												"m_Target": 15
+											}
+										],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										0
+									],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 2,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											}
+										],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [
+										1
+									],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 2,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											}
+										],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [
+										1
+									],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 2,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											}
+										],
+										"m_SourceMap": 17
+									},
+									"m_GlobalKeywordIndices": [
+										1
+									],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 3,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											},
+											{
+												"m_Source": 1,
+												"m_Target": 15
+											}
+										],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										1,
+										0
+									],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 0,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 3,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											},
+											{
+												"m_Source": 1,
+												"m_Target": 15
+											}
+										],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										1,
+										0
+									],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 1,
+									"m_ShaderRequirements": 33
+								},
+								{
+									"m_BlobIndex": 3,
+									"m_Channels": {
+										"m_Channels": [
+											{
+												"m_Source": 0,
+												"m_Target": 13
+											},
+											{
+												"m_Source": 4,
+												"m_Target": 14
+											},
+											{
+												"m_Source": 1,
+												"m_Target": 15
+											}
+										],
+										"m_SourceMap": 19
+									},
+									"m_GlobalKeywordIndices": [
+										1,
+										0
+									],
+									"m_GpuProgramType": 25,
+									"m_LocalKeywordIndices": [],
+									"m_Parameters": {
+										"m_BufferParams": [],
+										"m_ConstantBufferBindings": [],
+										"m_ConstantBuffers": [],
+										"m_MatrixParams": [],
+										"m_Samplers": [],
+										"m_TextureParams": [],
+										"m_UAVParams": [],
+										"m_VectorParams": []
+									},
+									"m_ShaderHardwareTier": 2,
+									"m_ShaderRequirements": 33
+								}
+							]
+						},
+						"m_State": {
+							"m_AlphaToMask": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 0
+							},
+							"m_Conservative": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 0
+							},
+							"m_Culling": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 2
+							},
+							"m_FogColor": {
+								"m_Name": "unity_FogColor",
+								"m_W": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_X": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_Y": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_Z": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								}
+							},
+							"m_FogDensity": {
+								"m_Name": "unity_FogDensity",
+								"m_Value": 0
+							},
+							"m_FogEnd": {
+								"m_Name": "unity_FogEnd",
+								"m_Value": 0
+							},
+							"m_FogMode": 0,
+							"m_FogStart": {
+								"m_Name": "unity_FogStart",
+								"m_Value": 0
+							},
+							"m_GpuProgramID": 54505,
+							"m_Lighting": false,
+							"m_LOD": 0,
+							"m_Name": "",
+							"m_OffsetFactor": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 0
+							},
+							"m_OffsetUnits": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 0
+							},
+							"m_RtBlend0": {
+								"m_BlendOp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_BlendOpAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ColMask": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 15
+								},
+								"m_DestinationBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_DestinationBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_SourceBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								},
+								"m_SourceBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								}
+							},
+							"m_RtBlend1": {
+								"m_BlendOp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_BlendOpAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ColMask": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 15
+								},
+								"m_DestinationBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_DestinationBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_SourceBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								},
+								"m_SourceBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								}
+							},
+							"m_RtBlend2": {
+								"m_BlendOp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_BlendOpAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ColMask": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 15
+								},
+								"m_DestinationBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_DestinationBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_SourceBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								},
+								"m_SourceBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								}
+							},
+							"m_RtBlend3": {
+								"m_BlendOp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_BlendOpAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ColMask": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 15
+								},
+								"m_DestinationBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_DestinationBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_SourceBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								},
+								"m_SourceBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								}
+							},
+							"m_RtBlend4": {
+								"m_BlendOp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_BlendOpAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ColMask": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 15
+								},
+								"m_DestinationBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_DestinationBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_SourceBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								},
+								"m_SourceBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								}
+							},
+							"m_RtBlend5": {
+								"m_BlendOp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_BlendOpAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ColMask": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 15
+								},
+								"m_DestinationBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_DestinationBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_SourceBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								},
+								"m_SourceBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								}
+							},
+							"m_RtBlend6": {
+								"m_BlendOp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_BlendOpAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ColMask": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 15
+								},
+								"m_DestinationBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_DestinationBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_SourceBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								},
+								"m_SourceBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								}
+							},
+							"m_RtBlend7": {
+								"m_BlendOp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_BlendOpAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ColMask": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 15
+								},
+								"m_DestinationBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_DestinationBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_SourceBlend": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								},
+								"m_SourceBlendAlpha": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 1
+								}
+							},
+							"m_RtSeparateBlend": false,
+							"m_StencilOp": {
+								"m_Comp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 8
+								},
+								"m_Fail": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_Pass": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ZFail": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								}
+							},
+							"m_StencilOpBack": {
+								"m_Comp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 8
+								},
+								"m_Fail": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_Pass": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ZFail": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								}
+							},
+							"m_StencilOpFront": {
+								"m_Comp": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 8
+								},
+								"m_Fail": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_Pass": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								},
+								"m_ZFail": {
+									"m_Name": "\u003cnoninit\u003e",
+									"m_Value": 0
+								}
+							},
+							"m_StencilReadMask": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 255
+							},
+							"m_StencilRef": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 0
+							},
+							"m_StencilWriteMask": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 255
+							},
+							"m_Tags": {
+								"m_Tags": {
+									"QUEUE": "Geometry",
+									"RenderType": "Bend"
+								}
+							},
+							"m_ZClip": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 1
+							},
+							"m_ZTest": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 4
+							},
+							"m_ZWrite": {
+								"m_Name": "\u003cnoninit\u003e",
+								"m_Value": 1
+							}
+						},
+						"m_Tags": {
+							"m_Tags": {}
+						},
+						"m_TextureName": "",
+						"m_Type": 0,
+						"m_UseName": ""
+					}
+				],
+				"m_Tags": {
+					"m_Tags": {
+						"QUEUE": "Geometry",
+						"RenderType": "Bend"
+					}
+				}
+			}
+		]
+	},
+	"m_Platforms": [
+		5,
+		9,
+		18
+	],
+	"m_PrefabAsset": { "m_Collection": "cab-715f26deee1055695ab627faf5faa233", "m_PathID": 0 },
+	"m_PrefabInstance": { "m_Collection": "cab-715f26deee1055695ab627faf5faa233", "m_PathID": 0 },
+	"m_ShaderIsBaked": true
+}

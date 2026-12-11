@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cb29a371e72b507edbf7e42258c8a20, type: 3}
+  m_Name: TopRunBracketVisuals
+  m_EditorClassIdentifier:
+  _bracketConfigs:
+  - _bracketId: none
+    _bracketPrefab: {fileID: 114002669891404536, guid: 1dfad69601811f745bbbb73deca074d2, type: 2}
+    _medalSprite: {fileID: 0}
+    _medalModelPrefab: {fileID: 0}
+  - _bracketId: bronze
+    _bracketPrefab: {fileID: 114002669891404536, guid: 79941407857890f478450eb2f6f70257, type: 2}
+    _medalSprite: {fileID: 21300000, guid: be734451df7169e4f97e1412bce85e6d, type: 2}
+    _medalModelPrefab: {fileID: 1709254077376921, guid: 8a0c3729072137746933769ebc61ff93, type: 2}
+  - _bracketId: silver
+    _bracketPrefab: {fileID: 114002669891404536, guid: 50e6b6b58612dc944a8c8fe73acb4274, type: 2}
+    _medalSprite: {fileID: 21300000, guid: c71e9dc95c8400a4ebbe2079d6b4fe05, type: 2}
+    _medalModelPrefab: {fileID: 1709254077376921, guid: 4c8165cf9f23db246a353eaeef66467b, type: 2}
+  - _bracketId: gold
+    _bracketPrefab: {fileID: 114002669891404536, guid: 0bd1d691a8759324d8fd04632129ab3d, type: 2}
+    _medalSprite: {fileID: 21300000, guid: 427fa2aa2749844409be91ae31389636, type: 2}
+    _medalModelPrefab: {fileID: 1709254077376921, guid: 5c06a29588c9db64b91ac7e3c1578d33, type: 2}
+  - _bracketId: diamond
+    _bracketPrefab: {fileID: 114002669891404536, guid: 55e8d587617688c428d6ccd0f8f6ffb3, type: 2}
+    _medalSprite: {fileID: 21300000, guid: dbcaa41ca302ebc4b85cc2af9c2c17e0, type: 2}
+    _medalModelPrefab: {fileID: 1709254077376921, guid: db93ae70573101c4e9d95e9e95f56c39, type: 2}
+  - _bracketId: champion
+    _bracketPrefab: {fileID: 114002669891404536, guid: 8c5070fa1f7a3f347b8fccb3edfef926, type: 2}
+    _medalSprite: {fileID: 21300000, guid: 304699d99dd314940bb5b732ad5ef885, type: 2}
+    _medalModelPrefab: {fileID: 1709254077376921, guid: e1880fc5a8f8c4c44b0b2432aebad807, type: 2}
+  - _bracketId: champion2
+    _bracketPrefab: {fileID: 114002669891404536, guid: 8c5070fa1f7a3f347b8fccb3edfef926, type: 2}
+    _medalSprite: {fileID: 21300000, guid: 465b7d6e335a6f14b9edc3cd6004743f, type: 2}
+    _medalModelPrefab: {fileID: 1709254077376921, guid: db93ae70573101c4e9d95e9e95f56c39, type: 2}
+  - _bracketId: superchampion
+    _bracketPrefab: {fileID: 114002669891404536, guid: 8c5070fa1f7a3f347b8fccb3edfef926, type: 2}
+    _medalSprite: {fileID: 21300000, guid: a5015701917dd3f4c896adbaaa37f7d5, type: 2}
+    _medalModelPrefab: {fileID: 1709254077376921, guid: db93ae70573101c4e9d95e9e95f56c39, type: 2}

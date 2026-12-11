@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d652ce8b8025bd29565069608b1a5e5, type: 3}
+  m_Name: SuperSneakersLevel2
+  m_EditorClassIdentifier:
+  DurationType: 0
+  ActivationType: 0
+  BaseDuration: 11.5
+  BaseCooldown: 0
+  PowerId: SuperSneakers
+  EffectPrefabs:
+  - {fileID: 114724804207875695, guid: 2c6ebff985f881f4d878092c38373c46, type: 2}
+  MutexGroupName: SuperSneakers
+  PauseGroupName:
+  PausedByGroupName: SuperJump
+  PausedBy:
+  - {fileID: 11400000, guid: 9042ceff3c86e964ea9885efc897d115, type: 2}
+  - {fileID: 11400000, guid: 4d0d322c4729e5142877f9c206a232f7, type: 2}
+  - {fileID: 11400000, guid: 7cdeeb331718fde4fbcea456ed6089c9, type: 2}
+  - {fileID: 11400000, guid: 71a8e6106197c104682ec81fccca0f35, type: 2}
+  - {fileID: 11400000, guid: bd461e34af74ca149824f8190cddb61d, type: 2}
+  - {fileID: 11400000, guid: 188854f528c440f408efb0d187378174, type: 2}
+  - {fileID: 11400000, guid: 129ea3900f1f8c14b88146db5f2292da, type: 2}
+  PausedByHeadstart: 0
+  ActivePropertyValues: []
+  PassivePropertyValues: []
+  OnActivated:
+  - {fileID: 11400000, guid: 64abe16cb99824a49b46d6c564e5fbbc, type: 2}
+  OnDeactivated: []
+  OnExpired:
+  - {fileID: 11400000, guid: 9144f49a36726634ca3271486fe4b44f, type: 2}
+  - {fileID: 11400000, guid: 78f2a8d093355a54c8dc507b55a2c80d, type: 2}
+  IsRegularBoard: 0
+  IsRandomBoard: 0
+  IsFlightPower: 0

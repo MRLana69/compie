@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Rin_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 1078979a2f4034e44b6bcf23993f3993, type: 2}
+    HeadMesh: {fileID: 4300000, guid: e6f5ed7290ebde449b1951e722c867b8, type: 2}
+    MainMesh: {fileID: 4300000, guid: 054a735de6192a546a329646b20abc2e, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 11400000, guid: f4531eeb390738e46bf00464404bb18e, type: 2}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 15cb5e92b88a844459fba4789c9f42c5, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 7
+    _position: {x: -0.10998535, y: -6.039667, z: -4.034792}
+    _rotation: {x: 355.26648, y: 188.28516, z: 359.31152}
+    _scale: {x: 1.4, y: 1.4, z: 1.4}
+    _useScale: 1
+  - _placement: 2
+    _position: {x: 0.5, y: 0.75, z: 1}
+    _rotation: {x: 20, y: 0, z: 7}
+    _scale: {x: 0.92, y: 0.92, z: 0.92}
+    _useScale: 1

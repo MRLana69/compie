@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d652ce8b8025bd29565069608b1a5e5, type: 3}
+  m_Name: DoubleJumpPowerConfig
+  m_EditorClassIdentifier:
+  DurationType: 0
+  ActivationType: 0
+  BaseDuration: 15
+  BaseCooldown: 0
+  PowerId: DoubleJump
+  EffectPrefabs:
+  - {fileID: 114724804207875695, guid: 47ccdc56238abe84b8b9b145511466e0, type: 2}
+  MutexGroupName: DoubleJump
+  PauseGroupName:
+  PausedByGroupName:
+  PausedBy:
+  - {fileID: 11400000, guid: 9042ceff3c86e964ea9885efc897d115, type: 2}
+  - {fileID: 11400000, guid: 4d0d322c4729e5142877f9c206a232f7, type: 2}
+  - {fileID: 11400000, guid: 7cdeeb331718fde4fbcea456ed6089c9, type: 2}
+  - {fileID: 11400000, guid: 71a8e6106197c104682ec81fccca0f35, type: 2}
+  - {fileID: 11400000, guid: bd461e34af74ca149824f8190cddb61d, type: 2}
+  - {fileID: 11400000, guid: 188854f528c440f408efb0d187378174, type: 2}
+  - {fileID: 11400000, guid: 129ea3900f1f8c14b88146db5f2292da, type: 2}
+  PausedByHeadstart: 0
+  ActivePropertyValues: []
+  PassivePropertyValues: []
+  OnActivated:
+  - {fileID: 11400000, guid: 6657362038e121a49bfaae9880b7e7a8, type: 2}
+  OnDeactivated:
+  - {fileID: 11400000, guid: fcd230ca4cab92746b078457d483af5d, type: 2}
+  OnExpired:
+  - {fileID: 11400000, guid: 78f2a8d093355a54c8dc507b55a2c80d, type: 2}
+  IsRegularBoard: 0
+  IsRandomBoard: 0
+  IsFlightPower: 0

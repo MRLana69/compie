@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: Maeko_HostessOutfit_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: fd82d6c9a76ebd0418a2c96795c2aaf5, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 3b910cf56ca33ed44a1e0b60d2611121, type: 2}
+    MainMesh: {fileID: 4300000, guid: 5ab6a5b5d126660488081ad6d5e65640, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 11400000, guid: f4531eeb390738e46bf00464404bb18e, type: 2}
+  _props: {fileID: 1709254077376921, guid: dbd27ee1c0a2cfc448d4428b436d8c77, type: 2}
+  _animatorIndexParameter: 1
+  _idleAnimator: {fileID: 9100000, guid: 750bafd6e64a73c4e900250e65557879, type: 2}

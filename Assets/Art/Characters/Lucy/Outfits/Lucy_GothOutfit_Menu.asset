@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Lucy_GothOutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 9fde224c89a0b15478c213727be8580c, type: 2}
+    HeadMesh: {fileID: 4300000, guid: c0093c1c4b90b0c4fb36362f8f0b93aa, type: 2}
+    MainMesh: {fileID: 4300000, guid: 5ab7f7af1c614164784801a55aabdb94, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 4300000, guid: 6ce270f8850b9994eaa481d89c3bb705, type: 2}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 96e0ad2a7c4745e468eebdd110b74f86, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets: []

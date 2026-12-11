@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14dfb8e87c165d930a962e622cd7e32a, type: 3}
+  m_Name: ability_Shrink
+  m_EditorClassIdentifier:
+  _abilityId: shrink
+  _colliderHeight:
+    On: 0
+    Value: 2
+  _colliderHeightMultiplier:
+    On: 1
+    Value: 0.5
+  _noLowerCollision:
+    On: 0
+    Value: 0
+  _noCornerCollision:
+    On: 0
+    Value: 0

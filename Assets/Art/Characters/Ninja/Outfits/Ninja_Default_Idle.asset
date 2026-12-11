@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: Ninja_Default_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: ca9281d0d43bca149b3c320bd1d3a4ea, type: 2}
+    HeadMesh: {fileID: 4300000, guid: e96d51cbb02ebba40bbdc6a9344ad526, type: 2}
+    MainMesh: {fileID: 4300000, guid: 1142e666912d4004ab45f480be0d9149, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 4300000, guid: 3950a54bedd874641b17d16f72756df2, type: 2}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _idleAnimator: {fileID: 9100000, guid: cab7be5cec9344e4dbd57577e4752e30, type: 2}

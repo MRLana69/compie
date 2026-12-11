@@ -1,0 +1,24 @@
+namespace UnityEngine.UDP;
+
+public static class BuildConfig
+{
+	public const string CLIENT_SECRET = "B63AFB324DE3D12A13827340019D1EE3";
+
+	public const string ID_ENDPOINT = "https://id.unity.com";
+
+	public const string CONSOLE_URL = "https://distribute.dashboard.unity.com";
+
+	public const string UDP_ENDPOINT = "https://api-udp.unity.com";
+
+	public const string CONNECT_ENDPOINT = "https://distribute.dashboard.unity.com";
+
+	public const string SDK_DIST = "unityiap";
+
+	public const string CLIENT_ID = "channel_editor";
+
+	public const string VERSION = "1.2.0";
+
+	public const string API_ENDPOINT = "https://api.unity.com";
+
+	public const bool IAP_VERSION = true;
+}

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a0b46fedb92d6265808d17c10e3f1df, type: 3}
+  m_Name: Section_Tunnel_NoTrain
+  m_EditorClassIdentifier:
+  Chunks:
+  - {fileID: 114900271049623953, guid: cff39da95edf49a49875cf357b4fb8e2, type: 2}
+  _constraints:
+  - Left: {fileID: 11400000, guid: 802cd707d176a244a9c62f15c9b0545a, type: 2}
+    Right: {fileID: 11400000, guid: afc2563c61c590c40810cf5744fd7d2d, type: 2}

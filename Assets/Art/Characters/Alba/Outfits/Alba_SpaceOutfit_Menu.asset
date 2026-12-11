@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Alba_SpaceOutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: a45e39a97c7bcd4498bb305834dd4223, type: 2}
+    HeadMesh: {fileID: 4300000, guid: d840e840d180589448be3f4cb0dd6713, type: 2}
+    MainMesh: {fileID: 4300000, guid: ece7144594832974296a6cbbbda9ed6d, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: 555b3d52ab8fdde4fbcb642b7ac5014d, type: 2}
+  _animatorIndexParameter: 2
+  _poseAnimator: {fileID: 22100000, guid: c6f4c0b0972ca214facf670013f96606, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 7
+    _position: {x: 1.1, y: -7.85, z: -1.46}
+    _rotation: {x: -0, y: 187.26624, z: 0}
+    _scale: {x: 1.5, y: 1.5, z: 1.5}
+    _useScale: 1
+  - _placement: 2
+    _position: {x: 0.6, y: 0.35, z: 0}
+    _rotation: {x: -0, y: 0, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 1

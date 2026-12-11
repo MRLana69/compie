@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac6df0f225d1d67d76199538fd32b36c, type: 3}
+  m_Name: global_TrainAudioSystem
+  m_EditorClassIdentifier:
+  _numberOfSources: 3
+  _maxDistanceForTrainAudio: 300
+  _passingTrainAudioClip: {fileID: 11400000, guid: 5edca633ba5d2d5409b138104fa2badf, type: 2}
+  _minDistance: 20
+  _maxDistance: 50
+  _isGamePaused: {fileID: 11400000, guid: 57adcbc3aae11c043a76bbdb0e4475b9, type: 2}
+  _mainCharacterSystem: {fileID: 11400000, guid: 6c58ff7c924c9d846b6f6b4a63bb69e2, type: 2}
+  _effectsMixerGroup: {fileID: 24300012, guid: 93f8e9d925979a74f88947f755bc4a1a, type: 2}
+  _debug: 0

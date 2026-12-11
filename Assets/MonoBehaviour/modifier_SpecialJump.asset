@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56a3b4ecb7cd573c410a7f8851602404, type: 3}
+  m_Name: modifier_SpecialJump
+  m_EditorClassIdentifier:
+  _abilitySettings:
+  - Ability: {fileID: 11400000, guid: 4493f233eb97a7e4398af4b84ad34f21, type: 2}
+    OffsetFactor: 0.8
+  - Ability: {fileID: 11400000, guid: 65dce7936f5d6ef45b7e3923a6b34a11, type: 2}
+    OffsetFactor: 0.53

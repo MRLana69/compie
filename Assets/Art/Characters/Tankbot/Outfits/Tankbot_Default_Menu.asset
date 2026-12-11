@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Tankbot_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: bb3c02aea45a250409de09f208e50ddd, type: 2}
+    HeadMesh: {fileID: 4300000, guid: a22cafbe1a764e043845e58e8167acb2, type: 2}
+    MainMesh: {fileID: 4300000, guid: 66e513073572b6b41a5ad4754c2da02b, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 11400000, guid: 5919184ee56a8fd43a072c356220b61a, type: 2}
+  _props: {fileID: 1709254077376921, guid: 5744659b9bb7ad445a33dbded6a9997f, type: 2}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 76be01c474f008740913d3db2573457a, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 2100000, guid: bb3c02aea45a250409de09f208e50ddd, type: 2}
+    HeadMesh: {fileID: 4300000, guid: a22cafbe1a764e043845e58e8167acb2, type: 2}
+    MainMesh: {fileID: 4300000, guid: 66e513073572b6b41a5ad4754c2da02b, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 22100000, guid: cbdac88e1472b824687744bf50996e29, type: 2}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 7
+    _position: {x: 0.1, y: -7.3, z: -2.8}
+    _rotation: {x: 0, y: 221.17635, z: 0}
+    _scale: {x: 1.5, y: 1.5, z: 1.5}
+    _useScale: 1
+  - _placement: 2
+    _position: {x: 0.45, y: 0, z: 0}
+    _rotation: {x: 0, y: 0, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 1

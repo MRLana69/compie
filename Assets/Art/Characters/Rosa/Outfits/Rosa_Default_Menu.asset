@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Rosa_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 7603760ff6871f741a21bc6da18354d2, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 6e35248cc6e57094498a2f0131ef0600, type: 2}
+    MainMesh: {fileID: 4300000, guid: 1db0546b24f816742ace39ae9501a340, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 4300000, guid: fa45cad83f945fe4f8fe131687f00509, type: 2}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: e9d2c874dd90e8d4db64848f637e5a9a, type: 2}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: e90823437d32b914d87e75019b6f2362, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 1
+    _position: {x: -0.21105957, y: 4.7683716E-07, z: -0.0006728357}
+    _rotation: {x: 0, y: 0.036907468, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0
+  - _placement: 7
+    _position: {x: 1.3494568, y: -5.24, z: -5.9060445}
+    _rotation: {x: 357.16513, y: 178.90457, z: 351.3801}
+    _scale: {x: 1.4, y: 1.4, z: 1.4}
+    _useScale: 1

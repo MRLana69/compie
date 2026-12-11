@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: King_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: d089821458ab00147bea68745af02401, type: 2}
+    HeadMesh: {fileID: 4300000, guid: d6f3fa752085d0b40ab9e4150ae399c6, type: 2}
+    MainMesh: {fileID: 4300000, guid: ac4477d464c596040a53c3dad8fb9c8e, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 4300000, guid: f45e8fcff3195584fa409df89fb71dfe, type: 2}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 6763577a787980f4fa4a15eb795a18b4, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets: []

@@ -12,14 +12,18 @@ namespace SYBO.Components.Json
 
 		public readonly JsonFieldInfo[] CachedSerializedStaticFields;
 
-		private FieldInfo _keyField;
+		private JsonFieldInfo _keyField;
 
 		private FieldInfo _jsonContextField;
 
 		[ThreadStatic]
 		private static Dictionary<Type, JsonClassInfo> _cachedClassInfo;
 
+		private ConstructorInfo _constructorInfo;
+
 		public bool TypeHasKey => false;
+
+		public string KeySerializedName => null;
 
 		private JsonClassInfo(Type reflectedType)
 		{
@@ -69,15 +73,9 @@ namespace SYBO.Components.Json
 			return null;
 		}
 
-		private static bool ShouldSerializeField(FieldInfo field, out bool serializeAsKey, out bool isKeyField, out bool enumAsString, out string serializedName, out int sizeLimit, out bool failOnSizeLimit)
+		private static JsonFieldInfo GetSerializationFieldInfoOrNull(FieldInfo field)
 		{
-			serializeAsKey = default;
-			isKeyField = default;
-			enumAsString = default;
-			serializedName = null;
-			sizeLimit = default;
-			failOnSizeLimit = default;
-			return false;
+			return null;
 		}
 	}
 }

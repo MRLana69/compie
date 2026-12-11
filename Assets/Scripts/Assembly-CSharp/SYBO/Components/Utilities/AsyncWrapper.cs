@@ -20,11 +20,11 @@ namespace SYBO.Components.Utilities
 
 		private T _argument;
 
-		public AsyncWrapper(Action<T> method)
+		public void ThreadCatchingWrapper()
 		{
 		}
 
-		public void ThreadCatchingWrapper()
+		public AsyncWrapper(Action<T> method)
 		{
 		}
 
@@ -40,11 +40,11 @@ namespace SYBO.Components.Utilities
 
 		private T2 _argument2;
 
-		public AsyncWrapper(Action<T1, T2> method)
+		public void ThreadCatchingWrapper()
 		{
 		}
 
-		public void ThreadCatchingWrapper()
+		public AsyncWrapper(Action<T1, T2> method)
 		{
 		}
 

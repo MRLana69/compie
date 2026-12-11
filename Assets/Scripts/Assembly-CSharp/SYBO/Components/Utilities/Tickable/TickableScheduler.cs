@@ -22,6 +22,8 @@ namespace SYBO.Components.Utilities.Tickable
 
 		private DelayedTickTimer _editTimeDelayedTickTimer;
 
+		private float unscaledDeltaTimeWhilePlaying;
+
 		public bool IsPaused
 		{
 			get
@@ -32,6 +34,8 @@ namespace SYBO.Components.Utilities.Tickable
 			{
 			}
 		}
+
+		public bool IsEditMode => false;
 
 		public int RegisteredTickablesCount => 0;
 
@@ -59,7 +63,7 @@ namespace SYBO.Components.Utilities.Tickable
 		{
 		}
 
-		protected void Update()
+		public void Update()
 		{
 		}
 
@@ -67,7 +71,7 @@ namespace SYBO.Components.Utilities.Tickable
 		{
 		}
 
-		public void Tick(float deltaTime)
+		public void Tick(float deltaTime, float unscaledDeltaTime, float unscaledDeltaTimeWhilePlaying)
 		{
 		}
 

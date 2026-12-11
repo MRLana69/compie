@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a26ab8b33af0c30d640cc54e128123b5, type: 3}
+  m_Name: global_UpgradeSystem
+  m_EditorClassIdentifier:
+  _jetpackUpgradeSet:
+    PowerupId: jetpack
+    PowerConfigSet: {fileID: 11400000, guid: 019eac4e4f669e44b9e13a9febecf92b, type: 2}
+  _superSneakersUpgradeSet:
+    PowerupId: superSneakers
+    PowerConfigSet: {fileID: 11400000, guid: 242908141d5eb3c48b162b84019d5d25, type: 2}
+  _magnetUpgradeSet:
+    PowerupId: magnet
+    PowerConfigSet: {fileID: 11400000, guid: 0f7bb20ad54eb1f4486ea3098e610412, type: 2}
+  _doubleScoreUpgradeSet:
+    PowerupId: doubleScore
+    PowerConfigSet: {fileID: 11400000, guid: e03ebda9ed5aaf84887210787c4da54b, type: 2}

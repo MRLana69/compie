@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: BobTheBlob_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 109afb189930e6749971eb8b6db969ff, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 6872bd1afb3095e46900edf4b2ff587b, type: 2}
+    MainMesh: {fileID: 4300000, guid: 774f8b8634d76a94cb40ce1afe1e3c4c, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: e82b139306d69324e9e8041887dcc5a2, type: 2}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 0227842c9389387459ce76f5b40b0aff, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 1
+  _screenOffsets:
+  - _placement: 7
+    _position: {x: 0.10571289, y: -5, z: -9.0052185}
+    _rotation: {x: 355.70413, y: 180.02608, z: 0.06332533}
+    _scale: {x: 1.4, y: 1.4, z: 1.4}
+    _useScale: 1
+  - _placement: 2
+    _position: {x: -1.2, y: 1, z: 0.4}
+    _rotation: {x: 0, y: 20, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 1

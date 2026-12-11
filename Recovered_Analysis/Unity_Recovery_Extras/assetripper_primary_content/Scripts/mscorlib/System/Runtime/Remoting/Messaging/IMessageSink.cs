@@ -1,0 +1,8 @@
+namespace System.Runtime.Remoting.Messaging;
+
+public interface IMessageSink
+{
+	IMessage SyncProcessMessage(IMessage msg);
+
+	IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink);
+}

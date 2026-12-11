@@ -1,63 +1,49 @@
-public class Layers
+public static class Layers
 {
-	public readonly int Default;
-
-	public readonly int Hit;
-
-	public readonly int Unremovable;
-
-	public readonly int Character;
-
-	public readonly int Guard;
-
-	public readonly int Pickup;
-
-	public readonly int Coin;
-
-	public readonly int Background;
-
-	public readonly int TutorialTrigger;
-
-	public readonly int TrackEvent;
-
-	public readonly int TrackEventTrigger;
-
-	public readonly int SkateparkSetPiece;
-
-	public readonly int Ramp;
-
-	public readonly int LoadScreenLayer;
-
-	public readonly int _3DGUI;
-
-	public readonly int _3DCLIP;
-
-	public readonly int _RENDERTEXTURE;
-
-	public readonly int CELEBRATION;
-
-	public readonly int _2DGUI;
-
-	public readonly int _2DOVERLAY;
-
-	public readonly int _2DOVERLAYCLIP;
-
-	public readonly int _3DOVERLAY;
-
-	private static Layers _instance;
-
-	public static Layers Instance => null;
-
-	private Layers()
+	public struct Layer
 	{
+		private int _layer;
+
+		private readonly string _layerName;
+
+		public int Value => 0;
+
+		public int Mask => 0;
+
+		public Layer(string name)
+		{
+			_layer = 0;
+			_layerName = null;
+		}
 	}
 
-	private static int FindLayer(string name)
-	{
-		return 0;
-	}
+	public static readonly Layer CharacterNoCollision;
 
-	public static void Init()
-	{
-	}
+	public static readonly Layer Character;
+
+	public static readonly Layer CharacterTrigger;
+
+	public static readonly Layer Environment;
+
+	public static readonly Layer EnvironmentTrigger;
+
+	public static readonly Layer Entity;
+
+	public static readonly Layer EntityTrigger;
+
+	public static readonly Layer LanePushTrigger;
+
+	public static readonly Layer Default;
+
+	public static readonly Layer UI;
+
+	public static readonly Layer UI3D;
+
+	public static readonly Layer UI3DOrtho;
+
+	public static readonly Layer Ground;
+
+	public static readonly Layer UpperFloor;
+
+	public static readonly Layer Pickup;
 }

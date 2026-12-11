@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9083cf3ec4b2e31eb31413c6d032fe0f, type: 3}
+  m_Name: CharacterMotorConfig
+  m_EditorClassIdentifier:
+  Gravity: -200
+  StickToGround: 1
+  SkipHolesLookaheadDistance: 4
+  InitialTargetSpeed: 110
+  FinalTargetSpeed: 220
+  TargetSpeedAccelerationDuration: 179
+  LaneChangeDuration: 0.27
+  LaneChangeXCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  JumpOnGroundedLaneChanges: 1
+  MinimumTravelBeforeAllowingLaneChange: 1.5
+  AllowLaneChangingTowardsBoundaries: 0
+  JumpHeight: 20
+  AirJumpHeight: 20
+  GroundedTimeExtensionForForgivingJumps: 0.15
+  JumpDiveVelocityY: -90
+  RollDuration: 0.6
+  _endRollAutomatically: 0
+  ColliderHeight: 9
+  LowerImpactMaxHeight: 0.33
+  UpperImpactMinHeight: 0.66
+  FrontalImpactKnocbackDuration: 0.7
+  FrontalImpactKnocbackDistance: 12
+  FrontalImpactTimeoutDuration: 0.5
+  LowerImpactHeightRatioThreshold: 0.72
+  CornerImpactRegionDepthMin: 8
+  CornerImpactRegionDepthMax: 13
+  CornerImpactRegionWidth: 5.66
+  SurfaceMaxUpwardsSpeed: 75
+  WallClimbEnabled: 0
+  MaxWallClimpDistance: 3
+  WallClimpFinishJumpHeight: 1
+  WallClimpFinishJumpSpeed: 5
+  WallClimpAcceleration: 50
+  WallClimpTargetSpeed: 15
+  WallClimpMaxZenithAngle: 115
+  SpeedBoostMaxSpeed: 55
+  SpeedBoostDeaccelerationDelay: 0.5

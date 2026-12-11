@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Rex_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: e80e34793f2979846a7d14e9c122dd7b, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 2d93f06f6310f33429e22e5edb4acf01, type: 2}
+    MainMesh: {fileID: 4300000, guid: 5facaa9da3be84e49ae7db0798f01317, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 5b14ec1627d679a40bc4ddcf3fbd3de3, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 7
+    _position: {x: 0.37, y: -6.4300003, z: -5.4597664}
+    _rotation: {x: 0, y: 187.91655, z: 0}
+    _scale: {x: 1.4, y: 1.4, z: 1.4}
+    _useScale: 1

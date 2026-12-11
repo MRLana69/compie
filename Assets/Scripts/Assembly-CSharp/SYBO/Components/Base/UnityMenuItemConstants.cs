@@ -8,6 +8,8 @@ namespace SYBO.Components.Base
 
 		public const string SYBO_Tools = "SYBO Tools/";
 
+		public const string Art = "Art/";
+
 		public const string Create = "Create ";
 
 		public const string New = "New ";
@@ -17,6 +19,8 @@ namespace SYBO.Components.Base
 		public const string MenuItemPath_Assets = "Assets/";
 
 		public const string MenuItemPath_Assets_SYBOTools = "Assets/SYBO Tools/";
+
+		public const string MenuItemPath_Assets_SYBOTools_Art = "Assets/SYBO Tools/Art/";
 
 		public const string MenuItemPath_Assets_Create_SYBOTools = "Assets/Create/SYBO Tools/";
 
@@ -28,25 +32,39 @@ namespace SYBO.Components.Base
 
 		public const string MenuItemPath_SYBO = "SYBO/";
 
-		public const string MenuItemPath_SYBO_Tools = "SYBO/Tools/";
+		public const string MenuItemPath_SYBO_Tools = "SYBO/";
+
+		public const string MenuItemPath_SYBO_Art_Tools = "SYBO/Art/";
 
 		public const string MenuItemPath_Window = "Window/";
 
-		public const string MenuItemPath_Window_SYBOTools = "Window/SYBO Tools/";
+		public const string MenuItemPath_Window_SYBOTools = "SYBO/";
 
 		public const string MenuItemPath_Help = "Help/";
 
 		public const string MenuItemPath_Help_SYBOTools = "Help/SYBO Tools/";
 
+		public const string MenuItemPath_Events = "Events/";
+
 		public const int MenuItemOrder_Window_SYBO_Tools = 5580;
 
 		public const int MenuItemOrder_Help = 5590;
+
+		public const string PreferenceItem_SYBOTools = "SYBO Tools";
+
+		public const string MenuItemPath_Build = "Build/";
+
+		public const int MenuItemOrder_3rdParty = 5550;
 
 		public const int MenuItemOrder_Analytics = 5550;
 
 		public const int MenuItemOrder_AnimationEvents = 5550;
 
-		public const int MenuItemOrder_AssetLoaders = 5550;
+		public const int MenuItemOrder_ArtUtilities = 5550;
+
+		public const int MenuItemOrder_AssetBundleSystem = 5550;
+
+		public const int MenuItemOrder_UnityCollections = 5550;
 
 		public const int MenuItemOrder_Audio = 5550;
 
@@ -66,35 +84,45 @@ namespace SYBO.Components.Base
 
 		public const int MenuItemOrder_EditorExtensions = 5553;
 
-		public const int MenuItemOrder_GameData = 5554;
+		public const int MenuItemOrder_FavoritesPro = 5554;
 
-		public const int MenuItemOrder_GlobalDefines = 5554;
+		public const int MenuItemOrder_GameData = 5555;
 
-		public const int MenuItemOrder_Http = 5555;
+		public const int MenuItemOrder_GlobalDefines = 5556;
 
-		public const int MenuItemOrder_Json = 5556;
+		public const int MenuItemOrder_Http = 5557;
 
-		public const int MenuItemOrder_Localization = 5556;
+		public const int MenuItemOrder_Json = 5558;
 
-		public const int MenuItemOrder_Logging = 5557;
+		public const int MenuItemOrder_Localization = 5559;
 
-		public const int MenuItemOrder_Native = 5558;
+		public const int MenuItemOrder_Logging = 5560;
 
-		public const int MenuItemOrder_QualityManager = 5558;
+		public const int MenuItemOrder_Maintainer = 5561;
 
-		public const int MenuItemOrder_SceneBrowser = 5559;
+		public const int MenuItemOrder_Native = 5562;
 
-		public const int MenuItemOrder_Settings = 5559;
+		public const int MenuItemOrder_QualityManager = 5563;
 
-		public const int MenuItemOrder_StateMachine = 5559;
+		public const int MenuItemOrder_SceneBrowser = 5564;
 
-		public const int MenuItemOrder_TimeControl = 5560;
+		public const int MenuItemOrder_Settings = 5565;
 
-		public const int MenuItemOrder_UI = 5560;
+		public const int MenuItemOrder_StateMachine = 5566;
 
-		public const int MenuItemOrder_Utilities = 5560;
+		public const int MenuItemOrder_TimeControl = 5567;
 
-		public const int MenuItemOrder_VisualEffects = 5560;
+		public const int MenuItemOrder_UI = 5568;
+
+		public const int MenuItemOrder_Utilities = 5569;
+
+		public const int MenuItemOrder_VisualEffects = 5570;
+
+		public const int MenuItemOrder_VisualStateMachine = 5570;
+
+		public const int MenuItemOrder_UIWithABS = 5571;
+
+		public const int MenuItemOrder_Animation = 5572;
 
 		public const int MenuItemOrder_GameObject_UI = 30;
 	}

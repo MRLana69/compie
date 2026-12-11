@@ -1,0 +1,83 @@
+using System.Collections;
+using System.Security.Cryptography;
+
+namespace Mono.Security.Cryptography;
+
+internal sealed class PKCS8
+{
+	public class PrivateKeyInfo
+	{
+		private int _version;
+
+		private string _algorithm;
+
+		private byte[] _key;
+
+		private ArrayList _list;
+
+		public byte[] PrivateKey => null;
+
+		public PrivateKeyInfo()
+		{
+		}
+
+		public PrivateKeyInfo(byte[] data)
+		{
+		}
+
+		private void Decode(byte[] data)
+		{
+		}
+
+		private static byte[] RemoveLeadingZero(byte[] bigInt)
+		{
+			return null;
+		}
+
+		private static byte[] Normalize(byte[] bigInt, int length)
+		{
+			return null;
+		}
+
+		public static RSA DecodeRSA(byte[] keypair)
+		{
+			return null;
+		}
+
+		public static DSA DecodeDSA(byte[] privateKey, DSAParameters dsaParameters)
+		{
+			return null;
+		}
+	}
+
+	public class EncryptedPrivateKeyInfo
+	{
+		private string _algorithm;
+
+		private byte[] _salt;
+
+		private int _iterations;
+
+		private byte[] _data;
+
+		public string Algorithm => null;
+
+		public byte[] EncryptedData => null;
+
+		public byte[] Salt => null;
+
+		public int IterationCount => 0;
+
+		public EncryptedPrivateKeyInfo()
+		{
+		}
+
+		public EncryptedPrivateKeyInfo(byte[] data)
+		{
+		}
+
+		private void Decode(byte[] data)
+		{
+		}
+	}
+}

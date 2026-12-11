@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1975f1188df1f2c594eab954f0945f74, type: 3}
+  m_Name: MissionConditionHelper
+  m_EditorClassIdentifier:
+  _mainCharacterSystem: {fileID: 11400000, guid: 6c58ff7c924c9d846b6f6b4a63bb69e2, type: 2}
+  _scoreBoosterAdded: {fileID: 11400000, guid: 6eaa969092f94344fad00f5fb4fa126a, type: 2}
+  _coinPickedEvent: {fileID: 11400000, guid: 12206ac89ef802144ac4946afdee26df, type: 2}
+  _doubleJumpPickedEvent: {fileID: 0}
+  _jetpackPickedEvent: {fileID: 11400000, guid: 4253656f939e22f42ac2c8d444bba9e0, type: 2}
+  _magnetPickedEvent: {fileID: 11400000, guid: 9bb6af2ba6052f84bb8115b3fb951dc6, type: 2}
+  _pogoStickPickedEvent: {fileID: 11400000, guid: 4fb11552f8bfcea429b2e83c70223930, type: 2}
+  _sneakersPickedEvent: {fileID: 11400000, guid: c4f5b1f55e82db44f846d78c07396330, type: 2}
+  _jetpackEnabledEvent: {fileID: 11400000, guid: 4253656f939e22f42ac2c8d444bba9e0, type: 2}
+  _jetpackDisabledEvent: {fileID: 11400000, guid: 5026d0b1d09e9974baeb17bb7fc00a9c, type: 2}
+  _magnetEnabledEvent: {fileID: 11400000, guid: 926bb82e3cc56fa408d5a9804adacb24, type: 2}
+  _magnetDisabledEvent: {fileID: 11400000, guid: de26976f0a2ea4649bdef9837db8517f, type: 2}
+  _pogoStickEnabledEvent: {fileID: 11400000, guid: 4fb11552f8bfcea429b2e83c70223930, type: 2}
+  _pogoStickDisabledEvent: {fileID: 11400000, guid: a8043347c39ced4409aba9092527e919, type: 2}
+  _sneakersEnabledEvent: {fileID: 11400000, guid: 64abe16cb99824a49b46d6c564e5fbbc, type: 2}
+  _sneakersDisabledEvent: {fileID: 11400000, guid: 9144f49a36726634ca3271486fe4b44f, type: 2}

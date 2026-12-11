@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Lana_NordicOutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 0f2b7d1e9ebcf004f8617ef22b0f9e1f, type: 2}
+    HeadMesh: {fileID: 4300000, guid: b40a3e7126997404e94e7f70843cf46f, type: 2}
+    MainMesh: {fileID: 4300000, guid: 337c28041d1d0b74a84e304b89c6fdd9, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 1
+  _poseAnimator: {fileID: 22100000, guid: 80585e49aab9ae4409917af141b30a62, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 1
+    _position: {x: 0.44, y: 0, z: -0.52}
+    _rotation: {x: 0, y: 15.161936, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0
+  - _placement: 7
+    _position: {x: 0.37182617, y: -7.4, z: -3.7848654}
+    _rotation: {x: -0, y: 210, z: 0}
+    _scale: {x: 1.5, y: 1.5, z: 1.5}
+    _useScale: 1
+  - _placement: 2
+    _position: {x: -0.3, y: 0, z: 1}
+    _rotation: {x: 10, y: 0, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0

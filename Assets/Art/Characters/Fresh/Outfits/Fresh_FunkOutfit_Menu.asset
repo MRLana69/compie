@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Fresh_FunkOutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: a03753f1c95d8fd4eba20ace58681dd0, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 86dc8ada5d924ee4d9dd245acdd857c9, type: 2}
+    MainMesh: {fileID: 4300000, guid: a06c68837318e564aa7ca2c707567715, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: 00d23c7732d26de469f31a01efdb829b, type: 2}
+  _animatorIndexParameter: 1
+  _poseAnimator: {fileID: 22100000, guid: 634172fa45ae6854a9b19dd7ee3ef4a3, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 2
+    _position: {x: 0.2, y: 0, z: 0}
+    _rotation: {x: 0, y: 0, z: 0}
+    _scale: {x: 0.98, y: 0.98, z: 0.98}
+    _useScale: 1

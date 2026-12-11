@@ -23,26 +23,53 @@ namespace SYBO.Components.Json.Internal
 			Null = 11
 		}
 
+		private const int ParseErrorContextSize = 40;
+
 		public static int BuilderCapacity;
 
+		[ThreadStatic]
 		protected static int _lastErrorIndex;
 
+		[ThreadStatic]
 		protected static string _lastDecode;
 
+		[ThreadStatic]
 		private static int _indentation;
 
+		[ThreadStatic]
 		private static List<string> _indentations;
 
+		[ThreadStatic]
 		private static StringBuilder _stringParsingBuffer;
 
 		private static HashSet<char> _possibleNumberChars;
+
+		[ThreadStatic]
+		public static StringCache _stringCache;
+
+		[ThreadStatic]
+		public static StringCacheCharTokenBuilder _stringCacheConverter;
+
+		private static JsonList EmptyList;
+
+		private static JsonDict EmptyDict;
 
 		public static T Deserialize<T>(string json, JsonContext context = null)
 		{
 			return default;
 		}
 
+		public static object Deserialize(string json, Type type, JsonContext context = null)
+		{
+			return null;
+		}
+
 		public static string Serialize<T>(T obj, JsonContext context = null)
+		{
+			return null;
+		}
+
+		public static string Serialize(object obj, Type type, JsonContext context = null)
 		{
 			return null;
 		}
@@ -92,6 +119,25 @@ namespace SYBO.Components.Json.Internal
 			return null;
 		}
 
+		protected static string ParseStringInternal(string json, ref int index)
+		{
+			return null;
+		}
+
+		private static char ReadHex(string json, ref int index)
+		{
+			return '\0';
+		}
+
+		private static int HexToInt(char ch)
+		{
+			return 0;
+		}
+
+		public static void RegisterCommonString(string value)
+		{
+		}
+
 		protected static object ParseNumber(string json, ref int index)
 		{
 			return null;
@@ -102,7 +148,7 @@ namespace SYBO.Components.Json.Internal
 			return null;
 		}
 
-		protected static int GetLastIndexOfNumber(string json, int index)
+		protected static int GetLastIndexOfNumber(string json, int index, ref bool isDouble)
 		{
 			return 0;
 		}

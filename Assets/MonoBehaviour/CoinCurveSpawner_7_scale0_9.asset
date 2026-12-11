@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2aaf59fa32f17cc84da51b43366cfc12, type: 3}
+  m_Name: CoinCurveSpawner_7_scale0_9
+  m_EditorClassIdentifier:
+  _prefab: {fileID: 1709254077376921, guid: 42f49a9eaa5777b4bbf57d241e8a6894, type: 2}
+  _poolName: Coins
+  _showGizmos: 1
+  _curve: {fileID: 11400000, guid: 915648f123b4da14f854d39dcaeae548, type: 2}
+  _baseNumItems: 7
+  _scaleWithSpeed: 1
+  _repositionWithSpeed: 1
+  _scaleT: 0.9
+  _mainCharacterSystem: {fileID: 11400000, guid: 6c58ff7c924c9d846b6f6b4a63bb69e2, type: 2}
+  _isInAir: 1

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: Andy_GamerOutfit_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 0787cb1bccfad074f8b21a886b4d32e1, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 6b158175a1ac8a147acbe359ad7aa435, type: 2}
+    MainMesh: {fileID: 4300000, guid: 0aebe399a7af8194582aa4ba40c37ba2, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: 42e657d587e280044b7dfcb6f3956705, type: 2}
+  _animatorIndexParameter: 1
+  _idleAnimator: {fileID: 9100000, guid: 7a9b125e2a5f7094c8b061ff82c32e9f, type: 2}

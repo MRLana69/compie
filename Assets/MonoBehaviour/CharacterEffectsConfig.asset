@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8318a2f9ea9be046669742b7b9b27339, type: 3}
+  m_Name: CharacterEffectsConfig
+  m_EditorClassIdentifier:
+  _shadowReferenceCenterPoint: {fileID: 11400000, guid: a200df8544f0d0f4faf6d758c29990ce, type: 2}
+  _shadowPrefab: {fileID: 1709254077376921, guid: a7888ced98d28ea4e97ade8f237cf3e0, type: 2}
+  _jetpackCloud: {fileID: 1709254077376921, guid: a2eef4473971bf54b88741bed48e1edc, type: 2}
+  _jetpackPuff: {fileID: 1709254077376921, guid: e79c33ad45007be4ab48c6cf1bcb545a, type: 2}
+  _pogostickCloud: {fileID: 1709254077376921, guid: f6ebf731b36419e4c9662b1368e040c1, type: 2}
+  _hoverboardCrashEffect: {fileID: 1709254077376921, guid: c1f2241d6f68d5143ab806fe0a922498, type: 2}
+  _coinPickupFX: {fileID: 1709254077376921, guid: 99dc63befb9eb26458e4791afee4a652, type: 2}
+  _powerupPickupFX: {fileID: 1709254077376921, guid: 3a011ae5992f2a74ea40b1c663a86722, type: 2}
+  _dizzyStarsFX: {fileID: 1709254077376921, guid: 5423074dc309a8e43895dcf6eee8802a, type: 2}
+  _coinMagnetEffectsOffset: {x: 3.3, y: 4.25, z: 4}
+  _bushLeavesFX: {fileID: 114618682377417806, guid: 51f64f097a3a443408e1793c46a9f08e, type: 2}
+  _rollDirtFX: {fileID: 114703437598541787, guid: d2088814f813b684a8e14bde5eac0473, type: 2}
+  _grindFX: {fileID: 1709254077376921, guid: de9edcb05388b9044a4293c26ed52e9e, type: 2}
+  _mysteryPowerupFX: {fileID: 1709254077376921, guid: 2755402a351a33449b44c66604a2c5f3, type: 2}
+  _scoreBoosterFx: {fileID: 1709254077376921, guid: 6953f5c986ae5f24cb2f02297d81de4d, type: 2}
+  _scoreBoosterMaxFx: {fileID: 1709254077376921, guid: 97f9e5485c611b04987d1dfeb0b27aeb, type: 2}
+  _scoreBoosterFxDelay: 0.1

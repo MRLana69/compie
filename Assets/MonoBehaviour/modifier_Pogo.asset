@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27b6ccf3e76a4080a84c1d0895f7e750, type: 3}
+  m_Name: modifier_Pogo
+  m_EditorClassIdentifier:
+  _mainCharacterSystem: {fileID: 11400000, guid: 6c58ff7c924c9d846b6f6b4a63bb69e2, type: 2}
+  _yPositionOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 1.9225198
+      outSlope: 1.9225198
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.2808988
+    - serializedVersion: 3
+      time: 0.1060622
+      value: 0.26009068
+      inSlope: 2.4126406
+      outSlope: 2.4126406
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.08093519
+    - serializedVersion: 3
+      time: 0.35862875
+      value: 0.73751974
+      inSlope: 0.79468346
+      outSlope: 0.79468346
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.17291342
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0.93
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 0
+  _yFocusOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 22.963486
+      outSlope: 22.963486
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.036717642
+    - serializedVersion: 3
+      time: 0.24739036
+      value: 14.846031
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -19.336975
+      outSlope: -19.336975
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.075729564
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

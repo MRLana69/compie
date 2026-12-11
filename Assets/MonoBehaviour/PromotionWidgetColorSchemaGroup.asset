@@ -1,0 +1,746 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db1ac906ad5b643daf77fecc79343c47, type: 3}
+  m_Name: PromotionWidgetColorSchemaGroup
+  m_EditorClassIdentifier:
+  _schemas: []
+  _defaultSchemas:
+  - ID: schema_default_purple
+    Headline:
+      TextColor: {r: 0.23921569, g: 0.23921569, b: 0.6745098, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0.45490196, g: 0.5686275, b: 0.9882353, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0, g: 0, b: 0, a: 0}
+      ShadowBottom: {r: 0, g: 0, b: 0, a: 0}
+      ShadowLeft: {r: 0, g: 0, b: 0, a: 0}
+      ShadowRight: {r: 0, g: 0, b: 0, a: 0}
+      HighlightTop: {r: 0, g: 0, b: 0, a: 0}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0}
+      GradientTop: {r: 0.77254903, g: 0.3764706, b: 0.8862745, a: 1}
+      GradientBottom: {r: 0.77254903, g: 0.3764706, b: 0.8862745, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.5019608}
+      Glow: {r: 1, g: 1, b: 1, a: 0.92156863}
+    DiscountBadgeColorData:
+      Background: {r: 1, g: 0.8588236, b: 0.007843138, a: 1}
+      DiscountText: {r: 0.7843138, g: 0.15294118, b: 0.10980393, a: 1}
+    TimerColorData:
+      Background: {r: 0.42352942, g: 0.101960786, b: 0.60784316, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0.42352942, g: 0.101960786, b: 0.60784316, a: 0.8}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.42352942, g: 0.101960786, b: 0.60784316, a: 0.7058824}
+      GradientTop: {r: 0.42352942, g: 0.101960786, b: 0.60784316, a: 0.74509805}
+      GradientBottom: {r: 0.42352942, g: 0.101960786, b: 0.60784316, a: 0.74509805}
+      Glow: {r: 1, g: 1, b: 1, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData: []
+  - ID: schema_default_pink
+    Headline:
+      TextColor: {r: 0.23921569, g: 0.23921569, b: 0.6745098, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0.45490196, g: 0.5686275, b: 0.9882353, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0, g: 0, b: 0, a: 0}
+      ShadowBottom: {r: 0, g: 0, b: 0, a: 0}
+      ShadowLeft: {r: 0, g: 0, b: 0, a: 0}
+      ShadowRight: {r: 0, g: 0, b: 0, a: 0}
+      HighlightTop: {r: 0, g: 0, b: 0, a: 0}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0}
+      GradientTop: {r: 1, g: 0.49019608, b: 0.8862745, a: 1}
+      GradientBottom: {r: 1, g: 0.49019608, b: 0.8862745, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.8627451}
+      Glow: {r: 1, g: 1, b: 1, a: 0.8627451}
+    DiscountBadgeColorData:
+      Background: {r: 1, g: 0.8588236, b: 0.007843138, a: 1}
+      DiscountText: {r: 0.7843138, g: 0.15294118, b: 0.10980393, a: 1}
+    TimerColorData:
+      Background: {r: 0.5568628, g: 0.007843138, b: 0.43529412, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 0, g: 0, b: 0, a: 0}
+      FontMaterial: {fileID: 0}
+    InspectFontData:
+      TextColor: {r: 0, g: 0, b: 0, a: 0}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.7075472, g: 0.103462085, b: 0.57236725, a: 0.7058824}
+      GradientTop: {r: 0.70980394, g: 0.105882354, b: 0.57254905, a: 0.74509805}
+      GradientBottom: {r: 0.70980394, g: 0.105882354, b: 0.57254905, a: 0.74509805}
+      Glow: {r: 1, g: 1, b: 1, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData: []
+  - ID: schema_default_pink_bundle
+    Headline:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0.23921569, g: 0.23921569, b: 0.6745098, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.8, g: 0.24313726, b: 0.6745098, a: 1}
+      ShadowBottom: {r: 0.6037736, g: 0.13385546, b: 0.49787647, a: 1}
+      ShadowLeft: {r: 0.8, g: 0.24313726, b: 0.6745098, a: 0.627451}
+      ShadowRight: {r: 0.8, g: 0.24313726, b: 0.6745098, a: 0.627451}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.28235295}
+      GradientTop: {r: 1, g: 0.49019608, b: 0.8862745, a: 1}
+      GradientBottom: {r: 1, g: 0.49019608, b: 0.8862745, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.23529412}
+      Glow: {r: 1, g: 1, b: 1, a: 0.78431374}
+    DiscountBadgeColorData:
+      Background: {r: 1, g: 0.8, b: 0, a: 1}
+      DiscountText: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+    TimerColorData:
+      Background: {r: 0.5568628, g: 0.007843138, b: 0.43529412, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    PurchaseDisplayBackgroundColor: {r: 0.8, g: 0.24313726, b: 0.6745098, a: 0.8235294}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.75686276, g: 0.19607843, b: 0.6313726, a: 0.7058824}
+      GradientTop: {r: 0.75686276, g: 0.19607843, b: 0.6313726, a: 0.7058824}
+      GradientBottom: {r: 0.75686276, g: 0.19607843, b: 0.6313726, a: 0.78431374}
+      Glow: {r: 1, g: 1, b: 1, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData:
+    - BaseColor: {r: 0, g: 0, b: 0, a: 0}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+  - ID: schema_default_purple_bundle
+    Headline:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    Description:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    BackgroundColorsData:
+    - Outline: {r: 0.49019608, g: 0.27450982, b: 0.73333335, a: 1}
+      ShadowBottom: {r: 0.1882353, g: 0, b: 0.34901962, a: 1}
+      ShadowLeft: {r: 0.49019608, g: 0.27450982, b: 0.73333335, a: 0.627451}
+      ShadowRight: {r: 0.49019608, g: 0.27450982, b: 0.73333335, a: 0.627451}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.21960784}
+      GradientTop: {r: 0.67058825, g: 0.42352942, b: 0.88235295, a: 1}
+      GradientBottom: {r: 0.67058825, g: 0.42352942, b: 0.88235295, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.23529412}
+      Glow: {r: 1, g: 1, b: 1, a: 0.8235294}
+    DiscountBadgeColorData:
+      Background: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      DiscountText: {r: 1, g: 1, b: 1, a: 1}
+    TimerColorData:
+      Background: {r: 0.3254902, g: 0.09019608, b: 0.5294118, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    PurchaseDisplayBackgroundColor: {r: 0.49019608, g: 0.27450982, b: 0.73333335, a: 0.8235294}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.42352942, g: 0.101960786, b: 0.60784316, a: 0.7058824}
+      GradientTop: {r: 0.42352942, g: 0.101960786, b: 0.60784316, a: 0.74509805}
+      GradientBottom: {r: 0.42352942, g: 0.101960786, b: 0.60784316, a: 0.74509805}
+      Glow: {r: 0, g: 0, b: 0, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData: []
+  - ID: schema_default_threeSeparateItems
+    Headline:
+      TextColor: {r: 0.2509804, g: 0.27450982, b: 0.52156866, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0.45098042, g: 0.48627454, b: 0.87843144, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.5613208, g: 0.8396552, b: 1, a: 1}
+      ShadowBottom: {r: 0, g: 0, b: 0, a: 0}
+      ShadowLeft: {r: 0, g: 0, b: 0, a: 0}
+      ShadowRight: {r: 0, g: 0, b: 0, a: 0}
+      HighlightTop: {r: 0, g: 0, b: 0, a: 0}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0}
+      GradientTop: {r: 0.33333334, g: 0.5803922, b: 1, a: 1}
+      GradientBottom: {r: 0.5529412, g: 1, b: 0.92156863, a: 0.92156863}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.4117647}
+      Glow: {r: 1, g: 1, b: 1, a: 1}
+    - Outline: {r: 0.56078434, g: 0.83921576, b: 1, a: 1}
+      ShadowBottom: {r: 0, g: 0, b: 0, a: 0}
+      ShadowLeft: {r: 0, g: 0, b: 0, a: 0}
+      ShadowRight: {r: 0, g: 0, b: 0, a: 0}
+      HighlightTop: {r: 0, g: 0, b: 0, a: 0}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0}
+      GradientTop: {r: 0.33333334, g: 0.5803922, b: 1, a: 1}
+      GradientBottom: {r: 0.5529412, g: 1, b: 0.92156863, a: 0.92156863}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.4117647}
+      Glow: {r: 1, g: 1, b: 1, a: 1}
+    - Outline: {r: 0.56078434, g: 0.83921576, b: 1, a: 1}
+      ShadowBottom: {r: 0, g: 0, b: 0, a: 0}
+      ShadowLeft: {r: 0, g: 0, b: 0, a: 0}
+      ShadowRight: {r: 0, g: 0, b: 0, a: 0}
+      HighlightTop: {r: 0, g: 0, b: 0, a: 0}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0}
+      GradientTop: {r: 0.33333334, g: 0.5803922, b: 1, a: 1}
+      GradientBottom: {r: 0.5529412, g: 1, b: 0.92156863, a: 0.92156863}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.4117647}
+      Glow: {r: 1, g: 1, b: 1, a: 1}
+    DiscountBadgeColorData:
+      Background: {r: 1, g: 0.85882354, b: 0, a: 1}
+      DiscountText: {r: 0.76862746, g: 0.101960786, b: 0.11764706, a: 1}
+    TimerColorData:
+      Background: {r: 0.38823533, g: 0.7137255, b: 0, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 0, g: 0, b: 0, a: 0}
+      FontMaterial: {fileID: 0}
+    InspectFontData:
+      TextColor: {r: 0, g: 0, b: 0, a: 0}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0, g: 0, b: 0, a: 0}
+      GradientTop: {r: 0, g: 0, b: 0, a: 0}
+      GradientBottom: {r: 0, g: 0, b: 0, a: 0}
+      Glow: {r: 0, g: 0, b: 0, a: 0}
+      TextFontData:
+        TextColor: {r: 0, g: 0, b: 0, a: 0}
+        FontMaterial: {fileID: 0}
+    RewardLayoutData:
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+  - ID: schema_default_blue
+    Headline:
+      TextColor: {r: 0.23921569, g: 0.23921569, b: 0.6745098, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0.45490196, g: 0.5686275, b: 0.9882353, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.105882354, g: 0.50980395, b: 0.73333335, a: 1}
+      ShadowBottom: {r: 0, g: 0.21568628, b: 0.5294118, a: 1}
+      ShadowLeft: {r: 0.21176471, g: 0.4392157, b: 0.77254903, a: 0.78431374}
+      ShadowRight: {r: 0.21176471, g: 0.4392157, b: 0.77254903, a: 0.78039217}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.27058825}
+      GradientTop: {r: 0.4117647, g: 0.76862746, b: 0.96862745, a: 1}
+      GradientBottom: {r: 0.4117647, g: 0.76862746, b: 0.96862745, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.8627451}
+      Glow: {r: 1, g: 1, b: 1, a: 0.8627451}
+    DiscountBadgeColorData:
+      Background: {r: 1, g: 0.8, b: 0, a: 1}
+      DiscountText: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+    TimerColorData:
+      Background: {r: 0.23921569, g: 0.23921569, b: 0.6745098, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0.105882354, g: 0.50980395, b: 0.73333335, a: 1}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.1254902, g: 0.34901962, b: 0.6745098, a: 0.7058824}
+      GradientTop: {r: 0.1254902, g: 0.34901962, b: 0.6745098, a: 0.7058824}
+      GradientBottom: {r: 0.1254902, g: 0.34901962, b: 0.6745098, a: 0.7058824}
+      Glow: {r: 0, g: 0, b: 0, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData:
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+  - ID: schema_default_blue_bundle
+    Headline:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    Description:
+      TextColor: {r: 0.23921569, g: 0.23921569, b: 0.6745098, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.12927197, g: 0.55012167, b: 0.7830189, a: 1}
+      ShadowBottom: {r: 0.007742955, g: 0.29803923, b: 0.5471698, a: 1}
+      ShadowLeft: {r: 0.12941177, g: 0.5529412, b: 0.78431374, a: 0.627451}
+      ShadowRight: {r: 0.12941177, g: 0.5529412, b: 0.78431374, a: 0.627451}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.27058825}
+      GradientTop: {r: 0.4117647, g: 0.76862746, b: 0.96862745, a: 1}
+      GradientBottom: {r: 0.4117647, g: 0.76862746, b: 0.96862745, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.4117647}
+      Glow: {r: 1, g: 1, b: 1, a: 0.50980395}
+    DiscountBadgeColorData:
+      Background: {r: 1, g: 0.8, b: 0, a: 1}
+      DiscountText: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+    TimerColorData:
+      Background: {r: 0.09803922, g: 0.28627452, b: 0.5647059, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    PurchaseDisplayBackgroundColor: {r: 0.12941177, g: 0.5529412, b: 0.78431374, a: 0.8235294}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.1254902, g: 0.34901962, b: 0.6745098, a: 0.7058824}
+      GradientTop: {r: 0.1254902, g: 0.34901962, b: 0.6745098, a: 0.7058824}
+      GradientBottom: {r: 0.1254902, g: 0.34901962, b: 0.6745098, a: 0.7058824}
+      Glow: {r: 0, g: 0, b: 0, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData:
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+  - ID: schema_default_yellow
+    Headline:
+      TextColor: {r: 0.23921569, g: 0.23921569, b: 0.6745098, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0.45490196, g: 0.5686275, b: 0.9882353, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.9764706, g: 0.9411765, b: 0.17254902, a: 1}
+      ShadowBottom: {r: 0, g: 0, b: 0, a: 0}
+      ShadowLeft: {r: 0, g: 0, b: 0, a: 0}
+      ShadowRight: {r: 0, g: 0, b: 0, a: 0}
+      HighlightTop: {r: 0, g: 0, b: 0, a: 0}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0}
+      GradientTop: {r: 1, g: 0.7019608, b: 0, a: 1}
+      GradientBottom: {r: 1, g: 0.7019608, b: 0, a: 1}
+      Stripes: {r: 1, g: 0.99607843, b: 0.79607844, a: 0.8627451}
+      Glow: {r: 1, g: 0.99607843, b: 0.79607844, a: 0.8627451}
+    DiscountBadgeColorData:
+      Background: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      DiscountText: {r: 1, g: 1, b: 1, a: 1}
+    TimerColorData:
+      Background: {r: 0.41568628, g: 0.18039216, b: 0.05882353, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0.41568628, g: 0.18039216, b: 0.05882353, a: 0.8}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.7882353, g: 0.3882353, b: 0, a: 0.7058824}
+      GradientTop: {r: 0.7882353, g: 0.3882353, b: 0, a: 0.7058824}
+      GradientBottom: {r: 0.7882353, g: 0.3882353, b: 0, a: 0.7058824}
+      Glow: {r: 0, g: 0, b: 0, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData:
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+  - ID: schema_default_yellow_bundle
+    Headline:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: b4c75106ab0c0f04cacada4a963aeb5f, type: 2}
+    Description:
+      TextColor: {r: 0.45490196, g: 0.5686275, b: 0.9882353, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.9764706, g: 0.9411765, b: 0.17254902, a: 1}
+      ShadowBottom: {r: 0.6886792, g: 0.37662145, b: 0, a: 1}
+      ShadowLeft: {r: 0.8, g: 0.50980395, b: 0, a: 0.5882353}
+      ShadowRight: {r: 0.8, g: 0.50980395, b: 0, a: 0.5882353}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.24705882}
+      GradientTop: {r: 1, g: 0.7019608, b: 0, a: 1}
+      GradientBottom: {r: 1, g: 0.7019608, b: 0, a: 1}
+      Stripes: {r: 1, g: 0.99607843, b: 0.79607844, a: 0.4117647}
+      Glow: {r: 1, g: 0.99607843, b: 0.79607844, a: 0.92156863}
+    DiscountBadgeColorData:
+      Background: {r: 0.18039216, g: 0.31764707, b: 0.58431375, a: 1}
+      DiscountText: {r: 1, g: 1, b: 1, a: 1}
+    TimerColorData:
+      Background: {r: 0.41568628, g: 0.18039216, b: 0.05882353, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    PurchaseDisplayBackgroundColor: {r: 0.9058824, g: 0.58431375, b: 0.039215688, a: 0.8666667}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.6431373, g: 0.003921569, b: 0.003921569, a: 1}
+      FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    ThumbnailColorData:
+      BaseColor: {r: 0.7882353, g: 0.3882353, b: 0, a: 0.7058824}
+      GradientTop: {r: 0.7882353, g: 0.3882353, b: 0, a: 0.7058824}
+      GradientBottom: {r: 0.7882353, g: 0.3882353, b: 0, a: 0.7058824}
+      Glow: {r: 0, g: 0, b: 0, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData:
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+  - ID: schema_default_teal
+    Headline:
+      TextColor: {r: 0.23921569, g: 0.23921569, b: 0.6745098, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0.45490196, g: 0.5686275, b: 0.9882353, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.09019608, g: 0.6, b: 0.54509807, a: 1}
+      ShadowBottom: {r: 0, g: 0.3679245, b: 0.3278783, a: 1}
+      ShadowLeft: {r: 0, g: 0.5471698, b: 0.4876139, a: 0.627451}
+      ShadowRight: {r: 0, g: 0.54901963, b: 0.49019608, a: 0.627451}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.21960784}
+      GradientTop: {r: 0.23921569, g: 0.8, b: 0.7411765, a: 1}
+      GradientBottom: {r: 0.23921569, g: 0.8, b: 0.7411765, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.8627451}
+      Glow: {r: 1, g: 1, b: 1, a: 0.8627451}
+    DiscountBadgeColorData:
+      Background: {r: 1, g: 0.8, b: 0, a: 1}
+      DiscountText: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+    TimerColorData:
+      Background: {r: 0.015686275, g: 0.44705883, b: 0.4, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 0}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 0}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0.105882354, g: 0.60784316, b: 0.5529412, a: 0.8}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.047058824, g: 0.44313726, b: 0.4, a: 0.7058824}
+      GradientTop: {r: 0.047058824, g: 0.44313726, b: 0.4, a: 0.7058824}
+      GradientBottom: {r: 0.047058824, g: 0.44313726, b: 0.4, a: 0.7058824}
+      Glow: {r: 0, g: 0, b: 0, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData:
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+  - ID: schema_default_green
+    Headline:
+      TextColor: {r: 0.23921569, g: 0.23921569, b: 0.6745098, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0.45490196, g: 0.5686275, b: 0.9882353, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 1, g: 1, b: 1, a: 1}
+      ShadowBottom: {r: 0, g: 0, b: 0, a: 0}
+      ShadowLeft: {r: 0, g: 0, b: 0, a: 0}
+      ShadowRight: {r: 0, g: 0, b: 0, a: 0}
+      HighlightTop: {r: 0, g: 0, b: 0, a: 0}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0}
+      GradientTop: {r: 0.3764706, g: 0.8235294, b: 0.60784316, a: 1}
+      GradientBottom: {r: 0.3764706, g: 0.8235294, b: 0.60784316, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.8627451}
+      Glow: {r: 1, g: 1, b: 1, a: 0.8627451}
+    DiscountBadgeColorData:
+      Background: {r: 1, g: 0.8, b: 0, a: 1}
+      DiscountText: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+    TimerColorData:
+      Background: {r: 0.015686275, g: 0.44705883, b: 0.4, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 0, g: 0, b: 0, a: 0}
+      FontMaterial: {fileID: 0}
+    InspectFontData:
+      TextColor: {r: 0, g: 0, b: 0, a: 0}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.02745098, g: 0.5529412, b: 0.29803923, a: 0.7058824}
+      GradientTop: {r: 0.02745098, g: 0.5529412, b: 0.29803923, a: 0.7058824}
+      GradientBottom: {r: 0.02745098, g: 0.5529412, b: 0.29803923, a: 0.7058824}
+      Glow: {r: 0, g: 0, b: 0, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData:
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+  - ID: schema_default_teal_bundle
+    Headline:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    Description:
+      TextColor: {r: 0.45490196, g: 0.5686275, b: 0.9882353, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.09019608, g: 0.6, b: 0.54509807, a: 1}
+      ShadowBottom: {r: 0, g: 0.3490566, b: 0.31097773, a: 1}
+      ShadowLeft: {r: 0.09019608, g: 0.6, b: 0.54509807, a: 0.627451}
+      ShadowRight: {r: 0.09019608, g: 0.6, b: 0.54509807, a: 0.627451}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.20784314}
+      GradientTop: {r: 0.23921569, g: 0.8, b: 0.7411765, a: 1}
+      GradientBottom: {r: 0.23921569, g: 0.8, b: 0.7411765, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.23529412}
+      Glow: {r: 1, g: 1, b: 1, a: 0.8235294}
+    DiscountBadgeColorData:
+      Background: {r: 1, g: 0.8, b: 0, a: 1}
+      DiscountText: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+    TimerColorData:
+      Background: {r: 0.015686275, g: 0.44705883, b: 0.4, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    InspectFontData:
+      TextColor: {r: 0.9811321, g: 0.9811321, b: 0.9811321, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    PurchaseDisplayBackgroundColor: {r: 0.105882354, g: 0.60784316, b: 0.5529412, a: 0.8}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.015686275, g: 0.44705883, b: 0.4, a: 0.7058824}
+      GradientTop: {r: 0.015686275, g: 0.44705883, b: 0.4, a: 0.7058824}
+      GradientBottom: {r: 0.015686275, g: 0.44705883, b: 0.4, a: 0.7058824}
+      Glow: {r: 0, g: 0, b: 0, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData:
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+  - ID: schema_default_green_bundle
+    Headline:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0.23921569, g: 0.23921569, b: 0.6745098, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.16078432, g: 0.6, b: 0.31764707, a: 1}
+      ShadowBottom: {r: 0, g: 0.33962262, b: 0.17517379, a: 1}
+      ShadowLeft: {r: 0.16078432, g: 0.6, b: 0.31764707, a: 0.627451}
+      ShadowRight: {r: 0.16078432, g: 0.6, b: 0.31764707, a: 0.627451}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.21960784}
+      GradientTop: {r: 0.2901961, g: 0.7764706, b: 0.4627451, a: 1}
+      GradientBottom: {r: 0.2901961, g: 0.7764706, b: 0.4627451, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.23529412}
+      Glow: {r: 1, g: 1, b: 1, a: 0.8235294}
+    DiscountBadgeColorData:
+      Background: {r: 1, g: 0.8, b: 0, a: 1}
+      DiscountText: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+    TimerColorData:
+      Background: {r: 0, g: 0.34901962, b: 0.12156863, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: de2929c999e8ff7478cb93125355e9a5, type: 2}
+    PurchaseDisplayBackgroundColor: {r: 0.16862746, g: 0.6313726, b: 0.33333334, a: 0.8235294}
+    RibbonBackgroundColor: {r: 1, g: 0.8, b: 0, a: 1}
+    RibbonFontData:
+      TextColor: {r: 0.7058824, g: 0.18431373, b: 0.16078432, a: 1}
+      FontMaterial: {fileID: 0}
+    ThumbnailColorData:
+      BaseColor: {r: 0.039215688, g: 0.47058824, b: 0.19215687, a: 0.7058824}
+      GradientTop: {r: 0.039215688, g: 0.47058824, b: 0.19215687, a: 0.7058824}
+      GradientBottom: {r: 0.039215688, g: 0.47058824, b: 0.19215687, a: 0.7058824}
+      Glow: {r: 0, g: 0, b: 0, a: 0}
+      TextFontData:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    RewardLayoutData:
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}
+    - BaseColor: {r: 0.3254902, g: 0.5254902, b: 0.5803922, a: 1}
+      LabelFontColor:
+        TextColor: {r: 1, g: 1, b: 1, a: 1}
+        FontMaterial: {fileID: 0}

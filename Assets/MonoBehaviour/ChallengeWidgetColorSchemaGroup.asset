@@ -1,0 +1,466 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a0172132676263ff33620c95461c25, type: 3}
+  m_Name: ChallengeWidgetColorSchemaGroup
+  m_EditorClassIdentifier:
+  _schemas:
+  - ID: schema_halloween
+    BackgroundColor: {r: 0.41960785, g: 0.3254902, b: 0.74509805, a: 1}
+    StripedBackgroundColor: {r: 1, g: 0.6039216, b: 0.3647059, a: 0.5882353}
+    GlowColor: {r: 1, g: 0.6039216, b: 0.3647059, a: 0.5882353}
+    PrimaryText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: 2db563ef05258c844a1bc602590bd0f1, type: 2}
+    BubbleBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+    SecondaryText: {r: 1, g: 1, b: 1, a: 1}
+    TimerColorData:
+      Background: {r: 0.93333334, g: 0.48235294, b: 0.1882353, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    ScoreBg: {r: 0.13725491, g: 0.19607843, b: 0.40392157, a: 1}
+    ScoreText: {r: 1, g: 1, b: 1, a: 1}
+    BottomBannerBgTop: {r: 0.35686275, g: 0.2627451, b: 0.65882355, a: 1}
+    BottomBannerBgBottom: {r: 0.27058825, g: 0.1882353, b: 0.5254902, a: 1}
+    ClaimRewardText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    ChallengeIcon:
+      BgColor: {r: 0.93333334, g: 0.48235294, b: 0.1882353, a: 1}
+      BgGradientTop: {r: 0.93333334, g: 0.48235294, b: 0.1882353, a: 1}
+      BgGradientBottom: {r: 0.93333334, g: 0.48235294, b: 0.1882353, a: 1}
+    ChallengeTierColorData:
+      ProgressBarOverlaySprite: {fileID: 0}
+      ProgressBarOverlayColor: {r: 0, g: 0, b: 0, a: 0}
+      ProgressBarFillColor: {r: 0.35717845, g: 0.8018868, b: 0.2004717, a: 1}
+    EventListColorData:
+      ScoreTypeBg: {r: 0, g: 0, b: 0, a: 0}
+      RewardsInfoBg: {r: 0, g: 0, b: 0, a: 0}
+      LockedOverlay: {r: 0, g: 0, b: 0, a: 0}
+      LockedInfoBg: {r: 0, g: 0, b: 0, a: 0}
+      WidgetBgColorData:
+        Outline: {r: 0, g: 0, b: 0, a: 0}
+        ShadowBottom: {r: 0, g: 0, b: 0, a: 0}
+        ShadowLeft: {r: 0, g: 0, b: 0, a: 0}
+        ShadowRight: {r: 0, g: 0, b: 0, a: 0}
+        HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+        backgroundShadow: {r: 0, g: 0, b: 0, a: 1}
+        GradientTop: {r: 0, g: 0, b: 0, a: 0}
+        GradientBottom: {r: 0, g: 0, b: 0, a: 0}
+        Stripes: {r: 1, g: 1, b: 1, a: 1}
+        Glow: {r: 1, g: 1, b: 1, a: 1}
+  - ID: schema_greenjam
+    BackgroundColor: {r: 0.25882354, g: 0.7529412, b: 0.3647059, a: 1}
+    StripedBackgroundColor: {r: 1, g: 1, b: 1, a: 0.27450982}
+    GlowColor: {r: 1, g: 1, b: 1, a: 0.27450982}
+    PrimaryText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: 2db563ef05258c844a1bc602590bd0f1, type: 2}
+    BubbleBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+    SecondaryText: {r: 0, g: 0.31764707, b: 0.05490196, a: 1}
+    TimerColorData:
+      Background: {r: 0, g: 0.31764707, b: 0.05490196, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    ScoreBg: {r: 0.25882354, g: 0.12941177, b: 0.047058824, a: 1}
+    ScoreText: {r: 1, g: 1, b: 1, a: 1}
+    BottomBannerBgTop: {r: 0.4627451, g: 0.27450982, b: 0.15686275, a: 1}
+    BottomBannerBgBottom: {r: 0.3647059, g: 0.2, b: 0.09803922, a: 1}
+    ClaimRewardText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    ChallengeIcon:
+      BgColor: {r: 0.25882354, g: 0.7529412, b: 0.3647059, a: 1}
+      BgGradientTop: {r: 0.25882354, g: 0.7529412, b: 0.3647059, a: 1}
+      BgGradientBottom: {r: 0.25882354, g: 0.7529412, b: 0.3647059, a: 1}
+    ChallengeTierColorData:
+      ProgressBarOverlaySprite: {fileID: 0}
+      ProgressBarOverlayColor: {r: 0, g: 0, b: 0, a: 0}
+      ProgressBarFillColor: {r: 0.35717845, g: 0.8018868, b: 0.2004717, a: 1}
+    EventListColorData:
+      ScoreTypeBg: {r: 0.088109665, g: 0.5660378, b: 0.16481419, a: 1}
+      RewardsInfoBg: {r: 0, g: 0.31764707, b: 0.050980397, a: 1}
+      LockedOverlay: {r: 0, g: 0.2901961, b: 0, a: 0.64705884}
+      LockedInfoBg: {r: 0, g: 0.31764707, b: 0.050980397, a: 1}
+      WidgetBgColorData:
+        Outline: {r: 0.12215203, g: 0.5754717, b: 0.19490705, a: 1}
+        ShadowBottom: {r: 0, g: 0.31764707, b: 0.050980397, a: 1}
+        ShadowLeft: {r: 0, g: 0.31764707, b: 0.050980397, a: 1}
+        ShadowRight: {r: 0, g: 0.31764707, b: 0.050980397, a: 1}
+        HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+        backgroundShadow: {r: 0, g: 0, b: 0, a: 0.27450982}
+        GradientTop: {r: 0.25882354, g: 0.75294125, b: 0.3647059, a: 1}
+        GradientBottom: {r: 0.1505874, g: 0.6792453, b: 0.26387116, a: 1}
+        Stripes: {r: 1, g: 1, b: 1, a: 0.5019608}
+        Glow: {r: 1, g: 1, b: 1, a: 1}
+  - ID: schema_christmas
+    BackgroundColor: {r: 0.5764706, g: 0.7764706, b: 0.9411765, a: 1}
+    StripedBackgroundColor: {r: 1, g: 1, b: 1, a: 0.64705884}
+    GlowColor: {r: 0.95686275, g: 0.90588236, b: 1, a: 0.7058824}
+    PrimaryText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: 2db563ef05258c844a1bc602590bd0f1, type: 2}
+    BubbleBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+    SecondaryText: {r: 0.14509805, g: 0.2, b: 0.3882353, a: 1}
+    TimerColorData:
+      Background: {r: 0.13725491, g: 0.19607843, b: 0.40392157, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    ScoreBg: {r: 0.13725491, g: 0.19607843, b: 0.40392157, a: 1}
+    ScoreText: {r: 1, g: 1, b: 1, a: 1}
+    BottomBannerBgTop: {r: 0.40784314, g: 0.6313726, b: 0.81960785, a: 1}
+    BottomBannerBgBottom: {r: 0.2901961, g: 0.5137255, b: 0.70980394, a: 1}
+    ClaimRewardText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    ChallengeIcon:
+      BgColor: {r: 0.5764706, g: 0.7764706, b: 0.9411765, a: 1}
+      BgGradientTop: {r: 0.5764706, g: 0.7764706, b: 0.9411765, a: 1}
+      BgGradientBottom: {r: 0.5764706, g: 0.7764706, b: 0.9411765, a: 1}
+    ChallengeTierColorData:
+      ProgressBarOverlaySprite: {fileID: 21300000, guid: 83daf59db9f5939459983584b07333b6, type: 2}
+      ProgressBarOverlayColor: {r: 0.8392157, g: 0.22352941, b: 0.13725491, a: 1}
+      ProgressBarFillColor: {r: 1, g: 1, b: 1, a: 1}
+    EventListColorData:
+      ScoreTypeBg: {r: 0, g: 0, b: 0, a: 0}
+      RewardsInfoBg: {r: 0, g: 0, b: 0, a: 0}
+      LockedOverlay: {r: 0, g: 0, b: 0, a: 0}
+      LockedInfoBg: {r: 0, g: 0, b: 0, a: 0}
+      WidgetBgColorData:
+        Outline: {r: 0, g: 0, b: 0, a: 0}
+        ShadowBottom: {r: 0, g: 0, b: 0, a: 0}
+        ShadowLeft: {r: 0, g: 0, b: 0, a: 0}
+        ShadowRight: {r: 0, g: 0, b: 0, a: 0}
+        HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+        backgroundShadow: {r: 0, g: 0, b: 0, a: 1}
+        GradientTop: {r: 0, g: 0, b: 0, a: 0}
+        GradientBottom: {r: 0, g: 0, b: 0, a: 0}
+        Stripes: {r: 1, g: 1, b: 1, a: 1}
+        Glow: {r: 1, g: 1, b: 1, a: 1}
+  - ID: schema_super_runner
+    BackgroundColor: {r: 0.4509804, g: 0.34901962, b: 0.85490197, a: 1}
+    StripedBackgroundColor: {r: 0.8324012, g: 0.4669811, b: 1, a: 1}
+    GlowColor: {r: 0.3927999, g: 0.8134586, b: 0.9150943, a: 0.6156863}
+    PrimaryText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: 2db563ef05258c844a1bc602590bd0f1, type: 2}
+    BubbleBackgroundColor: {r: 0.77424806, g: 0.4978195, b: 0.9339623, a: 1}
+    SecondaryText: {r: 0.47912958, g: 0.82790124, b: 0.9150943, a: 1}
+    TimerColorData:
+      Background: {r: 0.11372549, g: 0.69803923, b: 0.8392157, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 0, g: 0, b: 0, a: 0}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    ScoreBg: {r: 0.12941177, g: 0.18431373, b: 0.41960788, a: 1}
+    ScoreText: {r: 1, g: 1, b: 1, a: 1}
+    BottomBannerBgTop: {r: 0.32941177, g: 0.23137255, b: 0.69411767, a: 1}
+    BottomBannerBgBottom: {r: 0.2627451, g: 0.18431373, b: 0.5882353, a: 1}
+    ClaimRewardText:
+      TextColor: {r: 0.7019608, g: 0.06666667, b: 0, a: 1}
+      FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    ChallengeIcon:
+      BgColor: {r: 1, g: 0.79607844, b: 0.12941177, a: 1}
+      BgGradientTop: {r: 1, g: 0.79607844, b: 0.12941177, a: 1}
+      BgGradientBottom: {r: 1, g: 0.79607844, b: 0.12941177, a: 0.9019608}
+    ChallengeTierColorData:
+      ProgressBarOverlaySprite: {fileID: 0}
+      ProgressBarOverlayColor: {r: 0, g: 0, b: 0, a: 0}
+      ProgressBarFillColor: {r: 0.8235294, g: 0.25490198, b: 0.7294118, a: 1}
+    EventListColorData:
+      ScoreTypeBg: {r: 0.3137255, g: 0.20784314, b: 0.7254902, a: 1}
+      RewardsInfoBg: {r: 0.1882353, g: 0.12156863, b: 0.45882353, a: 1}
+      LockedOverlay: {r: 0.46149552, g: 0.028034877, b: 0.6603774, a: 0.74509805}
+      LockedInfoBg: {r: 0.33333334, g: 0, b: 0.4862745, a: 1}
+      WidgetBgColorData:
+        Outline: {r: 0.3882353, g: 0.28627452, b: 0.78039217, a: 1}
+        ShadowBottom: {r: 0.33333334, g: 0, b: 0.48627454, a: 1}
+        ShadowLeft: {r: 0.6507761, g: 0.2559185, b: 0.764151, a: 0.8862745}
+        ShadowRight: {r: 0.6509804, g: 0.25490198, b: 0.76470596, a: 0.8784314}
+        HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+        backgroundShadow: {r: 0, g: 0, b: 0, a: 0.25882354}
+        GradientTop: {r: 0.4509804, g: 0.34901962, b: 0.85490197, a: 1}
+        GradientBottom: {r: 0.4509804, g: 0.34901962, b: 0.85490197, a: 1}
+        Stripes: {r: 0.6509804, g: 0.44313726, b: 0.88235295, a: 0.8666667}
+        Glow: {r: 0.5990566, g: 0.9820376, b: 1, a: 1}
+  - ID: schema_super_runner03
+    BackgroundColor: {r: 0.32941177, g: 0.42745098, b: 0.41960785, a: 1}
+    StripedBackgroundColor: {r: 0.33333334, g: 0.85098046, b: 0.19215688, a: 0.5019608}
+    GlowColor: {r: 0.49632502, g: 0.9137255, b: 0.3921568, a: 0.6156863}
+    PrimaryText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: 2db563ef05258c844a1bc602590bd0f1, type: 2}
+    BubbleBackgroundColor: {r: 0.77424806, g: 0.4978195, b: 0.9339623, a: 1}
+    SecondaryText: {r: 0.33333334, g: 0.8509804, b: 0.19215687, a: 1}
+    TimerColorData:
+      Background: {r: 0.20392157, g: 0.6627451, b: 0.09019608, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 0, g: 0, b: 0, a: 0}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    ScoreBg: {r: 0.12941177, g: 0.18431373, b: 0.41960788, a: 1}
+    ScoreText: {r: 1, g: 1, b: 1, a: 1}
+    BottomBannerBgTop: {r: 0.32941177, g: 0.23137255, b: 0.69411767, a: 1}
+    BottomBannerBgBottom: {r: 0.2627451, g: 0.18431373, b: 0.5882353, a: 1}
+    ClaimRewardText:
+      TextColor: {r: 0.7019608, g: 0.06666667, b: 0, a: 1}
+      FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    ChallengeIcon:
+      BgColor: {r: 1, g: 0.79607844, b: 0.12941177, a: 1}
+      BgGradientTop: {r: 1, g: 0.79607844, b: 0.12941177, a: 1}
+      BgGradientBottom: {r: 1, g: 0.79607844, b: 0.12941177, a: 0.9019608}
+    ChallengeTierColorData:
+      ProgressBarOverlaySprite: {fileID: 0}
+      ProgressBarOverlayColor: {r: 0, g: 0, b: 0, a: 0}
+      ProgressBarFillColor: {r: 0.2742079, g: 0.735849, b: 0.37831727, a: 1}
+    EventListColorData:
+      ScoreTypeBg: {r: 0.3137255, g: 0.20784314, b: 0.7254902, a: 1}
+      RewardsInfoBg: {r: 0.1882353, g: 0.12156863, b: 0.45882353, a: 1}
+      LockedOverlay: {r: 0.29436633, g: 0.4245283, b: 0.41411534, a: 0.64705884}
+      LockedInfoBg: {r: 0.11881453, g: 0.2830189, b: 0.20574625, a: 1}
+      WidgetBgColorData:
+        Outline: {r: 0.1194375, g: 0.41509432, b: 0.39175302, a: 1}
+        ShadowBottom: {r: 0.11553933, g: 0.4862745, b: 0, a: 1}
+        ShadowLeft: {r: 0.254902, g: 0.7647059, b: 0.29599074, a: 0.8862745}
+        ShadowRight: {r: 0.254902, g: 0.7647059, b: 0.30097988, a: 0.8784314}
+        HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+        backgroundShadow: {r: 0, g: 0, b: 0, a: 0.25882354}
+        GradientTop: {r: 0.32941177, g: 0.427451, b: 0.41960788, a: 1}
+        GradientBottom: {r: 0.32941177, g: 0.427451, b: 0.41960788, a: 1}
+        Stripes: {r: 0.28554964, g: 0.764151, b: 0.2198736, a: 0.5176471}
+        Glow: {r: 0.6, g: 1, b: 0.8202593, a: 1}
+  - ID: schema_super_runner04
+    BackgroundColor: {r: 0.27450982, g: 0.30980393, b: 0.7921569, a: 1}
+    StripedBackgroundColor: {r: 0.03137255, g: 0.78039217, b: 0.8509804, a: 0.70980394}
+    GlowColor: {r: 0.34509805, g: 0.93333334, b: 0.96862745, a: 0.6156863}
+    PrimaryText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: 2db563ef05258c844a1bc602590bd0f1, type: 2}
+    BubbleBackgroundColor: {r: 0.21960784, g: 0.21176471, b: 0.4117647, a: 1}
+    SecondaryText: {r: 0.27058825, g: 0.83137256, b: 0.9647059, a: 1}
+    TimerColorData:
+      Background: {r: 0.11372549, g: 0.69803923, b: 0.8392157, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 0, g: 0, b: 0, a: 0}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    ScoreBg: {r: 0.1882353, g: 0.12156863, b: 0.45882353, a: 1}
+    ScoreText: {r: 1, g: 1, b: 1, a: 1}
+    BottomBannerBgTop: {r: 0.32941177, g: 0.23137255, b: 0.69803923, a: 1}
+    BottomBannerBgBottom: {r: 0.2627451, g: 0.18039216, b: 0.5882353, a: 1}
+    ClaimRewardText:
+      TextColor: {r: 0.7019608, g: 0.06666667, b: 0, a: 1}
+      FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    ChallengeIcon:
+      BgColor: {r: 1, g: 0.79607844, b: 0.12941177, a: 1}
+      BgGradientTop: {r: 1, g: 0.79607844, b: 0.12941177, a: 1}
+      BgGradientBottom: {r: 1, g: 0.79607844, b: 0.12941177, a: 0.9019608}
+    ChallengeTierColorData:
+      ProgressBarOverlaySprite: {fileID: 0}
+      ProgressBarOverlayColor: {r: 0, g: 0, b: 0, a: 0}
+      ProgressBarFillColor: {r: 0.2742079, g: 0.30980393, b: 0.7921569, a: 1}
+    EventListColorData:
+      ScoreTypeBg: {r: 0.3137255, g: 0.20784314, b: 0.7254902, a: 1}
+      RewardsInfoBg: {r: 0.1882353, g: 0.12156863, b: 0.45882353, a: 1}
+      LockedOverlay: {r: 0.27450982, g: 0.30980393, b: 0.79215693, a: 0.64705884}
+      LockedInfoBg: {r: 0.13725491, g: 0.19607843, b: 0.40392157, a: 1}
+      WidgetBgColorData:
+        Outline: {r: 0.25490198, g: 0.47058824, b: 0.87058824, a: 1}
+        ShadowBottom: {r: 0.18431373, g: 0.22352941, b: 0.6392157, a: 1}
+        ShadowLeft: {r: 0.21568628, g: 0.25882354, b: 0.7490196, a: 0.8862745}
+        ShadowRight: {r: 0.21568628, g: 0.25882354, b: 0.7490196, a: 0.8784314}
+        HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+        backgroundShadow: {r: 0, g: 0, b: 0, a: 0.25882354}
+        GradientTop: {r: 0.27450982, g: 0.30980393, b: 0.7921569, a: 1}
+        GradientBottom: {r: 0.27450982, g: 0.30980393, b: 0.7921569, a: 1}
+        Stripes: {r: 0.34509805, g: 0.93333334, b: 0.96862745, a: 0.3529412}
+        Glow: {r: 0.34509805, g: 0.93333334, b: 0.96862745, a: 0.39607844}
+  _defaultSchemas:
+  - ID: schema_default_marathon
+    BackgroundColor: {r: 0.7058824, g: 0.3529412, b: 0.909804, a: 1}
+    StripedBackgroundColor: {r: 0.9703005, g: 0.9198113, b: 1, a: 0.627451}
+    GlowColor: {r: 1, g: 1, b: 1, a: 0.5882353}
+    PrimaryText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: 2db563ef05258c844a1bc602590bd0f1, type: 2}
+    BubbleBackgroundColor: {r: 0.77424806, g: 0.4978195, b: 0.9339623, a: 1}
+    SecondaryText: {r: 0.12941177, g: 0.18431373, b: 0.41960788, a: 1}
+    TimerColorData:
+      Background: {r: 0.12941177, g: 0.18431373, b: 0.41960785, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 0, g: 0, b: 0, a: 0}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    ScoreBg: {r: 0.12941177, g: 0.18431373, b: 0.41960785, a: 1}
+    ScoreText: {r: 1, g: 1, b: 1, a: 1}
+    BottomBannerBgTop: {r: 0.57254905, g: 0.15294118, b: 0.79607844, a: 1}
+    BottomBannerBgBottom: {r: 0.47843137, g: 0, b: 0.69803923, a: 1}
+    ClaimRewardText:
+      TextColor: {r: 0.7169812, g: 0.037201855, b: 0.037201855, a: 1}
+      FontMaterial: {fileID: 2100000, guid: dc125b65d7f004a4aa7c4fd3133f3013, type: 2}
+    ChallengeIcon:
+      BgColor: {r: 0.7058824, g: 0.3529412, b: 0.9098039, a: 1}
+      BgGradientTop: {r: 0.7058824, g: 0.3529412, b: 0.9098039, a: 1}
+      BgGradientBottom: {r: 0.7058824, g: 0.3529412, b: 0.9098039, a: 0.9019608}
+    ChallengeTierColorData:
+      ProgressBarOverlaySprite: {fileID: 0}
+      ProgressBarOverlayColor: {r: 0, g: 0, b: 0, a: 0}
+      ProgressBarFillColor: {r: 1, g: 1, b: 1, a: 1}
+    EventListColorData:
+      ScoreTypeBg: {r: 0.4784314, g: 0, b: 0.69803923, a: 1}
+      RewardsInfoBg: {r: 0.33333334, g: 0, b: 0.48627454, a: 1}
+      LockedOverlay: {r: 0.46149552, g: 0.028034877, b: 0.6603774, a: 0.74509805}
+      LockedInfoBg: {r: 0.33333334, g: 0, b: 0.4862745, a: 1}
+      WidgetBgColorData:
+        Outline: {r: 0.5882353, g: 0.007843138, b: 0.8588236, a: 1}
+        ShadowBottom: {r: 0.33333334, g: 0, b: 0.48627454, a: 1}
+        ShadowLeft: {r: 0.6507761, g: 0.2559185, b: 0.764151, a: 0.8862745}
+        ShadowRight: {r: 0.6509804, g: 0.25490198, b: 0.76470596, a: 0.8784314}
+        HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+        backgroundShadow: {r: 0, g: 0, b: 0, a: 0.25882354}
+        GradientTop: {r: 0.7725491, g: 0.37647063, b: 0.8862746, a: 1}
+        GradientBottom: {r: 0.7725491, g: 0.37647063, b: 0.8862746, a: 1}
+        Stripes: {r: 1, g: 1, b: 1, a: 0.49019608}
+        Glow: {r: 1, g: 1, b: 1, a: 0.5254902}
+  - ID: schema_default_dailyhighscore
+    BackgroundColor: {r: 0.39607844, g: 0.6039216, b: 0.9843137, a: 1}
+    StripedBackgroundColor: {r: 1, g: 1, b: 1, a: 0.627451}
+    GlowColor: {r: 1, g: 1, b: 1, a: 0.5882353}
+    PrimaryText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: 2db563ef05258c844a1bc602590bd0f1, type: 2}
+    BubbleBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+    SecondaryText: {r: 0.12941177, g: 0.18431373, b: 0.41960788, a: 1}
+    TimerColorData:
+      Background: {r: 0.12941177, g: 0.18431373, b: 0.41960785, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    ScoreBg: {r: 0.12941177, g: 0.18431373, b: 0.41960785, a: 1}
+    ScoreText: {r: 1, g: 1, b: 1, a: 1}
+    BottomBannerBgTop: {r: 0.25490198, g: 0.47058824, b: 0.87058824, a: 1}
+    BottomBannerBgBottom: {r: 0.1764706, g: 0.36862746, b: 0.7176471, a: 1}
+    ClaimRewardText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    ChallengeIcon:
+      BgColor: {r: 0.25490198, g: 0.47058824, b: 0.87058824, a: 1}
+      BgGradientTop: {r: 0.25490198, g: 0.47058824, b: 0.87058824, a: 1}
+      BgGradientBottom: {r: 0.25490198, g: 0.47058824, b: 0.87058824, a: 1}
+    ChallengeTierColorData:
+      ProgressBarOverlaySprite: {fileID: 0}
+      ProgressBarOverlayColor: {r: 0, g: 0, b: 0, a: 0}
+      ProgressBarFillColor: {r: 1, g: 1, b: 1, a: 1}
+    EventListColorData:
+      ScoreTypeBg: {r: 0.27058825, g: 0.37254903, b: 0.69411767, a: 1}
+      RewardsInfoBg: {r: 0.12941177, g: 0.18431373, b: 0.41960788, a: 1}
+      LockedOverlay: {r: 0.13950695, g: 0.27429223, b: 0.5377358, a: 0.74509805}
+      LockedInfoBg: {r: 0.18098077, g: 0.23419663, b: 0.46226418, a: 1}
+      WidgetBgColorData:
+        Outline: {r: 0.10588236, g: 0.50980395, b: 0.73333335, a: 1}
+        ShadowBottom: {r: 0, g: 0.21568629, b: 0.5294118, a: 1}
+        ShadowLeft: {r: 0.21176472, g: 0.43921572, b: 0.7725491, a: 0.83137256}
+        ShadowRight: {r: 0.21176472, g: 0.43921572, b: 0.7725491, a: 0.8352941}
+        HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+        backgroundShadow: {r: 0, g: 0, b: 0, a: 0.27058825}
+        GradientTop: {r: 0.39607844, g: 0.6039216, b: 0.9843137, a: 1}
+        GradientBottom: {r: 0.39607844, g: 0.6039216, b: 0.9843137, a: 1}
+        Stripes: {r: 1, g: 1, b: 1, a: 0.44705883}
+        Glow: {r: 1, g: 1, b: 1, a: 0.5176471}
+  - ID: schema_default_tagteam
+    BackgroundColor: {r: 0.05490196, g: 0.7529412, b: 0.69411767, a: 1}
+    StripedBackgroundColor: {r: 1, g: 1, b: 1, a: 0.627451}
+    GlowColor: {r: 1, g: 1, b: 1, a: 0.5882353}
+    PrimaryText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: 2db563ef05258c844a1bc602590bd0f1, type: 2}
+    BubbleBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+    SecondaryText: {r: 0.12941177, g: 0.18431373, b: 0.41960788, a: 1}
+    TimerColorData:
+      Background: {r: 0.12941177, g: 0.18431373, b: 0.41960785, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    ScoreBg: {r: 0.12941177, g: 0.18431373, b: 0.41960785, a: 1}
+    ScoreText: {r: 1, g: 1, b: 1, a: 1}
+    BottomBannerBgTop: {r: 0.008944447, g: 0.6320754, b: 0.5801479, a: 1}
+    BottomBannerBgBottom: {r: 0, g: 0.4811321, b: 0.43945926, a: 1}
+    ClaimRewardText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    ChallengeIcon:
+      BgColor: {r: 0.05490196, g: 0.7529412, b: 0.69411767, a: 1}
+      BgGradientTop: {r: 0.05490196, g: 0.7529412, b: 0.69411767, a: 1}
+      BgGradientBottom: {r: 0.05490196, g: 0.7529412, b: 0.69411767, a: 1}
+    ChallengeTierColorData:
+      ProgressBarOverlaySprite: {fileID: 0}
+      ProgressBarOverlayColor: {r: 0, g: 0, b: 0, a: 0}
+      ProgressBarFillColor: {r: 0.3571784, g: 0.8018868, b: 0.2004717, a: 1}
+    EventListColorData:
+      ScoreTypeBg: {r: 0.003921569, g: 0.5019608, b: 0.45882356, a: 1}
+      RewardsInfoBg: {r: 0, g: 0.29411766, b: 0.26666668, a: 1}
+      LockedOverlay: {r: 0, g: 0.4716981, b: 0.42767298, a: 0.74509805}
+      LockedInfoBg: {r: 0.008009966, g: 0.33962262, b: 0.31078675, a: 1}
+      WidgetBgColorData:
+        Outline: {r: 0.09019608, g: 0.6, b: 0.54509807, a: 1}
+        ShadowBottom: {r: 0, g: 0.36862746, b: 0.32941177, a: 1}
+        ShadowLeft: {r: 0, g: 0.54901963, b: 0.48627454, a: 0.6509804}
+        ShadowRight: {r: 0, g: 0.54901963, b: 0.4901961, a: 0.6509804}
+        HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+        backgroundShadow: {r: 0, g: 0, b: 0, a: 0.21176471}
+        GradientTop: {r: 0.2392157, g: 0.8000001, b: 0.7411765, a: 1}
+        GradientBottom: {r: 0.2392157, g: 0.8000001, b: 0.7411765, a: 1}
+        Stripes: {r: 1, g: 1, b: 1, a: 0.5372549}
+        Glow: {r: 1, g: 1, b: 1, a: 0.6392157}
+  - ID: schema_default_blue
+    BackgroundColor: {r: 0.26666668, g: 0.69411767, b: 0.9372549, a: 1}
+    StripedBackgroundColor: {r: 1, g: 1, b: 1, a: 0.627451}
+    GlowColor: {r: 1, g: 1, b: 1, a: 0.5882353}
+    PrimaryText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 2100000, guid: 2db563ef05258c844a1bc602590bd0f1, type: 2}
+    BubbleBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+    SecondaryText: {r: 0.12941177, g: 0.18431373, b: 0.41960788, a: 1}
+    TimerColorData:
+      Background: {r: 0.12941177, g: 0.18431373, b: 0.41960785, a: 1}
+      TimeColor: {r: 1, g: 1, b: 1, a: 1}
+      EndsInTimeColor: {r: 1, g: 1, b: 1, a: 1}
+      ClockColor: {r: 1, g: 1, b: 1, a: 1}
+    ScoreBg: {r: 0.12941177, g: 0.18431373, b: 0.41960785, a: 1}
+    ScoreText: {r: 1, g: 1, b: 1, a: 1}
+    BottomBannerBgTop: {r: 0.14509805, g: 0.5921569, b: 0.84313726, a: 1}
+    BottomBannerBgBottom: {r: 0.09019608, g: 0.4862745, b: 0.7176471, a: 1}
+    ClaimRewardText:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    ChallengeIcon:
+      BgColor: {r: 0.26666668, g: 0.69411767, b: 0.9372549, a: 1}
+      BgGradientTop: {r: 0.26666668, g: 0.69411767, b: 0.9372549, a: 1}
+      BgGradientBottom: {r: 0.26666668, g: 0.69411767, b: 0.9372549, a: 1}
+    ChallengeTierColorData:
+      ProgressBarOverlaySprite: {fileID: 0}
+      ProgressBarOverlayColor: {r: 0, g: 0, b: 0, a: 0}
+      ProgressBarFillColor: {r: 1, g: 1, b: 1, a: 1}
+    EventListColorData:
+      ScoreTypeBg: {r: 0.27058825, g: 0.37254903, b: 0.69411767, a: 1}
+      RewardsInfoBg: {r: 0.12941177, g: 0.18431373, b: 0.41960788, a: 1}
+      LockedOverlay: {r: 0.08810965, g: 0.17194735, b: 0.33962262, a: 0.9019608}
+      LockedInfoBg: {r: 0.27058825, g: 0.37254903, b: 0.69411767, a: 1}
+      WidgetBgColorData:
+        Outline: {r: 0.10588236, g: 0.50980395, b: 0.73333335, a: 1}
+        ShadowBottom: {r: 0, g: 0.21568629, b: 0.5294118, a: 1}
+        ShadowLeft: {r: 0.21176472, g: 0.43921572, b: 0.7725491, a: 0.83137256}
+        ShadowRight: {r: 0.21176472, g: 0.43921572, b: 0.7725491, a: 0.8352941}
+        HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+        backgroundShadow: {r: 0, g: 0, b: 0, a: 0.27058825}
+        GradientTop: {r: 0.41176474, g: 0.7686275, b: 0.9686275, a: 1}
+        GradientBottom: {r: 0.41176474, g: 0.7686275, b: 0.9686275, a: 1}
+        Stripes: {r: 1, g: 1, b: 1, a: 0.5058824}
+        Glow: {r: 1, g: 1, b: 1, a: 0.5176471}

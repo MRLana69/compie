@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: SuperRunnerJake_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 23b12ef12c34e904cacca581fabb06a9, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 7450448732f0e6e4a9b3991a9ef88ef2, type: 2}
+    MainMesh: {fileID: 4300000, guid: 2e14a52a68881f54093301403314965d, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: 79771f787a3e7b241ac42f7cb221ac35, type: 2}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: c4005129b7750344496f357c8318995e, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 7
+    _position: {x: 0, y: -4.2, z: -4.629863}
+    _rotation: {x: 356.12015, y: 155.86858, z: 359.54138}
+    _scale: {x: 1.15, y: 1.15, z: 1.15}
+    _useScale: 1

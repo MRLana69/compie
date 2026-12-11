@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e64e4861ebc0a196ef99b97dca1ef3ab, type: 3}
+  m_Name: Shenzhen_Config
+  m_EditorClassIdentifier:
+  Theme: {fileID: 11400000, guid: 7c08490efb236a745b308cd6db7551a9, type: 2}
+  Boundaries: {fileID: 11400000, guid: 3b2a3e8928e31e34db31eb518478a262, type: 2}
+  GuardMesh: {fileID: 4300000, guid: de1a86a75a218274892ee97a4db09ae7, type: 2}
+  DogMesh: {fileID: 4300000, guid: 972bbad503f737f4498fff8e81cb0261, type: 2}
+  GuardAndDogMaterial: {fileID: 2100000, guid: 7e63148940bb1c949a9e8ab3a4df7c2d, type: 2}
+  GuardAnimatorControllerOverride: {fileID: 0}
+  DogAnimatorControllerOverride: {fileID: 0}
+  BackgroundMusic: {fileID: 8300000, guid: c001244491e54514197c261c38231cdb, type: 3}
+  BackgroundMusicVolume: 0.3
+  Lights: {fileID: 2100000, guid: 9d652bbf62b046c49bd40e64333b6962, type: 2}
+  TrainLight: {r: 0.97632426, g: 1, b: 0.90943396, a: 1}
+  ThemeEffects: []
+  BushCollisionColor: {r: 0.09411765, g: 0.509804, b: 0.1764706, a: 1}
+  RollDirtRockColor: {r: 0.5803922, g: 0.53333336, b: 0.43529412, a: 1}
+  RollDirtDustColorMin: {r: 0.40392157, g: 0.3372549, b: 0.21176471, a: 1}
+  RollDirtDustColorMax: {r: 0.5058824, g: 0.43529412, b: 0.2901961, a: 1}
+  FogColor: {r: 0.24705884, g: 0.7372549, b: 0.9921569, a: 1}
+  FogStartDistance: 428
+  FogEndDistance: 784
+  CameraFar: 1100
+  LightDirect: 0.25
+  LightAmbient: 0.75
+  LightDirection: {x: 0, y: 1, z: 0}
+  LightColor: {r: 1, g: 1, b: 1, a: 1}
+  DistanceFromPlayer: 1050
+  OverrideShadowMaterial: {fileID: 2100000, guid: 067ae63d892dc3d4d839119205f0f33f, type: 2}
+  Skybox: {fileID: 2100000, guid: b70d2ad83621659489087c1a298c9abc, type: 2}
+  Limits: {x: 0, y: 0}
+  ForceSkylineToBack: 1
+  BackgroundLayers:
+  - Prefabs:
+    - {fileID: 114703437598541787, guid: 8581e7311a009654184f985135c6e772, type: 2}
+    Style: 2
+    Speed: 0.03
+    Offset: {x: 6, y: 14, z: 10}
+    ColorMode: 1
+    Tint: {r: 0.4575472, g: 0.7772067, b: 1, a: 1}
+    GradientA: {r: 0.9283019, g: 0.97556657, b: 1, a: 1}
+    GradientB: {r: 0.14901961, g: 0.6117647, b: 0.85098046, a: 1}
+  LegendaryPrefabs: []

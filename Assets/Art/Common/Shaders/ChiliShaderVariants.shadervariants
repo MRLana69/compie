@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!200 &20000000
+ShaderVariantCollection:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ChiliShaderVariants
+  m_Shaders:
+  - first: {fileID: 10770, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: UNITY_UI_ALPHACLIP
+        passType: 0
+  - first: {fileID: 66, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9000, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9001, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9002, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9003, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9004, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 10720, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: FOG_LINEAR
+        passType: 0
+  - first: {fileID: 10721, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: FOG_LINEAR
+        passType: 0
+  - first: {fileID: 10752, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: FOG_LINEAR
+        passType: 0
+  - first: {fileID: 4800000, guid: b847cc1cb1a3ab14491fa0934131b750, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 2f0ff77b3946c244ba645cc5ff94a82a, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: bf3729b147f385a45be9ade178da3e9e, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: eb8cb323f9cb062468cfac330d313803, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: FADE_MODE_ALPHA
+        passType: 0
+      - keywords: FADE_MODE_ADDITIVE_SCREEN
+        passType: 0
+      - keywords: REFLECTIONS_ENABLED
+        passType: 0
+      - keywords: DISPLACEMENT_ENABLED
+        passType: 0
+      - keywords: DISPLACEMENT_ENABLED FADE_MODE_MULTIPLY
+        passType: 0
+      - keywords: DISPLACEMENT_ENABLED REFLECTIONS_ENABLED
+        passType: 0
+      - keywords: SCROLL_ENABLED
+        passType: 0
+      - keywords: FADE_MODE_ALPHA TINT_ENABLED
+        passType: 0
+      - keywords: FADE_MODE_ADDITIVE_SCREEN TINT_ENABLED
+        passType: 0
+      - keywords: REFLECTIONS_ENABLED TINT_ENABLED
+        passType: 0
+      - keywords: FADE_MODE_ALPHA REFLECTIONS_ENABLED TINT_ENABLED
+        passType: 0
+      - keywords: DISPLACEMENT_ENABLED FADE_MODE_ADDITIVE_SCREEN TINT_ENABLED
+        passType: 0
+  - first: {fileID: 4800000, guid: fe55907aa11271a42b2ef318ab4e38b3, type: 3}
+    second:
+      variants:
+      - keywords: COLOR_MODE_FULL
+        passType: 0
+  - first: {fileID: 4800000, guid: 32cd07198c80f004b93251719fc261f7, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 74c765715986b7d478ea631d886f7c57, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: RIM_ENABLED
+        passType: 0
+  - first: {fileID: 4800000, guid: ac83e39fd098fbc489daaa4445e154de, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: b822a2ec9ccb68a43bdd5f51b6d9a8c7, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 58f17247595fad349a8818686a97d3bb, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 45d696dd3b1a38047b26d58bf0c9efd6, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: SCREENSPACE_ENABLED
+        passType: 0
+  - first: {fileID: 4800000, guid: 878ce722352c57648b924194b2a74365, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 44e540e314e6a5846a76b7add49b10b5, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: cb2dccb312f867a42bbc79040be149f2, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: OUTLINE_ON UNDERLAY_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: 8bbdce6785770fa4698d60f2a38fa7b7, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0

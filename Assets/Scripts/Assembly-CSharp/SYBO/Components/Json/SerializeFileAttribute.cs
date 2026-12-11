@@ -1,12 +1,14 @@
-using System;
-
 namespace SYBO.Components.Json
 {
-	public class SerializeFileAttribute : Attribute
+	public class SerializeFileAttribute : JsonFieldInfoModifierAttribute
 	{
 		public string SerializedFilename;
 
-		public SerializeFileAttribute(string serializedFilename)
+		public SerializeFileAttribute(string SerializedFilename)
+		{
+		}
+
+		public override void ModifyFieldInfo(JsonFieldInfo fieldInfo)
 		{
 		}
 	}

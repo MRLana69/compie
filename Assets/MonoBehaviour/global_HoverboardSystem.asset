@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d7a001199fcb5b6567e5b387108c063, type: 3}
+  m_Name: global_HoverboardSystem
+  m_EditorClassIdentifier:
+  _defaultSet: default
+  _defaultHoverboardPower: {fileID: 11400000, guid: ccdd4b231714b3f46a6148d269420911, type: 2}
+  _alternativeHoverboardPower: {fileID: 11400000, guid: 16a430f3c20d87c4abff51b5ccda3505, type: 2}
+  _defaultHoverboardPowerEffect: {fileID: 114724804207875695, guid: 392f3777973d61348a37e2b6500b3ac2, type: 2}
+  _powerEffects:
+  - PowerType: 1
+    PowerEffect: {fileID: 114724804207875695, guid: f378fcb59baaa9e468c06e90136106c3, type: 2}
+  - PowerType: 2
+    PowerEffect: {fileID: 114724804207875695, guid: ca59780f8c297224da99a8c862206bd9, type: 2}
+  - PowerType: 3
+    PowerEffect: {fileID: 114724804207875695, guid: 632116e85c081c64db51be7449b61550, type: 2}
+  - PowerType: 4
+    PowerEffect: {fileID: 114724804207875695, guid: 097a36324f88deb4a9714bd716545816, type: 2}
+  - PowerType: 5
+    PowerEffect: {fileID: 114724804207875695, guid: dc1ecfd0a5ae5a046aed61f9ac6d0b96, type: 2}
+  - PowerType: 6
+    PowerEffect: {fileID: 114724804207875695, guid: 7a602d295b9605f41ad22de4b65003e4, type: 2}
+  - PowerType: 7
+    PowerEffect: {fileID: 114724804207875695, guid: 57de41adee3fd3b4db8db158806296b5, type: 2}
+  - PowerType: 8
+    PowerEffect: {fileID: 0}
+  _customPowerEffects:
+  - Id: jumperWithSneakers
+    PowerEffect: {fileID: 114724804207875695, guid: 1e7fba678d8203243922af95db57e7d2, type: 2}
+  - Id: visualEffect
+    PowerEffect: {fileID: 114724804207875695, guid: 429e6c4630d3e784eb085ec1521292cb, type: 2}
+  _customPowerConfigs:
+  - PowerType: 1
+    PauseGroupName: SuperJump
+    PausedByGroupName:
+  _powerVisuals:
+  - PowerType: 1
+    Icon: {fileID: 21300000, guid: 79224f90eb0576c408ee7cb7b5ad75d0, type: 2}
+    BackgroundIconColor: {r: 1, g: 1, b: 1, a: 1}
+    ForegroundIconColor: {r: 0.1514774, g: 0.8679245, b: 0.32206008, a: 1}
+  - PowerType: 2
+    Icon: {fileID: 21300000, guid: f0f79c8f67dfb93459d36ae455553451, type: 2}
+    BackgroundIconColor: {r: 1, g: 1, b: 1, a: 1}
+    ForegroundIconColor: {r: 0.15294118, g: 0.87058824, b: 0.3254902, a: 1}
+  - PowerType: 3
+    Icon: {fileID: 21300000, guid: 4cd9cdd5527bb804b8026b5e0184d6d2, type: 2}
+    BackgroundIconColor: {r: 1, g: 1, b: 1, a: 1}
+    ForegroundIconColor: {r: 1, g: 0.84705883, b: 0, a: 1}
+  - PowerType: 4
+    Icon: {fileID: 21300000, guid: 4cd9cdd5527bb804b8026b5e0184d6d2, type: 2}
+    BackgroundIconColor: {r: 1, g: 1, b: 1, a: 1}
+    ForegroundIconColor: {r: 1, g: 0.8469602, b: 0, a: 1}
+  - PowerType: 5
+    Icon: {fileID: 21300000, guid: 2941f3af8184de14e81f798a6bd70ad6, type: 2}
+    BackgroundIconColor: {r: 1, g: 1, b: 1, a: 1}
+    ForegroundIconColor: {r: 1, g: 0.84705883, b: 0, a: 1}
+  - PowerType: 6
+    Icon: {fileID: 21300000, guid: f33d6f06e25dbe745a7db5aa7676273f, type: 2}
+    BackgroundIconColor: {r: 1, g: 1, b: 1, a: 1}
+    ForegroundIconColor: {r: 0.82828027, g: 0.22459061, b: 0.9716981, a: 1}
+  - PowerType: 7
+    Icon: {fileID: 21300000, guid: d495d8d37e3737f42903d517f806bbf1, type: 2}
+    BackgroundIconColor: {r: 1, g: 1, b: 1, a: 1}
+    ForegroundIconColor: {r: 1, g: 0.44920295, b: 0, a: 1}
+  _mainCharacterSystem: {fileID: 11400000, guid: 6c58ff7c924c9d846b6f6b4a63bb69e2, type: 2}
+  _randomHoverboardPowerEffect: {fileID: 114724804207875695, guid: 5abcdc2bf47dc574b9eb2676abfa4ce4, type: 2}

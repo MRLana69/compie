@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df93a4b2956abfe706bff0fe1ebef108, type: 3}
+  m_Name: superRun
+  m_EditorClassIdentifier:
+  AnimationClipName: superRun
+  MutedOnLayers: 010000000400000002000000
+  KeyFrameInfomation:
+  - Keyframe: 1
+    Audio: {fileID: 11400000, guid: bd6967a7f65c74f43a5e0db37b39179d, type: 2}
+    Callback: 0
+    DurationType: 0
+  - Keyframe: 10
+    Audio: {fileID: 11400000, guid: 6248e144f4f15ae49aedfe7248a28ded, type: 2}
+    Callback: 0
+    DurationType: 0

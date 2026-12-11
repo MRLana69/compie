@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Wayne_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 769d792f46db88240b57edd8a4c99ac6, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 75a1cfae5e6b970449427a3c330d4309, type: 2}
+    MainMesh: {fileID: 4300000, guid: 791dd370858041b42ac052e6d8393a58, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: db451aa7411371244a61931b2300d24d, type: 2}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 24a78162a96d3804c9cc6371e90c6949, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 1
+    _position: {x: 0, y: 0, z: 0}
+    _rotation: {x: -0, y: 0, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0
+  - _placement: 7
+    _position: {x: 0.2, y: -6.27, z: -2.8375466}
+    _rotation: {x: -0, y: 186.51517, z: 0}
+    _scale: {x: 1.4, y: 1.4, z: 1.4}
+    _useScale: 1
+  - _placement: 2
+    _position: {x: 0, y: 0, z: 0.6}
+    _rotation: {x: 0, y: 0, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 1

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: PrinceK_JagOutfit_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 81222057a9a7da349aa74e4156294bbd, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 7ec370204a701de44bc6a2cf72b563b1, type: 2}
+    MainMesh: {fileID: 4300000, guid: dcbf66cf20f91214d86bbed44819fb1d, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 11400000, guid: 5919184ee56a8fd43a072c356220b61a, type: 2}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _idleAnimator: {fileID: 9100000, guid: aeabb21ff8da44e44b6b91a4af3ef2ce, type: 2}

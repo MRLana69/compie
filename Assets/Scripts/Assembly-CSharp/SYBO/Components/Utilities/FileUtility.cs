@@ -1,4 +1,6 @@
+using System;
 using System.Collections.Generic;
+using System.IO;
 
 namespace SYBO.Components.Utilities
 {
@@ -47,6 +49,32 @@ namespace SYBO.Components.Utilities
 		}
 
 		public static void MoveDirectory(string path, string newPath)
+		{
+		}
+
+		public static List<FileInfo> GetAllFilesInDirectoryRecursive(string path)
+		{
+			return null;
+		}
+
+		private static void ProcessDirectory(string path, ref List<FileInfo> fileInfos)
+		{
+		}
+
+		private static void ProcessFile(FileInfo path, ref List<FileInfo> fileInfos)
+		{
+		}
+
+		public static Type[] GetAllDerivedTypes(this AppDomain aAppDomain, Type aType)
+		{
+			return null;
+		}
+
+		public static void DirectoryCopySafe(string sourceDirName, string destDirName, bool copySubDirs)
+		{
+		}
+
+		public static void DirectoryCopy(string sourceDirName, string destDirName, bool copySubDirs)
 		{
 		}
 	}

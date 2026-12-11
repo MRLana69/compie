@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c0aa6db5e9edb357a14d408726504fe, type: 3}
+  m_Name: global_TutorialSystem
+  m_EditorClassIdentifier:
+  _playerMovedEvent: {fileID: 11400000, guid: 2a39125724a50264fbc35d57d86902f1, type: 2}
+  _playerMovedEndEvent: {fileID: 11400000, guid: 8fc54f1b351c75c46b0bd1374fe09a99, type: 2}
+  _mainCharacterSystem: {fileID: 11400000, guid: 6c58ff7c924c9d846b6f6b4a63bb69e2, type: 2}
+  _rewindTime: 1
+  _fakeReviveDelay: 0.7
+  _fakeFallTime: 0.2
+  _fallHeightTarget: 0.2
+  _arrowPrefab: {fileID: 114703437598541787, guid: f24cc169fe543dc43a8a46db440047b6, type: 2}
+  _arrowUpEvent: {fileID: 11400000, guid: e8fc399cbed4dd6469b34889cdfb2a9b, type: 2}
+  _arrowDownEvent: {fileID: 11400000, guid: 1f3b4da5a3dbbd4469b1ca8b9ef5cf78, type: 2}
+  _arrowLeftEvent: {fileID: 11400000, guid: 6e2c9e1c50dad6449a06657157e89113, type: 2}
+  _arrowRightEvent: {fileID: 11400000, guid: 6700e8c73f1de08419f6be1c5dbb0497, type: 2}
+  _hoverboardEnabled: {fileID: 11400000, guid: 3b4c3f0bbb9afb2468984c20fe50393d, type: 2}
+  _rewindCameraConfig: {fileID: 11400000, guid: b17c9380fd35fa244b103a31856ad844, type: 2}
+  _debug: 0

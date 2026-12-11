@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdb25cd6aee2c8d74576c49dc8f4fcc1, type: 3}
+  m_Name: Shenzhen_Boundaries
+  m_EditorClassIdentifier:
+  TrackInfos:
+  - BoundaryType: {fileID: 11400000, guid: e157a754bcca2b143b27b416b78417c7, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 0
+  - BoundaryType: {fileID: 11400000, guid: f8316ab3ddb050546bb1305de3e3dfe2, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 0
+  - BoundaryType: {fileID: 11400000, guid: 9b39d5a4a5d0484419daf1581eebec64, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 0
+  - BoundaryType: {fileID: 11400000, guid: 50041c599b989f64b8d965f941dd95f5, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 0
+  - BoundaryType: {fileID: 11400000, guid: ab6fa38300ab0e145b57669295961134, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 0
+  - BoundaryType: {fileID: 11400000, guid: a34c67725b006504398c819975471390, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 0
+  - BoundaryType: {fileID: 11400000, guid: 8e56e9cccf3afab4a9f5d7fa4d4fe591, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 0
+  - BoundaryType: {fileID: 11400000, guid: bb37923e54e7e2147967a051f5699b87, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 0
+  - BoundaryType: {fileID: 11400000, guid: 6264a5f5c6e91d244b8a8b0decd2e17f, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 0
+  - BoundaryType: {fileID: 11400000, guid: cfb22c54c3d1d03449a089e0583fa03f, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 0
+  - BoundaryType: {fileID: 11400000, guid: 0d9c487eb0176794aaf92d092dc0ab07, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 1
+  - BoundaryType: {fileID: 11400000, guid: 04b42077ce0c32f4088c7dfd4b515418, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 1
+  - BoundaryType: {fileID: 11400000, guid: 41318169ea993d9409adbc48a1117c82, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 1
+  - BoundaryType: {fileID: 11400000, guid: 9dfda1e5b50c2494d9855b3bd62a0a9f, type: 2}
+    SpawnTracks: 1
+    ShowShadows: 1
+  TransitionInfo:
+  - BoundaryType: {fileID: 11400000, guid: 9dfda1e5b50c2494d9855b3bd62a0a9f, type: 2}
+    AssetType: {fileID: 114724804207875695, guid: e59a63d4b33975b45a1457514d957414, type: 2}
+    Transition: 0
+    Probability: 1
+    Exceptions: []
+  - BoundaryType: {fileID: 11400000, guid: 9dfda1e5b50c2494d9855b3bd62a0a9f, type: 2}
+    AssetType: {fileID: 114724804207875695, guid: dd1dbcd1c389c2d4eb3c0e6a0677342e, type: 2}
+    Transition: 1
+    Probability: 1
+    Exceptions: []

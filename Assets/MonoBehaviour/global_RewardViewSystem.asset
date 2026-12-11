@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62b83f2ac34d89168bf53cac052bbf6e, type: 3}
+  m_Name: global_RewardViewSystem
+  m_EditorClassIdentifier:
+  _defaultViews:
+  - _rewardType: 2
+    _viewConfig:
+      value: ui_get_single_reward_view
+  - _rewardType: 1
+    _viewConfig:
+      value: ui_open_lootbox_view
+  - _rewardType: 3
+    _viewConfig:
+      value: ui_get_character_view
+  - _rewardType: 4
+    _viewConfig:
+      value: ui_get_single_reward_view
+  - _rewardType: 5
+    _viewConfig:
+      value: ui_get_board_view
+  - _rewardType: 6
+    _viewConfig:
+      value: ui_get_single_reward_view
+  - _rewardType: 9
+    _viewConfig:
+      value: ui_get_single_reward_view
+  - _rewardType: 10
+    _viewConfig:
+      value: ui_get_single_reward_view
+  _customViewRules:
+  - _rewardType: 2
+    _placement: 12
+    _viewConfig:
+      value: ui_get_single_reward_top_run_view
+  - _rewardType: 2
+    _placement: 5
+    _viewConfig:
+      value: ui_achievement_reward_view
+  - _rewardType: 2
+    _placement: 10
+    _viewConfig:
+      value: ui_season_hunt_reward_view
+  - _rewardType: 4
+    _placement: 10
+    _viewConfig:
+      value: ui_season_hunt_reward_view
+  - _rewardType: 6
+    _placement: 10
+    _viewConfig:
+      value: ui_season_hunt_reward_view
+  - _rewardType: 5
+    _placement: 10
+    _viewConfig:
+      value: ui_season_hunt_reward_board_view
+  - _rewardType: 3
+    _placement: 10
+    _viewConfig:
+      value: ui_season_hunt_reward_character_view
+  - _rewardType: 1
+    _placement: 10
+    _viewConfig:
+      value: ui_season_hunt_reward_lootbox_view
+  - _rewardType: 1
+    _placement: 11
+    _viewConfig:
+      value: ui_character_event_reward_lootbox_view
+  - _rewardType: 10
+    _placement: 7
+    _viewConfig:
+      value: ui_get_single_reward_view

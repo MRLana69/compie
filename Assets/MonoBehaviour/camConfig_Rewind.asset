@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea657a21e16fb8118b131aa09eba9b9b, type: 3}
+  m_Name: camConfig_Rewind
+  m_EditorClassIdentifier:
+  _priority: 99
+  _speed: {x: 15, y: 7.5, z: 200}
+  _offset: {x: 0, y: 33.6, z: -30}
+  _offsetBias: {x: 0.75, y: 1, z: 1}
+  _fieldOfView: 68
+  _applyInstantly: 0
+  _modifiers:
+  - {fileID: 11400000, guid: e74db0ca8724cd34c84f0b814f00aa1f, type: 2}
+  - {fileID: 11400000, guid: 1ec60185ffe6f2f4c8f5400b4efe40f0, type: 2}
+  - {fileID: 11400000, guid: e41a983e2efa730499a64229d95dd103, type: 2}
+  - {fileID: 11400000, guid: cd35c0335ae908741a7b74eb8009e618, type: 2}

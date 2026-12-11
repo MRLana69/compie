@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc07b37293f2566e8983d444ad2a98df, type: 3}
+  m_Name: global_UIItemVisualsSystem
+  m_EditorClassIdentifier:
+  _lootBoxVisuals:
+  - {fileID: 11400000, guid: 57ab471287800bc4e950815ccc04eaa9, type: 2}
+  - {fileID: 11400000, guid: b46c8dbbb89b3804597630341be5a573, type: 2}
+  - {fileID: 11400000, guid: 5d4131bc4375f774f96592496ca80509, type: 2}
+  - {fileID: 11400000, guid: 0495468b81af2674ba43bc68a391b61b, type: 2}
+  _currencyVisuals:
+  - {fileID: 11400000, guid: e9372c89eefaa8440ba4056b0349959c, type: 2}
+  - {fileID: 11400000, guid: 70cc86126a70fb0468d72a4f17c7f05b, type: 2}
+  - {fileID: 11400000, guid: 22f881128991f6f408755065aeb65013, type: 2}
+  - {fileID: 11400000, guid: 6ddcb18ec99a5c841a8a2c1e083ca058, type: 2}
+  - {fileID: 11400000, guid: 507afdd40f2ee6648b231a67e630987f, type: 2}
+  - {fileID: 11400000, guid: c6f8f8f5d9bc6eb4ba3432e2de5fd161, type: 2}
+  - {fileID: 11400000, guid: 1304829181779384bbfe0177cab7bb67, type: 2}
+  - {fileID: 11400000, guid: d285d4a011013974b88d2509a0aad54d, type: 2}
+  - {fileID: 11400000, guid: 8d3cb67dc0497834385416f6a85750d9, type: 2}
+  - {fileID: 11400000, guid: 43d2829afcaaa614ca4b5cff64fc663a, type: 2}
+  - {fileID: 11400000, guid: 62a33d9411e5aae40b37061e9e9b160d, type: 2}
+  - {fileID: 11400000, guid: 481a3c54be7294147b91b6ebbb7a5135, type: 2}
+  _achievementTierIcons:
+  - {fileID: 21300000, guid: e145422c8191f4140b85fe679d6cab86, type: 2}
+  - {fileID: 21300000, guid: 0a225f8d385f00442976a3cd95bac83e, type: 2}
+  - {fileID: 21300000, guid: 0716fc007ab60994fa67880e65f4e051, type: 2}
+  - {fileID: 21300000, guid: 88d35c0b42250394fa52d2835542fe60, type: 2}
+  _trophyVisuals:
+  - {fileID: 11400000, guid: 7d294c5fc40fc034d8d58ad4f2ee571b, type: 2}
+  - {fileID: 11400000, guid: cffdee2a55315be4c8440392701e69fc, type: 2}
+  - {fileID: 11400000, guid: 30fa0b6041ae69c4e86d0a724cab287e, type: 2}
+  - {fileID: 11400000, guid: d96460a9fb74cde4eadb6528181baf56, type: 2}
+  - {fileID: 11400000, guid: f732d313b5232f44ebdad1a4686b6109, type: 2}
+  - {fileID: 11400000, guid: 3b335049b5b43d445868dc964f4194e5, type: 2}
+  - {fileID: 11400000, guid: 37ebc88d75221964e8efc7ef616ef1f3, type: 2}
+  - {fileID: 11400000, guid: 16447d110b1b23848bfc322a0a528323, type: 2}
+  _scoreMultiplierVisuals:
+  - ScoreMultiplierType: 1
+    VisualSet:
+      _icon: {fileID: 21300000, guid: 56ff0ed8c39509142873a0eb2b6d2a36, type: 2}
+      _menuModel: {fileID: 1709254077376921, guid: d64265b67ec9bc7449b7a6517c43a837, type: 2}
+    Id: permanent_score_multiplier
+  - ScoreMultiplierType: 2
+    VisualSet:
+      _icon: {fileID: 21300000, guid: 11f46abfafa2ad444a48b9c8e4387e94, type: 2}
+      _menuModel: {fileID: 1709254077376921, guid: df49ea8fc35a57545aaa3e1a8cdd05b1, type: 2}
+    Id: crew_score_multiplier
+  - ScoreMultiplierType: 3
+    VisualSet:
+      _icon: {fileID: 21300000, guid: cc9831f5b53cc604e8268c057c531baa, type: 2}
+      _menuModel: {fileID: 1709254077376921, guid: c910a119d63dff449928326f0aa02ea1, type: 2}
+    Id: equipped_score_multiplier
+  - ScoreMultiplierType: 4
+    VisualSet:
+      _icon: {fileID: 21300000, guid: 1748fa838eadd444e8caceee4e1622a0, type: 2}
+      _menuModel: {fileID: 1709254077376921, guid: 884c163166628434da519df7544f29e8, type: 2}
+    Id: run_score_multiplier
+  _backgrounds:
+  - {fileID: 21300000, guid: 1891a3e62f4db22458325d13dac91bb7, type: 2}
+  - {fileID: 21300000, guid: 027376f4ec5b7824d906003b2a892130, type: 2}
+  - {fileID: 21300000, guid: 147ea00695957ff4fb0335deafa73ead, type: 2}
+  - {fileID: 21300000, guid: c618c115156563043b1f64cfb2413090, type: 2}
+  - {fileID: 21300000, guid: 79f6d83c2ad1b7845b194b95061078dd, type: 2}
+  - {fileID: 21300000, guid: 23f9e19f14cf5d34b899fdb997f7cf3e, type: 2}
+  - {fileID: 21300000, guid: 90901b01631b61046a5d8fe2ac033e69, type: 2}
+  - {fileID: 21300000, guid: 4eb9e42f9e9b53943903b4d401402ec6, type: 2}
+  _seasonTokenRewardContainer: {fileID: 1709254077376921, guid: 9f975e9ae79ca384592433a1c3e750c0, type: 2}
+  _rewardVisuals:
+  - {fileID: 11400000, guid: 454542c5c3e7e934d946cbff1003bf6e, type: 2}
+  _defaultTokensIcon: {fileID: 21300000, guid: bcf316dc1e47f19409d7c4aa8f4e2901, type: 2}
+  _defaultTrophiesIcon: {fileID: 21300000, guid: 4c3f02a6a772d7f44b2b3b1a0058c8e5, type: 2}

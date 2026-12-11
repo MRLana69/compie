@@ -1,0 +1,52 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/home/ubuntu/tools/ghidra_12.2/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/ubuntu/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/ubuntu/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2038 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 112 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 112 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3772 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Processors/PIC/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Processors/JVM/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/Swift/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/ubuntu/output/unitygame-recovered/il2cpp_pseudocode
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Processors/8051/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/Base/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/BSim/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/PDB/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Processors/DATA/ghidra_scripts
+    /home/ubuntu/tools/ghidra_12.2/Ghidra/Features/GnuDemangler/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /home/ubuntu/output/unitygame-recovered/il2cpp_pseudocode/ghidra-project-forced-reverse/Il2CppNativeChallenge (HeadlessAnalyzer)  
+INFO  Opening project: /home/ubuntu/output/unitygame-recovered/il2cpp_pseudocode/ghidra-project-forced-reverse/Il2CppNativeChallenge (HeadlessProject)  
+INFO  REPORT: Processing project file: /libil2cpp.so (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ForceAndDecompileIl2Cpp.java '/home/ubuntu/output/unitygame-recovered/il2cpp_pseudocode/ChallengeManager_decompiled_reverse.c' '/home/ubuntu/output/unitygame-recovered/il2cpp_pseudocode/ChallengeManager_targets.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/ubuntu/output/unitygame-recovered/il2cpp_pseudocode/ForceAndDecompileIl2Cpp.java (HeadlessAnalyzer)  
+INFO  ForceAndDecompileIl2Cpp.java> BOUNDARY_MISMATCH	0xD4E388	IsAccessInTargetCityFree	00d4e3d0 (GhidraScript)  
+INFO  ForceAndDecompileIl2Cpp.java> BOUNDARY_MISMATCH	0xD4842C	add_OnEliteChallengeJoined	00d484cc (GhidraScript)  
+INFO  ForceAndDecompileIl2Cpp.java> BOUNDARY_MISMATCH	0xD4838C	remove_OnChallengeRewardCollected	00d484cc (GhidraScript)  
+INFO  ForceAndDecompileIl2Cpp.java> BOUNDARY_MISMATCH	0xD482EC	add_OnChallengeRewardCollected	00d484cc (GhidraScript)  
+INFO  ForceAndDecompileIl2Cpp.java> FORCED_BOUNDARIES	129	FAILED	4 (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /libil2cpp.so (HeadlessAnalyzer)  

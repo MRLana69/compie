@@ -1,0 +1,10 @@
+namespace SYBO.Components.UI
+{
+	public enum ProgressBarGrowDirection
+	{
+		Right = 0,
+		Left = 1,
+		Up = 2,
+		Down = 3
+	}
+}

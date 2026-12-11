@@ -1,0 +1,221 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c75ff3f4306e1ee6538b41febca618c, type: 3}
+  m_Name: WeightedScheduler
+  m_EditorClassIdentifier:
+  _entries:
+  - Section: {fileID: 11400000, guid: abfffeac910328343ac0825a6081c425, type: 2}
+    Weight: 0
+    MinimumZ: 0
+    MaximumZ: 200
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 2e4f8a6f9ff4ee644938a8b005e7a26b, type: 2}
+    Weight: 1
+    MinimumZ: 0
+    MaximumZ: 200
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 173433023191adf4bb79e959f1d9acf7, type: 2}
+    Weight: 70
+    MinimumZ: 200
+    MaximumZ: 400
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: e850f9363a126c642a591c0363478309, type: 2}
+    Weight: 100
+    MinimumZ: 200
+    MaximumZ: 4000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: a9d899daf62f74f42bdcb38688b6da13, type: 2}
+    Weight: 100
+    MinimumZ: 200
+    MaximumZ: 4000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 75d1e4c8d20ddbb47be89b043ebc15d0, type: 2}
+    Weight: 100
+    MinimumZ: 200
+    MaximumZ: 4000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 24315f6754c5ff34b810bba650f6252b, type: 2}
+    Weight: 100
+    MinimumZ: 200
+    MaximumZ: 4000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 2608f152fa1237b44b5a880c30dad03a, type: 2}
+    Weight: 100
+    MinimumZ: 200
+    MaximumZ: 4000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: e0360d3d4b9efe5449ea159a50ee11a2, type: 2}
+    Weight: 100
+    MinimumZ: 200
+    MaximumZ: 4000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 11fc30fd269de87418c8e5a865e599c6, type: 2}
+    Weight: 100
+    MinimumZ: 200
+    MaximumZ: 4000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 173433023191adf4bb79e959f1d9acf7, type: 2}
+    Weight: 60
+    MinimumZ: 400
+    MaximumZ: 3000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: fda28ecd7ad57514b9d9c8d7449dea84, type: 2}
+    Weight: 100
+    MinimumZ: 400
+    MaximumZ: 4000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: ca877a130afae384390f73db6c84a853, type: 2}
+    Weight: 300
+    MinimumZ: 3000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 173433023191adf4bb79e959f1d9acf7, type: 2}
+    Weight: 70
+    MinimumZ: 3000
+    MaximumZ: 4000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 173433023191adf4bb79e959f1d9acf7, type: 2}
+    Weight: 55
+    MinimumZ: 4000
+    MaximumZ: 7500
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 254ebc0d1e824af4492e8fbcd4c2c98e, type: 2}
+    Weight: 100
+    MinimumZ: 4000
+    MaximumZ: 7500
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 18bdbf0e9fc22474e90b0548c6a2059b, type: 2}
+    Weight: 200
+    MinimumZ: 4000
+    MaximumZ: 7500
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 976a52d12273d384fb10add840dd1c13, type: 2}
+    Weight: 300
+    MinimumZ: 4000
+    MaximumZ: 7500
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: ff0b8f9d3941a864d8363a7222d916df, type: 2}
+    Weight: 100
+    MinimumZ: 4000
+    MaximumZ: 7500
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 50d2f9e38e423cc448e4cc738c4056da, type: 2}
+    Weight: 100
+    MinimumZ: 4000
+    MaximumZ: 7500
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 67ecbb1f6c383b243a8eba1c1e22b862, type: 2}
+    Weight: 100
+    MinimumZ: 4000
+    MaximumZ: 7500
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: fac1938d01c1cc145921014f3786c7fe, type: 2}
+    Weight: 100
+    MinimumZ: 4000
+    MaximumZ: 7500
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 1567f726e5676814facfe42e14edc9cb, type: 2}
+    Weight: 100
+    MinimumZ: 7500
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 3ceb4e93d007fcc47a36abfbb8df17c1, type: 2}
+    Weight: 100
+    MinimumZ: 7500
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 173433023191adf4bb79e959f1d9acf7, type: 2}
+    Weight: 60
+    MinimumZ: 7500
+    MaximumZ: 8000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 43f285d82004156418c42ea2188c25dd, type: 2}
+    Weight: 100
+    MinimumZ: 8000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: d70ce9aaf669eb642938c6b5873bf69e, type: 2}
+    Weight: 100
+    MinimumZ: 8000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: ad46304aa0f37a743a1281a81247ad2f, type: 2}
+    Weight: 100
+    MinimumZ: 8000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: dba2a484183379846b23bd518dc6778a, type: 2}
+    Weight: 100
+    MinimumZ: 8000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 63544a9b6ac0dd94b8e9d15a72f3b62e, type: 2}
+    Weight: 100
+    MinimumZ: 8000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 173433023191adf4bb79e959f1d9acf7, type: 2}
+    Weight: 80
+    MinimumZ: 8000
+    MaximumZ: 12000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 32ce803c35cacec4a837b921cd359d34, type: 2}
+    Weight: 170
+    MinimumZ: 8000
+    MaximumZ: 12000
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 32ce803c35cacec4a837b921cd359d34, type: 2}
+    Weight: 200
+    MinimumZ: 12000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 1486f00d0c4b1874fbb386adda800a4c, type: 2}
+    Weight: 100
+    MinimumZ: 12000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 5e0fed8161b17c54fb8433fae28f4cdc, type: 2}
+    Weight: 100
+    MinimumZ: 12000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 3907eed8e5e864e46ad481f41de8b6e9, type: 2}
+    Weight: 100
+    MinimumZ: 12000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: d71f7b08d21226a46999a987a35d9e09, type: 2}
+    Weight: 100
+    MinimumZ: 12000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: a3d2c51eb05eaaf4fb63526340daf1cb, type: 2}
+    Weight: 100
+    MinimumZ: 12000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 33ef535ac3cd0b54f99faa841c39403e, type: 2}
+    Weight: 100
+    MinimumZ: 12000
+    MaximumZ: 0
+    RequestedZ: 0
+  - Section: {fileID: 11400000, guid: 173433023191adf4bb79e959f1d9acf7, type: 2}
+    Weight: 55
+    MinimumZ: 12000
+    MaximumZ: 0
+    RequestedZ: 0
+  _introSection: {fileID: 11400000, guid: 994e0eab28a8fda468b01a577dee1230, type: 2}
+  _tutorialSection: {fileID: 11400000, guid: ec652fbaeecd4084d827eb89a55ccae4, type: 2}
+  _fallbackSection: {fileID: 11400000, guid: cf2ed701f2162ab4aae1e6890da61d18, type: 2}
+  _landingSection: {fileID: 11400000, guid: 9d3c6d4478782044e851db9c56559fdc, type: 2}
+  _scheduleLandingEvent: {fileID: 11400000, guid: fda532a6c22078743aeba90a922c9ed2, type: 2}
+  _minimumRepeatDistance: 1900

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: Jay_BlueOutfit_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 675ac6ce99c6d0a458ae036b363be65d, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 23db1fd1ae981f048bec19bdb89b647a, type: 2}
+    MainMesh: {fileID: 4300000, guid: 1edfe4786e53ecb419ea50c4753c52cb, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 11400000, guid: 2172502a9f6708a48afe2cd921170a1d, type: 2}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 1
+  _idleAnimator: {fileID: 9100000, guid: bc7c899c02d57dd40ac09c9d2ca1ee74, type: 2}

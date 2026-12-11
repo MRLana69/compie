@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d90232466af6bc7f1a1f14d1e46a37f, type: 3}
+  m_Name: Harumi_MeowOutfit_Run
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: ffef38cc11328ce49b885e8fd9c0c874, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 3fa9ab006123efd4fbd859db1a8e5c12, type: 2}
+    MainMesh: {fileID: 4300000, guid: b2eed052f376c12418896fabd0f6d043, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 4300000, guid: ee0b4d10cfeecd442b557ac61c172d05, type: 2}
+  _eyeConfig: {fileID: 11400000, guid: cb407529c0e096540af4ad63a50fdee9, type: 2}
+  _props: {fileID: 0}

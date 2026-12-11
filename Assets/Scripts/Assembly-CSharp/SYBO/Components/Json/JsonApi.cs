@@ -1,9 +1,12 @@
 using System;
+using System.Text;
 
 namespace SYBO.Components.Json
 {
 	public class JsonApi
 	{
+		private static string INDENT_STRING;
+
 		public static int BuilderCapacity
 		{
 			get
@@ -20,7 +23,17 @@ namespace SYBO.Components.Json
 			return default;
 		}
 
+		public static object Deserialize(string json, Type type, JsonContext context = null)
+		{
+			return null;
+		}
+
 		public static string Serialize<T>(T obj, JsonContext context = null)
+		{
+			return null;
+		}
+
+		public static string Serialize(object obj, Type type, JsonContext context = null)
 		{
 			return null;
 		}
@@ -81,6 +94,15 @@ namespace SYBO.Components.Json
 		}
 
 		public static void PrepareReflectionForSerialization(params Type[] serializationObjectTypes)
+		{
+		}
+
+		public static string BeautifyJson(string json)
+		{
+			return null;
+		}
+
+		private static void FormatJsonAppendNewLine(bool quoted, StringBuilder sb, int indent)
 		{
 		}
 	}

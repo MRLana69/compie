@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Noon_PinkOutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 7c298a878e1496f44a72fbe8d50aa8ed, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 466292d1632d79646b5ea2a13b72fdfd, type: 2}
+    MainMesh: {fileID: 4300000, guid: a4e6c52e9a9060c49913595948fd09cd, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 1
+  _poseAnimator: {fileID: 22100000, guid: 839a834035d3c29449515b696495a1fd, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 2
+    _position: {x: 0.3, y: 0.75, z: 1}
+    _rotation: {x: 12, y: 0, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 1

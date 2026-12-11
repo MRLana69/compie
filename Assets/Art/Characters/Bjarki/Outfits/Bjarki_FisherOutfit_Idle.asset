@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: Bjarki_FisherOutfit_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 6b1f19d32d7f26249b21da900419198a, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 8278a9a9014289e48bdb385c671b596c, type: 2}
+    MainMesh: {fileID: 4300000, guid: 18c1d99f164860c49a51ff7380160ddd, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: 10eff6c12721831448f7bac7bfee62cc, type: 2}
+  _animatorIndexParameter: 2
+  _idleAnimator: {fileID: 9100000, guid: 10853235b2416de45a25c22c043ed13b, type: 2}

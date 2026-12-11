@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Lauren_TallyOutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 1507b3af6f8b4f948b9d1794ed2b74c2, type: 2}
+    HeadMesh: {fileID: 4300000, guid: e8332073eb5f4e24f9836a6115b64bfe, type: 2}
+    MainMesh: {fileID: 4300000, guid: 061972d760f8cf94f8bde761c758edaa, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 1
+  _poseAnimator: {fileID: 22100000, guid: 964f34011d07eaf45abf69ead07d0c7f, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 7
+    _position: {x: -0.83182, y: -5.5, z: -4.6691}
+    _rotation: {x: 0, y: 171, z: 0}
+    _scale: {x: 1.42392, y: 1.42392, z: 1.42392}
+    _useScale: 0
+  - _placement: 2
+    _position: {x: 0.7, y: 0, z: 0}
+    _rotation: {x: 0, y: 0, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 1

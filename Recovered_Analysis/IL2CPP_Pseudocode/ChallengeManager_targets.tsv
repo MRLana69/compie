@@ -1,0 +1,134 @@
+# RVA	method	C# signature (IL2CPP metadata)
+0xD481AC	add_OnChallengeRewardUnlocked	public void add_OnChallengeRewardUnlocked(ChallengeAnalyticsEvent value) { }
+0xD4824C	remove_OnChallengeRewardUnlocked	public void remove_OnChallengeRewardUnlocked(ChallengeAnalyticsEvent value) { }
+0xD482EC	add_OnChallengeRewardCollected	public void add_OnChallengeRewardCollected(ChallengeAnalyticsEvent value) { }
+0xD4838C	remove_OnChallengeRewardCollected	public void remove_OnChallengeRewardCollected(ChallengeAnalyticsEvent value) { }
+0xD4842C	add_OnEliteChallengeJoined	public void add_OnEliteChallengeJoined(EliteChallengeJoinedAnalyticsEvent value) { }
+0xD484CC	remove_OnEliteChallengeJoined	public void remove_OnEliteChallengeJoined(EliteChallengeJoinedAnalyticsEvent value) { }
+0xD4856C	add_OnEliteChallengeRewardCollected	public void add_OnEliteChallengeRewardCollected(EliteChallengeClaimedAnalyticsEvent value) { }
+0xD4860C	remove_OnEliteChallengeRewardCollected	public void remove_OnEliteChallengeRewardCollected(EliteChallengeClaimedAnalyticsEvent value) { }
+0xD486AC	add_OnChallengeUpdated	public void add_OnChallengeUpdated(Action<string, RewardState> value) { }
+0xD4874C	remove_OnChallengeUpdated	public void remove_OnChallengeUpdated(Action<string, RewardState> value) { }
+0xD487EC	add_OnSkipCooldown	public void add_OnSkipCooldown(Action<string, Currency> value) { }
+0xD4888C	remove_OnSkipCooldown	public void remove_OnSkipCooldown(Action<string, Currency> value) { }
+0xD4892C	add_OnClearChallenge	public void add_OnClearChallenge(Action<ChallengeInstanceData> value) { }
+0xD489CC	remove_OnClearChallenge	public void remove_OnClearChallenge(Action<ChallengeInstanceData> value) { }
+0xD48A6C	add_OnChallengeGroupUpdated	public void add_OnChallengeGroupUpdated(Action<ChallengeInstanceData> value) { }
+0xD48B0C	remove_OnChallengeGroupUpdated	public void remove_OnChallengeGroupUpdated(Action<ChallengeInstanceData> value) { }
+0xD48BAC	add_OnChallengeStartedFirstTime	public void add_OnChallengeStartedFirstTime(Action<ChallengeInstanceData> value) { }
+0xD48C4C	remove_OnChallengeStartedFirstTime	public void remove_OnChallengeStartedFirstTime(Action<ChallengeInstanceData> value) { }
+0xD48CEC	add_OnUpdateChallengeNotifications	public void add_OnUpdateChallengeNotifications(Action value) { }
+0xD48D8C	remove_OnUpdateChallengeNotifications	public void remove_OnUpdateChallengeNotifications(Action value) { }
+0xD48E2C	add_OnCurrentChallengeChanged	public void add_OnCurrentChallengeChanged(Action value) { }
+0xD48ECC	remove_OnCurrentChallengeChanged	public void remove_OnCurrentChallengeChanged(Action value) { }
+0xD48F6C	get_ProgressTracker	public ChallengeProgressTracker get_ProgressTracker() { }
+0xD48F74	get_IsScoreShared	private bool get_IsScoreShared() { }
+0xD48FF8	get_ChallengeInstances	private Dictionary<string, ChallengeInstanceData> get_ChallengeInstances() { }
+0xD4902C	get_Access	public ChallengeAccess get_Access() { }
+0xD49034	set_Access	private void set_Access(ChallengeAccess value) { }
+0xD4903C	get_LastChallengeProgressSnapshot	public ChallengeProgressSnapshot get_LastChallengeProgressSnapshot() { }
+0xD49044	set_LastChallengeProgressSnapshot	private void set_LastChallengeProgressSnapshot(ChallengeProgressSnapshot value) { }
+0xD4904C	NotifyOnClearChallenge	public void NotifyOnClearChallenge(ChallengeInstanceData instanceData) { }
+0xD490BC	.ctor	public void .ctor() { }
+0xD49220	Initialize	public void Initialize() { }
+0xD493C8	HandleProfileLoaded	private void HandleProfileLoaded(ProfileModel profile) { }
+0xD498F0	HandleProfileMerged	private void HandleProfileMerged(ProfileModel profile) { }
+0xD493EC	CheckProfileChallenges	private void CheckProfileChallenges() { }
+0xD49710	HandleGameData	private void HandleGameData() { }
+0xD49948	BuildFromGameData	private bool BuildFromGameData() { }
+0xD4A354	BuildChallengeAndRelatedFromGameData	private bool BuildChallengeAndRelatedFromGameData(string challengeId) { }
+0xD49BC8	BuildChallengeFromGameData	private bool BuildChallengeFromGameData(ChallengeData challengeData) { }
+0xD4A5A0	GetRoundedScoreRequirement	public int GetRoundedScoreRequirement(int baseRequirementScore, float multiplier, int rounding) { }
+0xD4A724	DisableCurrentChallenge	public void DisableCurrentChallenge() { }
+0xD4A740	SetCurrentChallengeFinish	public void SetCurrentChallengeFinish(RunSessionData runSessionData) { }
+0xD4A884	SetCurrentChallenge	public void SetCurrentChallenge(ChallengeInstanceData challengeInstance) { }
+0xD4A978	GetCurrentChallenge	public ChallengeInstanceData GetCurrentChallenge() { }
+0xD4403C	GetChallengeUIData	public ChallengeUIData GetChallengeUIData(string challengeId) { }
+0xD4A980	HasCurrentChallenge	public bool HasCurrentChallenge() { }
+0xD4A990	GetActiveMainChallenges	public List<ChallengeInstanceData> GetActiveMainChallenges() { }
+0xD4AD08	GetMainChallenges	public List<ChallengeInstanceData> GetMainChallenges() { }
+0xD4AEA4	GetActiveChallenges	public List<ChallengeInstanceData> GetActiveChallenges() { }
+0xD4B070	GetAllChallenges	public List<ChallengeInstanceData> GetAllChallenges() { }
+0xD4B0DC	SortChallenges	public void SortChallenges(List<ChallengeInstanceData> challenges) { }
+0xD4B198	CompareChallenges	private int CompareChallenges(ChallengeInstanceData challenge1, ChallengeInstanceData challenge2) { }
+0xD4B210	SkipStage	public void SkipStage(Currency skipPrice, Action<PurchaseEventData> purchaseCallback) { }
+0xD49914	HasPendingChallenge	private bool HasPendingChallenge(string challengeId) { }
+0xD4B31C	HasPendingChallenge	private bool HasPendingChallenge(ChallengeInstanceData challengeInstance) { }
+0xD4A3D8	MergeAllRequirements	private void MergeAllRequirements(ChallengeData challengeData, ChallengeSetEntry challengeSetEntry, out ChallengeRequirements allRequirements) { }
+0xD42ACC	GetChallenge	public ChallengeInstanceData GetChallenge(string challengeId) { }
+0xD4A5FC	TryGetChallenge	public bool TryGetChallenge(string challengeId, out ChallengeInstanceData challengeInstanceData) { }
+0xD4B468	GetCurrentChallenges	public List<ChallengeInstanceData> GetCurrentChallenges() { }
+0xD4B4D4	GetCurrentChallengesByKind	private List<ChallengeInstanceData> GetCurrentChallengesByKind(ChallengeKind kind) { }
+0xD4B67C	GetCurrentSetEndDate	public DateTime GetCurrentSetEndDate(string challengeId) { }
+0xD4B71C	GetClaimAllRewards	public List<RewardItemData> GetClaimAllRewards(ChallengeInstanceData challengeInstance) { }
+0xD4B958	RemoveIfNeeded	public void RemoveIfNeeded(ChallengeInstanceData challengeInstance) { }
+0xD4B830	GetFreeClaimableRewards	private List<RewardItemData> GetFreeClaimableRewards(ChallengeInstanceData challengeInstance) { }
+0xD4BB18	GetFreeClaimableRewards	private List<RewardItemData> GetFreeClaimableRewards(ChallengeInstanceData challengeInstance, bool eliteTiers) { }
+0xD4BC0C	GetTierFromInstance	public RewardTierData GetTierFromInstance(ChallengeInstanceData challengeInstance, RewardTierData tierData) { }
+0xD4BD60	GetFinalStageReward	public RewardItemData GetFinalStageReward(ChallengeInstanceData challengeInstance, out bool wasAvailable) { }
+0xD4BEAC	ClaimReward	public List<RewardItemData> ClaimReward(ChallengeInstanceData challengeInstance, RewardTierData rewardTier, int tierIndex, bool eliteTiers, int groupId = -1) { }
+0xD4C09C	UpdateLastSeenScore	public void UpdateLastSeenScore(ChallengeInstanceData challenge, long score) { }
+0xD4C110	UpdateLocalChallengeProgress	public bool UpdateLocalChallengeProgress(RunSessionData runSessionData) { }
+0xD4C258	UpdateChallengeInstanceProgress	private bool UpdateChallengeInstanceProgress(string challengeId, ChallengeInstanceData challengeInstance, RunSessionData runSessionData) { }
+0xD4C438	ClampStageChallenge	private long ClampStageChallenge(ChallengeInstanceData challengeInstance, long newScore) { }
+0xD4C37C	ScoreForRun	private long ScoreForRun(ChallengeSuccessParameter successParameter, RunSessionData runSessionData) { }
+0xD4C4BC	UpdateChallengeInstance	private bool UpdateChallengeInstance(ChallengeInstanceData challengeInstance, string challengeId, long newScore) { }
+0xD4C5FC	UpdateRewardStates	public void UpdateRewardStates(ChallengeInstanceData challengeInstance, string challengeId, long score) { }
+0xD4C7E4	ShouldSubmitProgress	public bool ShouldSubmitProgress() { }
+0xD4C93C	FetchChallengeGroup	public Task<ChallengeGroup> FetchChallengeGroup(string challengeId, CancellationToken ctx) { }
+0xD499F4	UpdateNewChallengeNotification	private void UpdateNewChallengeNotification(bool newChallengeAvailable) { }
+0xD4CA74	RemoveNewChallengeNotifications	public void RemoveNewChallengeNotifications() { }
+0xD4CAB8	ShowOrRequestCompetitorsAsync	private Task<ChallengeGroup> ShowOrRequestCompetitorsAsync(string challengeId, ChallengeInstanceData challengeInstance, CancellationToken token) { }
+0xD4CC00	CreateChallengeGroupAsync	private Task<ChallengeGroup> CreateChallengeGroupAsync(string challengeId, ChallengeInstanceData challengeInstance, CancellationToken token) { }
+0xD4CD48	GetChallengeGroup	public ChallengeGroup GetChallengeGroup(string challengeId) { }
+0xD4CDE4	RequestChallengeGroup	private Task<ChallengeResponse> RequestChallengeGroup(string challengeId) { }
+0xD4CF28	HandleGroupReceived	private ChallengeGroup HandleGroupReceived(string challengeId, ChallengeGroup challengeGroup, ChallengeInstanceData challengeInstance) { }
+0xD4D2E0	GetDummyMePlayer	public ChallengeMetaPlayer GetDummyMePlayer(ChallengeInstanceData challengeInstance) { }
+0xD4D37C	PackChallengeProgressForSubmission	public ChallengeScore[] PackChallengeProgressForSubmission() { }
+0xD4D700	OnProgressSubmitSuccess	public void OnProgressSubmitSuccess() { }
+0xD4D824	OnProgressSubmitFailed	public void OnProgressSubmitFailed() { }
+0xD4D658	GetSubmissionChallengeId	public string GetSubmissionChallengeId(string challengeId) { }
+0xD4D828	HasUnclaimedExclusiveRewards	public bool HasUnclaimedExclusiveRewards(ChallengeInstanceData instanceData) { }
+0xD4D894	IsCompleteAndClaimed	public bool IsCompleteAndClaimed(ChallengeInstanceData instanceData) { }
+0xD4D8F0	GetFirstUnclaimedOrReadyChallengeIndex	public int GetFirstUnclaimedOrReadyChallengeIndex() { }
+0xD4DAC8	HasAnyActiveChallenge	public bool HasAnyActiveChallenge() { }
+0xD4DC08	GetRunMilestones	public void GetRunMilestones(List<Milestone> milestones) { }
+0xD4DD6C	GetChallengeMilestones	private List<Milestone> GetChallengeMilestones(ChallengeInstanceData challengeInstance) { }
+0xD4E144	GetRunHints	public void GetRunHints(List<RunHint> hints) { }
+0xD4C30C	IsChallengeActive	private bool IsChallengeActive(ChallengeInstanceData challengeInstance) { }
+0xD4E22C	GetChallengeInTargetCity	public ChallengeInstanceData GetChallengeInTargetCity(string targetCity) { }
+0xD43E38	ShouldShowChallengeFTUE	public bool ShouldShowChallengeFTUE(ChallengeInstanceData challengeInstance) { }
+0xD43FB8	MarkChallengeFTUEAsSeen	public void MarkChallengeFTUEAsSeen(ChallengeInstanceData challengeInstance) { }
+0xD4E388	IsAccessInTargetCityFree	public bool IsAccessInTargetCityFree(string targetCity) { }
+0xD4E3D0	GetAccessState	public AccessState GetAccessState(ChallengeInstanceData instanceData, string targetCity) { }
+0xD4E414	GetAccessToTargetCityTimeLeft	public double GetAccessToTargetCityTimeLeft(string targetCity) { }
+0xD41E4C	IsAccessGranted	public bool IsAccessGranted(ChallengeInstanceData instanceData) { }
+0xD4E4FC	PurchaseChallengeAccess	public void PurchaseChallengeAccess(ChallengeInstanceData challengeInstance, Currency payout, float durationHours) { }
+0xD4E6AC	RefundAccessTransaction	public void RefundAccessTransaction(ChallengeInstanceData challengeInstance, Currency payout) { }
+0xD4A664	NeedsToClaimPreviousChallenge	public bool NeedsToClaimPreviousChallenge(ChallengeInstanceData challengeInstance) { }
+0xD4E774	GetChallengeKindActiveSetMapping	public List<ChallengeKindSetsMapping> GetChallengeKindActiveSetMapping(string targetCity) { }
+0xD4EA08	ShowNotificationsByChallenge	public bool ShowNotificationsByChallenge(ChallengeInstanceData instance) { }
+0xD4EAB8	IsRelatedChallenge	public bool IsRelatedChallenge(string challengeID, out ChallengeInstanceData parentChallenge) { }
+0xD44AA4	IsRunning	public bool IsRunning(ChallengeInstanceData instanceData) { }
+0xD4E458	GetTimeLeftInChallenge	public double GetTimeLeftInChallenge(ChallengeInstanceData instanceData) { }
+0xD4ABA0	IsRelatedChallenge	private bool IsRelatedChallenge(ChallengeInstanceData challenge) { }
+0xD4EC28	TestForOptionalMultiplier	public void TestForOptionalMultiplier(RewardTierData tier) { }
+0xD4EC7C	TakeProgressSnapshot	public void TakeProgressSnapshot() { }
+0xD4ED30	IsChallengeItem	public bool IsChallengeItem(IItemData itemData) { }
+0xD4ED58	IsChallengeItem	public bool IsChallengeItem(IItemData itemData, out ChallengeInstanceData instanceData) { }
+0xD4EF14	JoinEliteChallenges	public void JoinEliteChallenges(ChallengeInstanceData instanceData) { }
+0xD4EFE8	TryUnlockEliteReward	public void TryUnlockEliteReward(ChallengeInstanceData instanceData) { }
+0xD4F134	GetEliteChallengeStatus	public EliteChallengeStatus GetEliteChallengeStatus(ChallengeInstanceData instanceData) { }
+0xD4F16C	GetEliteChallengeEligibility	private EliteChallengeStatus GetEliteChallengeEligibility(ChallengeInstanceData instanceData) { }
+0xD4F190	GetRequiredEliteScore	public int GetRequiredEliteScore(ChallengeInstanceData instanceData) { }
+0xD4F1B8	GetActiveBundleId	public string GetActiveBundleId() { }
+0xD4F280	IsProductValidForBundle	private bool IsProductValidForBundle(string value) { }
+0xD4F33C	MarkAdTierAsSeen	public void MarkAdTierAsSeen(ChallengeInstanceData instanceData) { }
+0xD4F3E8	IncreaseChallengeGroup	public bool IncreaseChallengeGroup(ChallengeInstanceData instanceData) { }
+0xD4F6E0	IsChallengeRewardCharacter	public bool IsChallengeRewardCharacter(string characterId, string outfit, out ChallengeInstanceData challengeInstance) { }
+0xD4FC4C	IsChallengeRewardBoard	public bool IsChallengeRewardBoard(string boardId, string upgradeId, out ChallengeInstanceData challengeInstance) { }
+0xD4F774	FindCharacterReward	private RewardItemData FindCharacterReward(CharacterOutfitIdentifier characterOutfit, out ChallengeInstanceData rewardChallenge) { }
+0xD4FCE0	FindBoardReward	public RewardItemData FindBoardReward(BoardUpgradeIdentifier boardUpgrade, out ChallengeInstanceData rewardChallenge) { }
+0xD501B8	GetNextChallengeToShow	public ChallengeInstanceData GetNextChallengeToShow() { }
+0xD50670	GetChallengeFromLastSeenPopup	private ChallengeInstanceData GetChallengeFromLastSeenPopup() { }
+0xD506DC	.cctor	private static void .cctor() { }

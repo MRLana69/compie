@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bff0301f5dcec824b8442263a09839e3, type: 3}
+  m_Name: King_CountOutfit_Idle
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: f8bb279a9ab38784cb13c35961cf7de9, type: 2}
+    HeadMesh: {fileID: 4300000, guid: d6f3fa752085d0b40ab9e4150ae399c6, type: 2}
+    MainMesh: {fileID: 4300000, guid: ac4477d464c596040a53c3dad8fb9c8e, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 4300000, guid: 6b52fc2a9e85a3247a063640248b0565, type: 2}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _idleAnimator: {fileID: 9100000, guid: 886a1b33d01a0bb40b614cc998e2ee18, type: 2}

@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Dylan_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: a3d9a41561594d04db972d75f7084f6a, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 64f728dc6eed97146a4e896b11613d45, type: 2}
+    MainMesh: {fileID: 4300000, guid: f150f0a4332f4d543945b5f943dd5a1d, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: 74706119769bf1b4fa7d5fcc88b8571a, type: 2}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 9e6f4267ee999144a831224c69479fb7, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 22100000, guid: fcf45880776f68740a05f22c4fc1d566, type: 2}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 1
+    _position: {x: -0.017364385, y: -0.24138355, z: -1.3483305}
+    _rotation: {x: 355.54675, y: 345.48553, z: 0.9834462}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0
+  - _placement: 7
+    _position: {x: -0.26000977, y: -5.6753683, z: -4.5911355}
+    _rotation: {x: 353.30533, y: 166.50673, z: 1.602348}
+    _scale: {x: 1.4, y: 1.4, z: 1.4}
+    _useScale: 1
+  - _placement: 2
+    _position: {x: 0.35, y: 0, z: 0.3}
+    _rotation: {x: 0, y: 0, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 1

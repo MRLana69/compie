@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Sofia_TangoOutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: e07d474ee18267348a141fccc112b74d, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 275a4952b8cd5144ca90e27824b1fc62, type: 2}
+    MainMesh: {fileID: 4300000, guid: 28b55e86be238354c86fcf492cc32e70, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 11400000, guid: af12663d3b8f7a44ea1fdcfe8b2423c9, type: 2}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 1624bd31fcd42e448a686cf8101dd2ca, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets: []

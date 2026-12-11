@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bda0548010b72666b9fe23128ca93c8d, type: 3}
+  m_Name: Upgrade_BigKahuna_Glider
+  m_EditorClassIdentifier:
+  _disableOptionalBaseModel: 0
+  _modelAdditions: []
+  _menuAdditions:
+  - GameObject: {fileID: 1709254077376921, guid: 5593c242dda559b42bedc26769661470, type: 2}
+    Position: {x: 0, y: 0, z: 0}
+    Rotation: {x: 0, y: 0, z: 0}
+  _runAdditions:
+  - GameObject: {fileID: 1709254077376921, guid: 204300a7680457f49a2a995d28a9a0e1, type: 2}
+    Position: {x: 0, y: 0, z: 0}
+    Rotation: {x: 0, y: 0, z: 0}
+  _thumbnailAdditions:
+  - GameObject: {fileID: 1709254077376921, guid: 4eb9327b1be9aa04087ce1f5914e2fbd, type: 2}
+    Position: {x: 0, y: 0, z: 0}
+    Rotation: {x: 0, y: 0, z: 0}
+  _animationPriority: 0
+  _runAnimationData: {fileID: 11400000, guid: 5681159b352256c4c98606edf892ac4a, type: 2}
+  _menuIntroAnimations:
+    _state: HoverboardPreviewIntro
+    _animations: []
+    _constraints:
+    - _clip: Custom_SmoothDrift
+      _weight: 1
+  _menuIdleAnimations:
+    _state: HoverboardPreviewIdle
+    _animations: []
+    _constraints:
+    - _clip: Surfboard_L_Run_small
+      _weight: 1
+  _menuUnlockAnimations:
+    _state: HoverboardUnlockIntro
+    _animations: []
+    _constraints: []

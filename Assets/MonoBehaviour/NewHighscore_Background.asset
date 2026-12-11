@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e5d01f5c638306dd2b528de28201538, type: 3}
+  m_Name: NewHighscore_Background
+  m_EditorClassIdentifier:
+  _dynamicBackgroundSettings:
+    ShowParticles: 1
+    Direction: 0
+    ChangeParticleSpeed: 1
+    ParticleSpeedChangeTime: 2
+    ParticleSpeedChangeCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: -0.009030626
+        value: 1.8000686
+        inSlope: -1.669588
+        outSlope: -1.669588
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.046971124
+      - serializedVersion: 3
+        time: 1.0085752
+        value: 0.49796087
+        inSlope: -0.41238922
+        outSlope: -0.41238922
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.06627256
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  _backgroundSchemaId: yellow_background

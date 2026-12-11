@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e57b8846dc6d564715858142c4d0a9a0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _selectionParameter: RandomRoll
+  _animations:
+  - {fileID: 7400000, guid: 85b8c107ce3a40c43a53378383414ea6, type: 2}
+  - {fileID: 7400000, guid: cdb1cfef85612984ea4bfaff28cda632, type: 2}
+  - {fileID: 7400000, guid: 6b67ca43c79f17a41afeaf417523896b, type: 2}
+  - {fileID: 7400000, guid: 277fe9a0796a72b4093d97bee00f491e, type: 2}
+  - {fileID: 7400000, guid: dfa3f0fb4ad6e214380bf329808bee62, type: 2}
+  - {fileID: 7400000, guid: 0f51193e8f92feb4f804f4d68dfe5eb0, type: 2}
+  _state: Roll
+  _onAnimationSelected:
+    m_PersistentCalls:
+      m_Calls: []
+  _defaultToFirst: 0

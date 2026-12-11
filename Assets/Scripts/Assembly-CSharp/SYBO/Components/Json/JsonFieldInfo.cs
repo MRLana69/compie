@@ -9,15 +9,19 @@ namespace SYBO.Components.Json
 
 		public Type ValueType;
 
+		public bool IsKeyField;
+
 		public bool SerializeByKey;
 
 		public bool EnumAsString;
 
-		public string SerializedName;
+		public bool FailOnSizeLimit;
+
+		public bool IgnoreIfDefault;
 
 		public int SizeLimit;
 
-		public bool FailOnSizeLimit;
+		public string SerializedName;
 
 		public string SerializedFileName;
 

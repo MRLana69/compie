@@ -6,9 +6,38 @@ namespace SYBO.Components.Json.Internal
 {
 	public static class JsonReflectionParser
 	{
+		private class AdvancedTypeInfo
+		{
+			public Type IList;
+
+			public Type valueType;
+
+			public ConstructorInfo sizeConstructor;
+
+			public ConstructorInfo fallbackConstructor;
+
+			public bool IDictionary;
+
+			public Type keyType;
+
+			public bool IsValueType;
+
+			private object _emptyArray;
+
+			public object GetEmpty()
+			{
+				return null;
+			}
+		}
+
 		public const string DateTimeFormatString = "yyyy'-'MM'-'dd'T'HH':'mm':'ss.FFFFFFF'Z'";
 
 		public const string DateTimeFormatString2 = "yyyy'-'MM'-'dd'T'HH':'mm':'ss'Z'";
+
+		[ThreadStatic]
+		private static Dictionary<Type, AdvancedTypeInfo> _advancedTypeInfo;
+
+		private static Type[] DefaultListConstructorParameters;
 
 		public static T Deserialize<T>(object json, JsonContext context = null)
 		{
@@ -36,6 +65,11 @@ namespace SYBO.Components.Json.Internal
 
 		public static void CollectReferenceUnknownKeys(Type type, object value, JsonContext context, Dictionary<Type, HashSet<string>> output)
 		{
+		}
+
+		private static AdvancedTypeInfo GetAdvancedTypeInfo(Type type)
+		{
+			return null;
 		}
 
 		public static object ReadReference(Type type, object value, JsonContext context)
@@ -77,6 +111,16 @@ namespace SYBO.Components.Json.Internal
 		{
 		}
 
+		private static bool IsDefaultValue(object value, JsonFieldInfo fieldInfo)
+		{
+			return false;
+		}
+
+		private static object GetDefaultValue(Type t)
+		{
+			return null;
+		}
+
 		private static bool NeedsFileReference(JsonFieldInfo field)
 		{
 			return false;
@@ -91,7 +135,7 @@ namespace SYBO.Components.Json.Internal
 			return null;
 		}
 
-		private static string GetKey(object obj, Type type)
+		private static string GetKey(object obj, Type type, JsonFieldInfo containingField)
 		{
 			return null;
 		}
@@ -116,11 +160,22 @@ namespace SYBO.Components.Json.Internal
 			return null;
 		}
 
-		private static void RecursiveReadField(object obj, FieldInfo field, object jsonValue, JsonContext context)
+		private static void RecursiveReadField(object obj, JsonFieldInfo field, object jsonValue, JsonContext context)
 		{
 		}
 
 		private static object RecursiveReadObject(Type objType, JsonDict json, JsonContext context)
+		{
+			return null;
+		}
+
+		private static object ParseEnum(object value, Type type, out bool success)
+		{
+			success = default;
+			return null;
+		}
+
+		private static object GetEnumIntValue(int value, Type type)
 		{
 			return null;
 		}

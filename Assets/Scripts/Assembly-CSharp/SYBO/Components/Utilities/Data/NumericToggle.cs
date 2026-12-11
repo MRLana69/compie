@@ -16,16 +16,16 @@ namespace SYBO.Components.Utilities.Data
 		[HideInInspector]
 		private bool _isEnabledOriginal;
 
-		[SerializeField]
 		[HideInInspector]
+		[SerializeField]
 		private string _inspectorMessage;
 
-		[SerializeField]
 		[HideInInspector]
+		[SerializeField]
 		private string _inspectorMessageOriginal;
 
-		[SerializeField]
 		[HideInInspector]
+		[SerializeField]
 		private bool _showInspectorMessage;
 
 		public bool IsEnabled

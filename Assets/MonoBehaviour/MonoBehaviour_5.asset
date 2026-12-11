@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e57b8846dc6d564715858142c4d0a9a0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _selectionParameter: RandomLand
+  _animations:
+  - {fileID: 7400000, guid: 018e682b18a15c24ba79e0a5b8d237a9, type: 2}
+  - {fileID: 7400000, guid: 6df143d20e4d23447bc77e62b4dcec23, type: 2}
+  - {fileID: 7400000, guid: d3d415e553f3b094f85e2b91d4ec1234, type: 2}
+  - {fileID: 7400000, guid: c7046584fc3f1b849a7064b75aa49f16, type: 2}
+  _state: Landing
+  _onAnimationSelected:
+    m_PersistentCalls:
+      m_Calls: []
+  _defaultToFirst: 0

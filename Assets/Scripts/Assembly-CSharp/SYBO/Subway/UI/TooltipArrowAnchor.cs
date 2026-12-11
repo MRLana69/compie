@@ -1,0 +1,14 @@
+namespace SYBO.Subway.UI
+{
+	public enum TooltipArrowAnchor
+	{
+		TopLeft = 0,
+		TopCenter = 1,
+		TopRight = 2,
+		MiddleLeft = 3,
+		MiddleRight = 4,
+		BottomLeft = 5,
+		BottomCenter = 6,
+		BottomRight = 7
+	}
+}

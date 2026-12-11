@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Mina_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 8a138b632ab6b554b9952abd95e32f4d, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 901c5b691f5e40f4fa80e8172f0696d5, type: 2}
+    MainMesh: {fileID: 4300000, guid: 6f496cebaf60b334eb81285d97277c67, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 4300000, guid: cc6c253ff9a5e174b9a4bc6692134a61, type: 2}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: 90279c2954009394abaf13cb906ff509, type: 2}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 6c989f5262da67941bf9774467e2092a, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 1
+    _position: {x: -0.78, y: 0, z: -0}
+    _rotation: {x: -0, y: 0, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0
+  - _placement: 7
+    _position: {x: 1.62, y: -6.74, z: -3.13}
+    _rotation: {x: -0, y: 184.48428, z: 0}
+    _scale: {x: 1.5, y: 1.5, z: 1.5}
+    _useScale: 1

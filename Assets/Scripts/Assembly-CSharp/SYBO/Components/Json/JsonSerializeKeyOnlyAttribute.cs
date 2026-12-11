@@ -1,8 +1,9 @@
-using System;
-
 namespace SYBO.Components.Json
 {
-	public class JsonSerializeKeyOnlyAttribute : Attribute
+	public class JsonSerializeKeyOnlyAttribute : JsonFieldInfoModifierAttribute
 	{
+		public override void ModifyFieldInfo(JsonFieldInfo fieldInfo)
+		{
+		}
 	}
 }

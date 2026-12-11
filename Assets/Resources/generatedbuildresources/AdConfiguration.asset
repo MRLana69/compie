@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1373841531, guid: b6a1bfbbe5910f2ecbc0f632c9d57675, type: 3}
+  m_Name: AdConfiguration
+  m_EditorClassIdentifier:
+  _clientCappingConditionalList: {fileID: 11400000, guid: 1df8f142e78d18043bf1ec37d0578f3a, type: 2}
+  _maxAdRequestRetries: 10
+  _debug: 0
+  _validateOnInitialize: 0
+  _rewardedVideo: 1
+  _interstitials: 1
+  _offerwall: 0
+  _banner: 0
+  _rewardedAdRequestConfig:
+    _requestTimeout: 20
+    _availabilityCheckFrequency: 3
+  _interstitialRequestConfig:
+    _requestTimeout: 20
+    _requestRestartDelay: 20
+    _availabilityCheckFrequency: 3
+  _adultAppAgeThreshold: 16
+  _shouldTrackNetworkState: 1
+  _adultIOSAppKey: b428bc55
+  _childIOSAppKey: b428bc55
+  _adultAndroidAppKey: b427299d
+  _childAndroidAppKey: b42596e5
+  _adultAmazonAppKey: e4895939
+  _childAmazonAppKey: e4891fb1
+  _userDataSets: []

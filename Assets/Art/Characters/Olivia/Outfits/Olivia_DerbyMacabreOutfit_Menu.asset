@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Olivia_DerbyMacabreOutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: c6761ae6cc135a1458ea5cce88435e20, type: 2}
+    HeadMesh: {fileID: 4300000, guid: a7210783836166b458eb61af8bc20276, type: 2}
+    MainMesh: {fileID: 4300000, guid: e3ea24db3f54e1a4e8f8489858756efb, type: 2}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 2
+  _poseAnimator: {fileID: 22100000, guid: 02e85b74ce30b0b44941fa392a167fbd, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 1
+    _position: {x: -0.49951172, y: 0, z: 0.043772176}
+    _rotation: {x: 0, y: 3.7434726, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0
+  - _placement: 7
+    _position: {x: 0.78, y: -5.88, z: -3.46}
+    _rotation: {x: -0, y: 180, z: 0}
+    _scale: {x: 1.4, y: 1.4, z: 1.4}
+    _useScale: 1
+  - _placement: 2
+    _position: {x: 0.2, y: 1.2, z: 1.5}
+    _rotation: {x: 20, y: 0, z: -5}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 1

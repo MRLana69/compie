@@ -8,25 +8,59 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: effects_tex_mat_Revive
-  m_Shader: {fileID: 4800000, guid: 3b2fedceb8c333a4fa64e3a4810ad39a, type: 3}
-  m_ShaderKeywords:
+  m_Shader: {fileID: 4800000, guid: f0749e60993f6b4459a54d372e680a54, type: 3}
+  m_ShaderKeywords: BEND_DISABLED FADE_MODE_ALPHA VERTEX_COLORS_ENABLED
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
+  m_CustomRenderQueue: 4030
   stringTagMap: {}
   disabledShaderPasses: []
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+      _AlternateRef:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _AlternateTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
       _MainTex:
-        m_Texture: {fileID: 2800000, guid: f9cf2178f242dea47aaa2236443efae9, type: 3}
+        m_Texture: {fileID: 2800000, guid: 26335a1a36a683f4c9857cf7d8dbec38, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _RefCube:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Floats:
-      _ColorMultiplier: 1
+      FADE_MODE: 1
+      _CullMode: 2
+      _Displacement: 0
+      _DstMode: 10
+      _FogMultiplier: 0
+      _HasAlternateColors: 0
+      _HasDisplacement: 0
+      _HasFogMultiplier: 0
+      _HasMultiplier: 0
+      _HasOffset: 0
+      _HasReflections: 0
+      _HasRim: 0
+      _HasScroll: 0
+      _HasTint: 0
+      _HasVertexColors: 1
+      _Multiplier: 1
+      _RimAmount: 1.5
+      _RimPower: 2.75
+      _SrcMode: 5
+      _ZTest: 2
+      _ZWrite: 0
     m_Colors:
-      _Color: {r: 1, g: 1, b: 0, a: 1}
-      _Distort: {r: -0.0005, g: -0.00029999999, b: 0, a: 0}
-      _MainColor: {r: 0.3358209, g: 0.26067215, b: 0, a: 1}
+      _AlternateRefColor: {r: 1, g: 1, b: 1, a: 1}
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _RefColor: {r: 1, g: 1, b: 1, a: 1}
+      _RefDir: {r: 1, g: 0, b: 0, a: 1}
+      _ScrollSpeed: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []

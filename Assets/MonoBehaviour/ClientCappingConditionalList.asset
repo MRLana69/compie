@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 284009747, guid: d88f93b0760ee4e1f660a2ad39098e1a, type: 3}
+  m_Name: ClientCappingConditionalList
+  m_EditorClassIdentifier:
+  _placementConditionals:
+  - _placementName: ReviveWithAd
+    _conditional: {fileID: 11400000, guid: d01f57cadeb53c949bb33b46d5feaff4, type: 2}
+  _rewardedAdConditionals:
+  - {fileID: 11400000, guid: 7a20b331a5d75b74f972862b0cb17a04, type: 2}
+  _interstitialConditionals: []

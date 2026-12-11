@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Harumi_Default_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: c089a23c6eff19f4aade1d0534dfe08b, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 3fa9ab006123efd4fbd859db1a8e5c12, type: 2}
+    MainMesh: {fileID: 4300000, guid: b2eed052f376c12418896fabd0f6d043, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 4300000, guid: f7ba1ca6d081c8b4fbb5b1d2e168e715, type: 2}
+  _eyeConfig: {fileID: 11400000, guid: cb407529c0e096540af4ad63a50fdee9, type: 2}
+  _props: {fileID: 0}
+  _animatorIndexParameter: 0
+  _poseAnimator: {fileID: 22100000, guid: 9406da1877817364aad44363289641e2, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 0}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets:
+  - _placement: 1
+    _position: {x: 0.38778704, y: -9.10759E-05, z: -2.1494546}
+    _rotation: {x: 8.290872, y: 356.85922, z: 1.6893249}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 0
+  - _placement: 7
+    _position: {x: 1.33, y: -5.93, z: 0}
+    _rotation: {x: 0, y: 193.31123, z: 0}
+    _scale: {x: 1.5, y: 1.5, z: 1.5}
+    _useScale: 1
+  - _placement: 2
+    _position: {x: 0.2, y: 0.9, z: 0}
+    _rotation: {x: 15, y: 0, z: 0}
+    _scale: {x: 1, y: 1, z: 1}
+    _useScale: 1

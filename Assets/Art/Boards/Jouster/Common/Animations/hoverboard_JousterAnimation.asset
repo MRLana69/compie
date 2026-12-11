@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7e15bd07da667bd8013e4b6cf1a1ea3, type: 3}
+  m_Name: hoverboard_JousterAnimation
+  m_EditorClassIdentifier:
+  _stateAnimations:
+  - _state: LaneChangeLeft
+    _animations: []
+    _constraints:
+    - _clip: h_left
+      _weight: 1
+  - _state: LaneChangeRight
+    _animations: []
+    _constraints:
+    - _clip: h_right
+      _weight: 1
+  - _state: Roll
+    _animations: []
+    _constraints:
+    - _clip: Hoverboard_L_Down1
+      _weight: 1
+    - _clip: Hoverboard_L_Down2
+      _weight: 1
+  - _state: Run
+    _animations: []
+    _constraints:
+    - _clip: h_run
+      _weight: 1
+    - _clip: Hoverboard_M_Run_small
+      _weight: 1
+  - _state: GetOnBoard
+    _animations: []
+    _constraints:
+    - _clip: h_skate_on
+      _weight: 1
+  - _state: Jump
+    _animations: []
+    _constraints:
+    - _clip: h_jump
+      _weight: 1
+    - _clip: h_jump3_bs360grab
+      _weight: 1
+    - _clip: h_jump5_Impossible_flip
+      _weight: 1
+    - _clip: h_jump2_kickflip_flip
+      _weight: 1
+    - _clip: h_jump7_heelflip_flip
+      _weight: 1
+    - _clip: h_jump4_360_flip
+      _weight: 1
+    - _clip: h_jump6_nollie
+      _weight: 1
+    - _clip: h_jump9_fs360grab
+      _weight: 1
+    - _clip: h_jump10_heel360_flip
+      _weight: 1
+    - _clip: h_jump11_fs_salto
+      _weight: 1
+    - _clip: Hoverboard_L_Backflip_grab
+      _weight: 1
+    - _clip: Hoverboard_M_bs_tailgrab_footkick
+      _weight: 1
+    - _clip: Hoverboard_M_360_pop_Shove_it
+      _weight: 1
+    - _clip: Hoverboard_M_Frontflip
+      _weight: 1
+    - _clip: DareDevil_Jump_Airwalk
+      _weight: 1
+    - _clip: Hoverboard_M_Gazelle_Flip
+      _weight: 1
+  - _state: Landing
+    _animations: []
+    _constraints:
+    - _clip: h_landing
+      _weight: 1
+  - _state: GrindLanding
+    _animations: []
+    _constraints:
+    - _clip: h_Grind1_land
+      _weight: 1
+    - _clip: h_Grind2_land
+      _weight: 1
+    - _clip: h_Grind3_land
+      _weight: 1
+    - _clip: Hoverboard_M_Grind4_land
+      _weight: 1

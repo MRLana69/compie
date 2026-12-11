@@ -7,19 +7,24 @@ namespace SYBO.Components.Utilities
 	public class SerializableSystemType : ISerializationCallbackReceiver
 	{
 		[SerializeField]
-		private string _assemblyQualifiedName;
+		private string _typeName;
 
-		private Type _systemType;
+		[SerializeField]
+		private string _typeFullName;
 
-		public Type SystemType
+		[SerializeField]
+		private string _assemblyHint;
+
+		public Type SystemType { get; set; }
+
+		public string ShortTypeName => null;
+
+		public string FullTypeName => null;
+
+		public string SourceAssembly => null;
+
+		public SerializableSystemType(string shortName, string fullName, string assemblyHint)
 		{
-			get
-			{
-				return null;
-			}
-			set
-			{
-			}
 		}
 
 		public SerializableSystemType(Type systemType)
@@ -41,6 +46,11 @@ namespace SYBO.Components.Utilities
 			return 0;
 		}
 
+		public override string ToString()
+		{
+			return null;
+		}
+
 		void ISerializationCallbackReceiver.OnAfterDeserialize()
 		{
 		}
@@ -57,6 +67,11 @@ namespace SYBO.Components.Utilities
 		public static bool operator !=(SerializableSystemType a, SerializableSystemType b)
 		{
 			return false;
+		}
+
+		public static implicit operator Type(SerializableSystemType serialized)
+		{
+			return null;
 		}
 	}
 }

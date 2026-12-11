@@ -1,0 +1,172 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ecd26c90f73174f6934a490e79c69a7, type: 3}
+  m_Name: CurrencySaleWidgetColorSchemaGroup
+  m_EditorClassIdentifier:
+  _schemas: []
+  _defaultSchemas:
+  - ID: schema_default_currency_blue
+    Headline:
+      TextColor: {r: 0, g: 0, b: 0, a: 0}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0, g: 0, b: 0, a: 0}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.12941177, g: 0.5529412, b: 0.78431374, a: 1}
+      ShadowBottom: {r: 0.007843138, g: 0.29803923, b: 0.54901963, a: 1}
+      ShadowLeft: {r: 0.12941177, g: 0.55309683, b: 0.78431374, a: 0.627451}
+      ShadowRight: {r: 0.12941177, g: 0.5529412, b: 0.78431374, a: 0.627451}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.21960784}
+      GradientTop: {r: 0.4117647, g: 0.76862746, b: 0.96862745, a: 1}
+      GradientBottom: {r: 0.4117647, g: 0.76862746, b: 0.96862745, a: 1}
+      Stripes: {r: 1, g: 1, b: 1, a: 0.23529412}
+      Glow: {r: 1, g: 1, b: 1, a: 0.92156863}
+    BannerBg: {r: 1, g: 0.69803923, b: 0.08235294, a: 1}
+    BannerText: {r: 0.50980395, g: 0.16078432, b: 0.08627451, a: 1}
+    PurchasedBannerBg: {r: 0.1254902, g: 0.14901961, b: 0.36862746, a: 1}
+    PurchasedBannerText: {r: 1, g: 1, b: 1, a: 1}
+    ProductText: {r: 0.10196079, g: 0.16862746, b: 0.5019608, a: 1}
+    DiscountProductText: {r: 0, g: 0, b: 0, a: 0}
+    CrossingOut: {r: 0, g: 0, b: 0, a: 0}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0.12941177, g: 0.5529412, b: 0.78431374, a: 0.5803922}
+    HeadlineText: {r: 0, g: 0, b: 0, a: 0}
+    DescriptionText: {r: 0, g: 0, b: 0, a: 0}
+    TimerColorData:
+      Background: {r: 0, g: 0, b: 0, a: 0}
+      TimeColor: {r: 0, g: 0, b: 0, a: 0}
+      EndsInTimeColor: {r: 0, g: 0, b: 0, a: 0}
+      ClockColor: {r: 0, g: 0, b: 0, a: 0}
+  - ID: schema_default_currency_orange
+    Headline:
+      TextColor: {r: 0, g: 0, b: 0, a: 0}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 0, g: 0, b: 0, a: 0}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 0.74509805, g: 0.30588236, b: 0, a: 1}
+      ShadowBottom: {r: 0.8396226, g: 0.36102942, b: 0.027723404, a: 1}
+      ShadowLeft: {r: 0.735849, g: 0.386034, b: 0.14231041, a: 0.7019608}
+      ShadowRight: {r: 0.7372549, g: 0.38431376, b: 0.14117648, a: 0.6392157}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.22745098}
+      GradientTop: {r: 1, g: 0.5647059, b: 0, a: 1}
+      GradientBottom: {r: 1, g: 0.5647059, b: 0, a: 1}
+      Stripes: {r: 1, g: 0.9137255, b: 0.39215687, a: 1}
+      Glow: {r: 1, g: 1, b: 1, a: 0.8156863}
+    BannerBg: {r: 0.64705884, g: 0.06666667, b: 0.13725491, a: 1}
+    BannerText: {r: 1, g: 1, b: 1, a: 1}
+    PurchasedBannerBg: {r: 0.1254902, g: 0.14901961, b: 0.36862746, a: 1}
+    PurchasedBannerText: {r: 1, g: 1, b: 1, a: 1}
+    ProductText: {r: 0.101960786, g: 0.16862746, b: 0.5019608, a: 1}
+    DiscountProductText: {r: 1, g: 1, b: 1, a: 1}
+    CrossingOut: {r: 0.1764706, g: 0.1764706, b: 0.1764706, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0.74509805, g: 0.30588236, b: 0, a: 0.6156863}
+    HeadlineText: {r: 0, g: 0, b: 0, a: 0}
+    DescriptionText: {r: 0, g: 0, b: 0, a: 0}
+    TimerColorData:
+      Background: {r: 0, g: 0, b: 0, a: 0}
+      TimeColor: {r: 0, g: 0, b: 0, a: 0}
+      EndsInTimeColor: {r: 0, g: 0, b: 0, a: 0}
+      ClockColor: {r: 0, g: 0, b: 0, a: 0}
+  - ID: schema_default_coins_weekend
+    Headline:
+      TextColor: {r: 1, g: 0.6666667, b: 0, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 1, g: 0.7372549, b: 0, a: 1}
+      ShadowBottom: {r: 0.15477037, g: 0.24605183, b: 0.6981132, a: 1}
+      ShadowLeft: {r: 0.20784315, g: 0.2901961, b: 0.69803923, a: 0.78039217}
+      ShadowRight: {r: 0.20784315, g: 0.2901961, b: 0.69803923, a: 0.70980394}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.27058825}
+      GradientTop: {r: 0.20784314, g: 0.2901961, b: 0.69803923, a: 1}
+      GradientBottom: {r: 0.20784314, g: 0.2901961, b: 0.69803923, a: 1}
+      Stripes: {r: 0.3019608, g: 0.41568628, b: 1, a: 1}
+      Glow: {r: 1, g: 1, b: 1, a: 0.6509804}
+    BannerBg: {r: 1, g: 0.67058825, b: 0.098039225, a: 1}
+    BannerText: {r: 0.50980395, g: 0.16078432, b: 0.08627451, a: 1}
+    PurchasedBannerBg: {r: 0.1137255, g: 0.13333334, b: 0.32941177, a: 1}
+    PurchasedBannerText: {r: 1, g: 1, b: 1, a: 1}
+    ProductText: {r: 1, g: 1, b: 1, a: 0.84313726}
+    DiscountProductText: {r: 1, g: 0.6666667, b: 0, a: 1}
+    CrossingOut: {r: 0.7803922, g: 0.09019608, b: 0.011764707, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0.15294118, g: 0.24705882, b: 0.69803923, a: 0.68235296}
+    HeadlineText: {r: 1, g: 0.7372549, b: 0, a: 1}
+    DescriptionText: {r: 1, g: 1, b: 1, a: 1}
+    TimerColorData:
+      Background: {r: 1, g: 0.7372549, b: 0, a: 1}
+      TimeColor: {r: 0.5254902, g: 0.1254902, b: 0.003921569, a: 1}
+      EndsInTimeColor: {r: 0.5254902, g: 0.1254902, b: 0.003921569, a: 1}
+      ClockColor: {r: 0.5254902, g: 0.1254902, b: 0.003921569, a: 1}
+  - ID: schema_default_keys_weekend
+    Headline:
+      TextColor: {r: 1, g: 0.8588236, b: 0, a: 1}
+      FontMaterial: {fileID: 0}
+    Description:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    BackgroundColorsData:
+    - Outline: {r: 1, g: 0.7372549, b: 0, a: 1}
+      ShadowBottom: {r: 0.6226415, g: 0.11454255, b: 0.11454255, a: 1}
+      ShadowLeft: {r: 0.654902, g: 0.18823531, b: 0.18823531, a: 0.70980394}
+      ShadowRight: {r: 0.654902, g: 0.18823531, b: 0.18823531, a: 0.6117647}
+      HighlightTop: {r: 1, g: 1, b: 1, a: 1}
+      backgroundShadow: {r: 0, g: 0, b: 0, a: 0.5686275}
+      GradientTop: {r: 0.654902, g: 0.18823531, b: 0.18823531, a: 1}
+      GradientBottom: {r: 0.654902, g: 0.18823531, b: 0.18823531, a: 1}
+      Stripes: {r: 0.54901963, g: 0.14509805, b: 0.14509805, a: 1}
+      Glow: {r: 1, g: 1, b: 1, a: 0.77254903}
+    BannerBg: {r: 0.64705884, g: 0.06666667, b: 0.13725491, a: 1}
+    BannerText: {r: 1, g: 1, b: 1, a: 1}
+    PurchasedBannerBg: {r: 0.11372549, g: 0.13333334, b: 0.32941177, a: 1}
+    PurchasedBannerText: {r: 1, g: 1, b: 1, a: 1}
+    ProductText: {r: 1, g: 1, b: 1, a: 1}
+    DiscountProductText: {r: 0.9725491, g: 0.81568635, b: 0.04705883, a: 1}
+    CrossingOut: {r: 0.67058825, g: 0.039215688, b: 0.10980393, a: 1}
+    PriceFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    InspectFontData:
+      TextColor: {r: 1, g: 1, b: 1, a: 1}
+      FontMaterial: {fileID: 0}
+    PurchaseDisplayBackgroundColor: {r: 0.62352943, g: 0.11372549, b: 0.11372549, a: 0.68235296}
+    HeadlineText: {r: 1, g: 0.8588236, b: 0, a: 1}
+    DescriptionText: {r: 1, g: 1, b: 1, a: 1}
+    TimerColorData:
+      Background: {r: 1, g: 0.7372549, b: 0, a: 1}
+      TimeColor: {r: 0.5254902, g: 0.1254902, b: 0.003921569, a: 1}
+      EndsInTimeColor: {r: 0.5254902, g: 0.1254902, b: 0.003921569, a: 1}
+      ClockColor: {r: 0.5254902, g: 0.1254902, b: 0.003921569, a: 1}

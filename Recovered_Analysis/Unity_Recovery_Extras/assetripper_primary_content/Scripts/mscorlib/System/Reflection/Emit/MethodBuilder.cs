@@ -1,0 +1,56 @@
+using System.Globalization;
+
+namespace System.Reflection.Emit;
+
+public abstract class MethodBuilder : MethodInfo
+{
+	public override MethodAttributes Attributes => MethodAttributes.PrivateScope;
+
+	public override Type DeclaringType => null;
+
+	public override string Name => null;
+
+	public override RuntimeMethodHandle MethodHandle => default;
+
+	public override Type ReflectedType => null;
+
+	public ILGenerator GetILGenerator()
+	{
+		return null;
+	}
+
+	public override ParameterInfo[] GetParameters()
+	{
+		return null;
+	}
+
+	public override MethodInfo GetBaseDefinition()
+	{
+		return null;
+	}
+
+	public override object[] GetCustomAttributes(bool inherit)
+	{
+		return null;
+	}
+
+	public override object[] GetCustomAttributes(Type attributeType, bool inherit)
+	{
+		return null;
+	}
+
+	public override MethodImplAttributes GetMethodImplementationFlags()
+	{
+		return MethodImplAttributes.IL;
+	}
+
+	public override object Invoke(object obj, BindingFlags invokeAttr, Binder binder, object[] parameters, CultureInfo culture)
+	{
+		return null;
+	}
+
+	public override bool IsDefined(Type attributeType, bool inherit)
+	{
+		return false;
+	}
+}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9aa0aef34735a88d064a686f82b45377, type: 3}
+  m_Name: Akira_EyesConfig
+  m_EditorClassIdentifier:
+  _forceResetSettings: 0
+  _blinkSettings:
+    Enable: 1
+    BlinkDuration: 0.15
+    MinTimeBetweenBlinks: 0.4
+    MaxTimeBetweenBlinks: 5.7
+  _focusSettings:
+    Enable: 1
+    EyeMaterialIndex: 1
+    FocusAreaSize: {x: 25, y: 10.24}
+    TextureOffsetLimit: {x: 0.5, y: 0.5}
+    OutOfFocusOffsetDecrease: {x: 0.1, y: 0.1}
+    FocusShiftDuration: 8
+    MaxTimeBetweenShifts: 2.02
+    MinTimeBetweenShifts: 0.6

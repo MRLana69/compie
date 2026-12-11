@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 703d7ef1e6b08402983da357bd97cb8f, type: 3}
+  m_Name: global_BoosterSystem
+  m_EditorClassIdentifier:
+  _activePowerups: {fileID: 11400000, guid: 45dd5dfc8b7a4444d9e6c1d54bccdaa0, type: 2}
+  _boosterViewWindow: 5
+  _activateHeadstartEvent: {fileID: 11400000, guid: 1857bb9632a60d84589e7d2affb9635c, type: 2}
+  _headstartEngagedEvent: {fileID: 11400000, guid: cda49e7ed158ab84398420483698f63f, type: 2}
+  _headstartIncreasedEvent: {fileID: 11400000, guid: 06731c56981b85f4d8b117e3b0490b37, type: 2}
+  _headstartEndedEvent: {fileID: 11400000, guid: 35e759bf22db33240995f915e70fa88e, type: 2}
+  _scheduleLandingEvent: {fileID: 11400000, guid: fda532a6c22078743aeba90a922c9ed2, type: 2}
+  _landingPlacedEvent: {fileID: 11400000, guid: 0dd23ab5a91bbe54ebb73d1ec0c52522, type: 2}
+  _playerQuitRunEvent: {fileID: 11400000, guid: dd98e2eebf6d67f42bf1d755dbe831d1, type: 2}
+  _speedChangeEventChannel: {fileID: 11400000, guid: 6c560b23eca80994db1f4dd555e2b720, type: 2}
+  _heightAdjustTime: 1.5
+  _headstartTiers:
+  - Duration: 6
+    FlightSpeed: 400
+    LandSpeed: 110
+    LandSpeedOffset: 0.01
+    Height: 95
+  - Duration: 8
+    FlightSpeed: 550
+    LandSpeed: 160
+    LandSpeedOffset: 0.5
+    Height: 95
+  - Duration: 10
+    FlightSpeed: 700
+    LandSpeed: 220
+    LandSpeedOffset: 1
+    Height: 95
+  _currentHeadstartDuration: {fileID: 11400000, guid: f790d7874d936764b98bd06f567e3f71, type: 2}
+  _spawnIds:
+  - {fileID: 11400000, guid: 74c375cf1934e2a4a8202f9b963a15b3, type: 2}
+  - {fileID: 11400000, guid: f6414a8eeadb99e4ca47a9e537c00603, type: 2}
+  - {fileID: 11400000, guid: 22292190ab11b74499710ecc3d1c3208, type: 2}
+  _despawnerPrefab: {fileID: 114724804207875695, guid: 0f761fc55ec5222489a440b3dbaf9df8, type: 2}
+  _activateScoreBoosterEvent: {fileID: 11400000, guid: 516e7673fca8b104f9a35e5764ea4143, type: 2}
+  _scoreBoosterAddedEvent: {fileID: 11400000, guid: 6eaa969092f94344fad00f5fb4fa126a, type: 2}
+  _boosterTierMultiplier: 050000000600000007000000

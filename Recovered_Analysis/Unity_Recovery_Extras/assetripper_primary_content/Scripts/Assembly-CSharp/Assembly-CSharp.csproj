@@ -1,0 +1,76 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <NoStandardLib>True</NoStandardLib>
+    <AppendTargetFrameworkToOutputPath>False</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>False</AppendRuntimeIdentifierToOutputPath>
+    <DisableImplicitConfigurationDefines>True</DisableImplicitConfigurationDefines>
+    <DisableImplicitFrameworkDefines>True</DisableImplicitFrameworkDefines>
+    <DisableImplicitFrameworkReferences>True</DisableImplicitFrameworkReferences>
+    <DisableTransitiveProjectReferences>True</DisableTransitiveProjectReferences>
+    <DisableImplicitNamespaceImports>True</DisableImplicitNamespaceImports>
+    <EnsureRuntimePackageDependencies>False</EnsureRuntimePackageDependencies>
+    <AddAdditionalExplicitAssemblyReferences>False</AddAdditionalExplicitAssemblyReferences>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="../UnityEngine.CoreModule/UnityEngine.CoreModule.csproj" />
+    <ProjectReference Include="../mscorlib/mscorlib.csproj" />
+    <ProjectReference Include="../UnityEngine.AnimationModule/UnityEngine.AnimationModule.csproj" />
+    <ProjectReference Include="../SYBO.Ads/SYBO.Ads.csproj" />
+    <ProjectReference Include="../SYBO.Tower/SYBO.Tower.csproj" />
+    <ProjectReference Include="../DOTween/DOTween.csproj" />
+    <ProjectReference Include="../UnityEngine.PhysicsModule/UnityEngine.PhysicsModule.csproj" />
+    <ProjectReference Include="../System/System.csproj" />
+    <ProjectReference Include="../UnityEngine.UI/UnityEngine.UI.csproj" />
+    <ProjectReference Include="../UnityEngine.AudioModule/UnityEngine.AudioModule.csproj" />
+    <ProjectReference Include="../System.Core/System.Core.csproj" />
+    <ProjectReference Include="../Unity.TextMeshPro/Unity.TextMeshPro.csproj" />
+    <ProjectReference Include="../SYBO.Network.Connection/SYBO.Network.Connection.csproj" />
+    <ProjectReference Include="../SYBO.Core.Storage/SYBO.Core.Storage.csproj" />
+    <ProjectReference Include="../System.Net.Http/System.Net.Http.csproj" />
+    <ProjectReference Include="../SYBO.Auth.Meta/SYBO.Auth.Meta.csproj" />
+    <ProjectReference Include="../SYBO.Build/SYBO.Build.csproj" />
+    <ProjectReference Include="../SYBO.CrossPromo/SYBO.CrossPromo.csproj" />
+    <ProjectReference Include="../UnityEngine.VideoModule/UnityEngine.VideoModule.csproj" />
+    <ProjectReference Include="../UnityEngine.UIModule/UnityEngine.UIModule.csproj" />
+    <ProjectReference Include="../SYBO.Core.Logging/SYBO.Core.Logging.csproj" />
+    <ProjectReference Include="../Unity.Notifications.Android/Unity.Notifications.Android.csproj" />
+    <ProjectReference Include="../UnityEngine.Purchasing/UnityEngine.Purchasing.csproj" />
+    <ProjectReference Include="../UnityEngine.Purchasing.Stores/UnityEngine.Purchasing.Stores.csproj" />
+    <ProjectReference Include="../SYBO.Vendor.UTF8Json/SYBO.Vendor.UTF8Json.csproj" />
+    <ProjectReference Include="../UnityEngine.GameCenterModule/UnityEngine.GameCenterModule.csproj" />
+    <ProjectReference Include="../Firebase.App/Firebase.App.csproj" />
+    <ProjectReference Include="../SYBO.Build.Testlab/SYBO.Build.Testlab.csproj" />
+    <ProjectReference Include="../Firebase.Messaging/Firebase.Messaging.csproj" />
+    <ProjectReference Include="../Firebase.Analytics/Firebase.Analytics.csproj" />
+    <ProjectReference Include="../UnityEngine.Physics2DModule/UnityEngine.Physics2DModule.csproj" />
+    <ProjectReference Include="../Unity.Timeline/Unity.Timeline.csproj" />
+    <ProjectReference Include="../UnityEngine.ParticleSystemModule/UnityEngine.ParticleSystemModule.csproj" />
+    <ProjectReference Include="../SYBO.Core.Settings/SYBO.Core.Settings.csproj" />
+    <ProjectReference Include="../SYBO.Auth.Amazon/SYBO.Auth.Amazon.csproj" />
+    <ProjectReference Include="../SYBO.Auth.Facebook/SYBO.Auth.Facebook.csproj" />
+    <ProjectReference Include="../SYBO.Auth.GameCenter/SYBO.Auth.GameCenter.csproj" />
+    <ProjectReference Include="../SYBO.Auth.GooglePlayGames/SYBO.Auth.GooglePlayGames.csproj" />
+    <ProjectReference Include="../SYBO.Auth.AppleSignIn/SYBO.Auth.AppleSignIn.csproj" />
+    <ProjectReference Include="../Unity.ResourceManager/Unity.ResourceManager.csproj" />
+    <ProjectReference Include="../UnityEngine.TextRenderingModule/UnityEngine.TextRenderingModule.csproj" />
+    <ProjectReference Include="../UnityEngine.UnityWebRequestModule/UnityEngine.UnityWebRequestModule.csproj" />
+    <ProjectReference Include="../Firebase.RemoteConfig/Firebase.RemoteConfig.csproj" />
+    <ProjectReference Include="../SYBO.Addressables/SYBO.Addressables.csproj" />
+    <ProjectReference Include="../UnityEngine.AndroidJNIModule/UnityEngine.AndroidJNIModule.csproj" />
+    <ProjectReference Include="../System.Runtime.Serialization/System.Runtime.Serialization.csproj" />
+  </ItemGroup>
+</Project>

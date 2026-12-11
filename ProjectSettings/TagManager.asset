@@ -4,26 +4,10 @@
 TagManager:
   serializedVersion: 2
   tags:
-  - HitMovingTrain
-  - RollBarrier
-  - JumpBarrier
-  - HitTrain
   - Ground
-  - Station
-  - Subway
-  - TrackEvent
   - Stumble
-  - JumpHighBarrier
-  - Pickup
-  - HitTrainRamp
-  - HitBarrierStandard
-  - HitBarrierJump
-  - HitBarrierRoll
-  - HitPillar
-  - HitGates
-  - HitStationPlatform
-  - HitBlocker
-  - TrackEventTrigger
+  - MovingTrain
+  - Ramp
   layers:
   - Default
   - TransparentFX
@@ -33,30 +17,30 @@ TagManager:
   - UI
   - 
   - 
-  - Clouds
-  - Ramp
-  - Hit
+  - PostProcessing
   - Character
-  - Background
-  - RENDERTEXTURE
-  - Guard
-  - Particles
-  - Unremovable
-  - TutorialTrigger
-  - TrackEvent
-  - TrackEventTrigger
+  - Environment
+  - Entity
+  - EntityTrigger
+  - CharacterTrigger
+  - CharacterNoCollision
+  - Magnetizer
+  - 3DUI
+  - FrontUI
+  - 3DUIOrtho
+  - RenderTexture
+  - Ground
+  - UpperFloor
   - Pickup
-  - SkateparkSetPiece
-  - Coin
   - 
-  - 3DOverlay
-  - CELEBRATION
-  - 2DOVERLAYCLIP
-  - LoadScreenLayer
-  - 2DOVERLAY
-  - 3DCLIP
-  - 2DGUI
-  - 3DGUI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   m_SortingLayers:
   - name: Default
     uniqueID: 0

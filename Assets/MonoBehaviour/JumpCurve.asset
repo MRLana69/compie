@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3595aea2812b601607e2845064d8af5, type: 3}
+  m_Name: JumpCurve
+  m_EditorClassIdentifier:
+  _animationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 3.7148983
+      outSlope: 3.7148983
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.025359316
+    - serializedVersion: 3
+      time: 1.0001183
+      value: -0.0042814054
+      inSlope: -3.9689682
+      outSlope: -3.9689682
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.049629424
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _zScale: 98.4
+  _yScale: 19.9
+  _fixedLengthOffset: 3.6

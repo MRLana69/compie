@@ -5,8 +5,6 @@ namespace SYBO.Components.Utilities
 {
 	public abstract class SingletonMonoBehaviour : MonoBehaviour
 	{
-		public static string LogCategoryName;
-
 		public int ID => 0;
 
 		public bool IsDestroyed { get; internal set; }
@@ -30,22 +28,10 @@ namespace SYBO.Components.Utilities
 		{
 			return null;
 		}
-
-		public static void LogFormat(int level, string format, params object[] args)
-		{
-		}
-
-		public static void LogWarningFormat(string format, params object[] args)
-		{
-		}
-
-		public static void LogErrorFormat(string format, params object[] args)
-		{
-		}
 	}
 	public abstract class SingletonMonoBehaviour<T> : SingletonMonoBehaviour where T : SingletonMonoBehaviour<T>
 	{
-		private bool _isSingletonInitialized;
+		private bool _isInitialized;
 
 		private bool _isSingletonInitializing;
 
@@ -53,16 +39,7 @@ namespace SYBO.Components.Utilities
 
 		private static T _instance;
 
-		internal bool IsInitialized
-		{
-			get
-			{
-				return false;
-			}
-			set
-			{
-			}
-		}
+		public virtual bool IsInitialized => false;
 
 		public static T Instance
 		{

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d962dea5613e682c609c328e7ac6891, type: 3}
+  m_Name: AnalyticsEventController
+  m_EditorClassIdentifier:
+  _helper: {fileID: 11400000, guid: f3e566715603d9747ada5978111c727f, type: 2}
+  _isInPlaystate: {fileID: 11400000, guid: 36cf1176c2094c54ba295389ae2f27cf, type: 2}
+  _gameStartedEvent: {fileID: 11400000, guid: baa27bc5df0b7db438162403e3779237, type: 2}
+  _characterStumbleEvent: {fileID: 11400000, guid: 302e844a7fe82e649882b7ad84e2564e, type: 2}
+  _characterStumbleTwiceEvent: {fileID: 11400000, guid: 0b5ebd21712717e4dacb8b8be87df5b9, type: 2}
+  _characterHitEvent: {fileID: 11400000, guid: 38b4aee8f310c8a4ba37a9bd513933ce, type: 2}
+  _characterHitByMovingTrainEvent: {fileID: 11400000, guid: a6431e4698f8c78468ce7207fb0d72f4, type: 2}
+  _playerQuitRunEvent: {fileID: 11400000, guid: dd98e2eebf6d67f42bf1d755dbe831d1, type: 2}
+  _wordHuntLetterPickedUp: {fileID: 11400000, guid: 514ef8db51861c14c9f9f15b3be7d802, type: 2}
+  _boxOpenedEvent: {fileID: 11400000, guid: f32ed086324032f419c50eebfce3cdb4, type: 2}
+  _hoverboardUsedEvent: {fileID: 11400000, guid: 3b4c3f0bbb9afb2468984c20fe50393d, type: 2}
+  _hoverboardHitEvent: {fileID: 11400000, guid: 622966e018ed31041814d6e6569b20a8, type: 2}
+  _headstartsUsedEvent: {fileID: 11400000, guid: 35e759bf22db33240995f915e70fa88e, type: 2}
+  _scoreBoosterUsedEvent: {fileID: 11400000, guid: 6eaa969092f94344fad00f5fb4fa126a, type: 2}
+  _tokenCollectedEvent: {fileID: 11400000, guid: 766abf0c00e1a3a458359328c419a1b2, type: 2}
+  _keyCollectedEvent: {fileID: 11400000, guid: 91ad09cc8fe004c43b7f9a1a82487318, type: 2}
+  _coinsCollectedEvent: {fileID: 0}
+  _boxCollectedEvent: {fileID: 11400000, guid: 64f08735856b0a545a5b412d0d44cdd7, type: 2}

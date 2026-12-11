@@ -6,5 +6,15 @@ namespace SYBO.Components.Utilities
 		{
 			return null;
 		}
+
+		public static string SafeSubString(this string value, int start, int count)
+		{
+			return null;
+		}
+
+		public static string Slice(this string source, int start, int end)
+		{
+			return null;
+		}
 	}
 }

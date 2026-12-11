@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bda0548010b72666b9fe23128ca93c8d, type: 3}
+  m_Name: Upgrade_BassBlaster_Jumper
+  m_EditorClassIdentifier:
+  _disableOptionalBaseModel: 1
+  _modelAdditions:
+  - GameObject: {fileID: 1709254077376921, guid: 8bba22fca02c17f45912ed220b4520ad, type: 2}
+    Position: {x: 0, y: 0, z: 0}
+    Rotation: {x: 0, y: 0, z: 0}
+  _menuAdditions:
+  - GameObject: {fileID: 1709254077376921, guid: 3895b81efd98f2042b291581a9e9b964, type: 2}
+    Position: {x: 0, y: 0, z: 0}
+    Rotation: {x: 0, y: 0, z: 0}
+  _runAdditions:
+  - GameObject: {fileID: 1709254077376921, guid: 3dd924f83a90ca34ea1b4f2a98e0ec8c, type: 2}
+    Position: {x: 0, y: 0, z: 0}
+    Rotation: {x: 0, y: 0, z: 0}
+  _thumbnailAdditions: []
+  _animationPriority: 1
+  _runAnimationData: {fileID: 11400000, guid: b003a5546a1745642b12c3e92e204a09, type: 2}
+  _menuIntroAnimations:
+    _state: HoverboardPreviewIntro
+    _animations: []
+    _constraints:
+    - _clip: Custom_SuperJump
+      _weight: 1
+  _menuIdleAnimations:
+    _state: HoverboardPreviewIdle
+    _animations: []
+    _constraints:
+    - _clip: Hoverboard_M_Run_small
+      _weight: 1
+  _menuUnlockAnimations:
+    _state: HoverboardUnlockIntro
+    _animations: []
+    _constraints: []

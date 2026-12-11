@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d652ce8b8025bd29565069608b1a5e5, type: 3}
+  m_Name: MagnetLevel1
+  m_EditorClassIdentifier:
+  DurationType: 0
+  ActivationType: 0
+  BaseDuration: 10
+  BaseCooldown: 0
+  PowerId: Magnet
+  EffectPrefabs:
+  - {fileID: 114724804207875695, guid: 614eb30ce0b366b42a630b1477104e10, type: 2}
+  MutexGroupName: Magnet
+  PauseGroupName:
+  PausedByGroupName:
+  PausedBy: []
+  PausedByHeadstart: 0
+  ActivePropertyValues: []
+  PassivePropertyValues: []
+  OnActivated:
+  - {fileID: 11400000, guid: 926bb82e3cc56fa408d5a9804adacb24, type: 2}
+  OnDeactivated: []
+  OnExpired:
+  - {fileID: 11400000, guid: de26976f0a2ea4649bdef9837db8517f, type: 2}
+  - {fileID: 11400000, guid: 78f2a8d093355a54c8dc507b55a2c80d, type: 2}
+  IsRegularBoard: 0
+  IsRandomBoard: 0
+  IsFlightPower: 0

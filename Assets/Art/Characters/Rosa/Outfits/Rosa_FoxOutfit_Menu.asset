@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31888b08e31a3b70b2289e5e780c87e3, type: 3}
+  m_Name: Rosa_FoxOutfit_Menu
+  m_EditorClassIdentifier:
+  _visuals:
+    Material: {fileID: 2100000, guid: 0b580827e3d4e5340828a74670ec1191, type: 2}
+    HeadMesh: {fileID: 4300000, guid: 6e35248cc6e57094498a2f0131ef0600, type: 2}
+    MainMesh: {fileID: 4300000, guid: 1db0546b24f816742ace39ae9501a340, type: 2}
+    ExtraMesh:
+      On: 1
+      Value: {fileID: 4300000, guid: c69e73becabff734b9d6a5d73ad1e8c1, type: 2}
+  _eyeConfig: {fileID: 0}
+  _props: {fileID: 1709254077376921, guid: e9d2c874dd90e8d4db64848f637e5a9a, type: 2}
+  _animatorIndexParameter: 1
+  _poseAnimator: {fileID: 22100000, guid: e90823437d32b914d87e75019b6f2362, type: 2}
+  _customizePoseVisuals: 0
+  _visualsForPoseAnimator:
+    Material: {fileID: 0}
+    HeadMesh: {fileID: 0}
+    MainMesh: {fileID: 0}
+    ExtraMesh:
+      On: 0
+      Value: {fileID: 0}
+  _menuAnimator: {fileID: 22100000, guid: d51708229c452e84fadf215f11c57b63, type: 2}
+  _showPropsForMenuAnimator: 0
+  _screenOffsets: []

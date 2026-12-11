@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  m_Layer: 0
+  m_Name: StateMachine
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 957e564b9f612d4f27f7aec19511de66, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _startState: 1
+  _noChangeState: 0
+  _eventContainer: {fileID: 114618682377417806}
+  _variablesContainer: {fileID: 114703437598541787}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f158d2cac74888575e7bf91f48a5608, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  PlayerStartedRun: {fileID: 11400000, guid: 73d510f33e04ccf4da947afaba87c2a3, type: 2}
+  GameStartedRun: {fileID: 11400000, guid: baa27bc5df0b7db438162403e3779237, type: 2}
+  CharacterDied: {fileID: 11400000, guid: f374f5cc28165b646bbe0f7a3ed4139c, type: 2}
+  PlayerStartedRevive: {fileID: 11400000, guid: d1b9d1c79c0564e429463c3887896d89, type: 2}
+  PlayerStartedReviveAd: {fileID: 11400000, guid: 74914c8c8689bcb42be5825e04e71b88, type: 2}
+  GameReviveAdWatchSuccess: {fileID: 11400000, guid: 4cf1425dca756e54f85d222212f4a421, type: 2}
+  GameReviveAdWatchFailure: {fileID: 11400000, guid: 1932e0e602ce2de44a184f0c4734ba7e, type: 2}
+  GameCountdownStarted: {fileID: 11400000, guid: 248fd262c9632054eb7ee7b11f541042, type: 2}
+  PlayerRevived: {fileID: 11400000, guid: 951f328a98f4396458633d6a3b901dff, type: 2}
+  GameUnpaused: {fileID: 11400000, guid: 84f605fe077a9594c86f04d0bb63a8d8, type: 2}
+  PlayerPausedRun: {fileID: 11400000, guid: 8d83d33f68aa8f1458c597a5c21d78b4, type: 2}
+  PlayerUnpausedRun: {fileID: 11400000, guid: ffe3af37d880ca84c91d78f3f82be236, type: 2}
+  GamedEndedRun: {fileID: 11400000, guid: 7a8710e7b27174e4eaba1d6b9ff8801e, type: 2}
+  PlayerQuitRun: {fileID: 11400000, guid: dd98e2eebf6d67f42bf1d755dbe831d1, type: 2}
+  Initialized: {fileID: 11400000, guid: 90cc328e5202afe4193933c84ea1530f, type: 2}
+  StartBeingMoved: {fileID: 11400000, guid: 2a39125724a50264fbc35d57d86902f1, type: 2}
+  EndBeingMoved: {fileID: 11400000, guid: 8fc54f1b351c75c46b0bd1374fe09a99, type: 2}
+  PlayerGetCurrencyPause: {fileID: 11400000, guid: a5075126b63070d4fa0101cb6db1c27d, type: 2}
+  PlayerGetCurrencyUnpause: {fileID: 11400000, guid: 0f6cdcd84b947384590d5a67f088252f, type: 2}
+  InitializationFinishedEvent: {fileID: 11400000, guid: 90cc328e5202afe4193933c84ea1530f, type: 2}
+  RunPlayStateEntered: {fileID: 11400000, guid: 8a668ab3c8dc66145918b120cca8966f, type: 2}
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31041094656076cceca97bd49942dbb2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  PauseCountdown: {fileID: 11400000, guid: 721aa59a0757327468c3831fbaf03ff5, type: 2}
+  RunPaused: {fileID: 11400000, guid: 57adcbc3aae11c043a76bbdb0e4475b9, type: 2}
+  CountdownActive: {fileID: 11400000, guid: 7316cae22e3540b4db669f6acd1da680, type: 2}
+  IsInPlayState: {fileID: 11400000, guid: 36cf1176c2094c54ba295389ae2f27cf, type: 2}
+  ActivePowerups: {fileID: 11400000, guid: 45dd5dfc8b7a4444d9e6c1d54bccdaa0, type: 2}
+  JetpackCoinSpawner: {fileID: 11400000, guid: 657f79d51fecd42428a213b51c1986ed, type: 2}
+  AnalyticsHelper: {fileID: 11400000, guid: f3e566715603d9747ada5978111c727f, type: 2}
+  MissionTargetHelper: {fileID: 11400000, guid: b4563bb0c8526144c87084bf14a869d2, type: 2}
