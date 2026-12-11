@@ -54,7 +54,7 @@ internal static class RecoveryDiagnostics
             Debug.Log("Recovery diagnostics found no missing MonoBehaviour components. Report: " + report);
     }
 
-    internal static ScanResult ScanProject()
+    private static ScanResult ScanProject()
     {
         ScanResult result = new ScanResult();
 
