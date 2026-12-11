@@ -1,28 +1,57 @@
 # Unity Build Automation: estado e uso da reconstrução
 
-## Pasta candidata
+## Raiz e versão do projeto
 
-O AssetRipper 2.0.0 exportou um projeto Unity com estrutura de projeto em:
+A raiz do projeto que o UBA deve receber é a raiz deste repositório, onde estão `Assets/`, `Packages/` e `ProjectSettings/`. As cenas habilitadas em `ProjectSettings/EditorBuildSettings.asset` são:
 
-`assetripper_unity_project/ExportedProject/`
+- `Assets/Scenes/Bootstrap.unity`
+- `Assets/Scenes/Main.unity`
 
-Essa pasta contém `ProjectSettings/ProjectVersion.txt` com Unity `2020.3.30f1`, `Packages/manifest.json`, `Assets/`, arquivos `.meta`, duas cenas em `EditorBuildSettings.asset` (`Assets/Scenes/Bootstrap.unity` e `Assets/Scenes/Main.unity`), 2.084 prefabs exportados, 6.060 assets `.asset` e 2.584 arquivos `.cs`. É a raiz que deve ser testada/fornecida ao Unity Editor ou a um pipeline de build; não a pasta pai que contém os resultados da recuperação.
+Há 2.084 prefabs exportados na árvore atual.
 
-## Limitação determinante: os scripts são stubs
+**Não confundir a versão do APK com a versão do projeto reconstruído:**
 
-Os arquivos C# gerados não preservam a lógica original do jogo. O código nativo IL2CPP e os metadados foram analisados pelo Il2CppDumper e pelo Cpp2IL integrado ao AssetRipper; 71.878 definições de métodos foram mapeadas. Ainda assim, no código exportado, métodos de gameplay aparecem com corpo vazio ou retorno constante/default. A exportação separada `assetripper_primary_content/` também foi inspecionada e apresenta a mesma limitação.
+- APK original: Unity `2020.3.30f1`, conforme a análise do APK.
+- Projeto atualmente versionado: `2022.3.62f3`, conforme `ProjectSettings/ProjectVersion.txt`.
+- Tentativa UBA analisada: o log confirma que o agente montou e executou Unity `2022.3.62f3`.
 
-Por exemplo, em `ChallengeManager.cs`, métodos de consulta retornam `null`/`false` e métodos de atualização ficam vazios. Isso permite inspecionar nomes, tipos e estrutura, mas não recria o comportamento do jogo. Se Unity conseguir compilar o projeto exportado após resolver dependências, o resultado ainda não será equivalente nem funcional como o APK original.
+O README antigo sugeria 2020.3.30f1 como editor do projeto, mas isso não corresponde ao `ProjectVersion.txt` da raiz atual. Não force downgrade para 2020.3 sem testar uma cópia separada; uma migração de projeto não é determinada apenas pela versão de Unity usada para criar o APK.
 
-## O build foi validado?
+## O que o log UBA realmente demonstra
 
-Não. O ambiente não tem Unity Editor nem acesso configurado a um job do Unity Build Automation, então não foi executado um build real. A árvore contém os arquivos de projeto mais importantes, mas compilação pode exigir correções de dependências, plugins nativos, pacotes/licenças e configuração Android. Não posso afirmar que o UBA aceitará o projeto sem ajustes.
+Na tentativa registrada como build 9 do target `default-android8`:
 
-## Caminho para testar no Build Automation
+1. O UBA clonou `MRLana69/compie` na branch `main` e identificou `2022.3.62f3`.
+2. Unity iniciou em Batch Mode, carregou o suporte Android e resolveu os 35 pacotes registrados.
+3. O processo Bee de compilação dos scripts concluiu com `ExitCode: 0`; o log contém milhares de avisos C# como `CS0169` e `CS0649`, mas não foi encontrado nenhum erro `error CS...`.
+4. Mais tarde, o wrapper do UBA registrou apenas `FATAL: Unity player export failed!` e `Build of 'default-android8' failed`.
 
-1. Extraia a pasta `ExportedProject/` e mantenha-a como raiz do repositório/projeto Unity.
-2. Abra-a primeiro no Unity `2020.3.30f1` e verifique o Package Manager, importação de assets, plugins Android e erros de compilação.
-3. Corrija dependências faltantes e configurações Android, então envie essa raiz para o pipeline UBA.
-4. Trate qualquer build gerado como uma reconstrução técnica incompleta; a lógica de gameplay original ainda precisará do projeto-fonte original ou de uma reimplementação.
+O log fornecido não contém a exceção interna nem a stack trace que expliquem a falha de exportação. Também não confirma a hipótese anterior de `NullReferenceException` no CIL Linker/ManagedStripped. A linha `FATAL` é o resumo do UBA, não a causa raiz. O erro real precisa ser obtido no Editor.log completo ou no build report/diagnostic artifacts do mesmo job.
 
-Para recuperar o jogo exatamente como publicado, a única fonte confiável é um backup do projeto original (código C#, Assets-fonte, cenas, prefabs, `.meta`, pacotes, configurações e integrações). O APK, mesmo com ferramentas de decompilação, não contém esses arquivos-fonte completos.
+O manifesto de artefatos da tentativa lista `Assembly-CSharp.dll` e vários plugins gerenciados, o que é consistente com a etapa de compilação de scripts ter produzido assemblies. Os avisos de campos não utilizados, por si só, não explicam a falha de exportação.
+
+## Diagnóstico adicionado
+
+Foi adicionado `Assets/Editor/RecoveryDiagnostics.cs`:
+
+- Menu Unity: **Tools → Recovery → Scan Missing Scripts**.
+- Também executa uma varredura não bloqueante no pré-build.
+- Examina as cenas habilitadas no Build Settings e os prefabs em `Assets/`.
+- Registra GameObjects com componentes MonoBehaviour ausentes, cenas de build ausentes, divergências de GUID/caminho e erros de leitura.
+- Grava `Library/RecoveryDiagnostics/missing-scripts-report.txt`.
+- Não apaga componentes, não reescreve cenas/prefabs e não tenta inventar scripts ou GUIDs.
+
+Esse relatório ajuda a identificar danos na reconstrução, mas não substitui o Editor.log completo nem prova que componentes ausentes sejam a causa da exportação falhar.
+
+## Próximos passos para a próxima tentativa
+
+1. Executar novamente o UBA usando a branch de diagnóstico e guardar o Editor.log completo e o build report, não apenas o resumo do wrapper.
+2. Abrir o relatório `Library/RecoveryDiagnostics/missing-scripts-report.txt` nos artefatos/cache do job.
+3. Localizar a primeira mensagem real de erro anterior a `Unity player export failed`; procurar especialmente falhas de IL2CPP, linker, Gradle, plugins nativos ou empacotamento Android.
+4. Só então aplicar uma correção direcionada. Não desativar stripping, trocar backend ou remover componentes indiscriminadamente sem que a stack trace indique essa necessidade.
+
+## Limitação da recuperação
+
+Os arquivos C# gerados pelo AssetRipper/Cpp2IL não preservam a lógica original do jogo. A análise documenta 71.878 definições de métodos mapeadas, mas métodos de gameplay aparecem com corpos vazios ou retornos padrão. Por exemplo, `ChallengeManager.cs` preserva estrutura e assinaturas, não o comportamento original.
+
+Mesmo que o projeto gere um APK, ele será uma reconstrução técnica incompleta e não equivalente ao jogo original. Para restaurar o comportamento fielmente, será necessário recuperar o projeto-fonte original ou reimplementar a lógica ausente a partir de especificações e evidências legítimas. O APK sozinho não contém os arquivos-fonte completos.
