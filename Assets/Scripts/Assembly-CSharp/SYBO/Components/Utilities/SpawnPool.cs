@@ -77,13 +77,10 @@ namespace SYBO.Components.Utilities
 		public Transform group { get; private set; }
 
 		// C# has no syntax for parameterized property 'Item'.
-		public Transform get_Item(int index)
+		public Transform this[int index]
 		{
-			return null;
-		}
-
-		public void set_Item(int index, Transform value)
-		{
+			get { return null; }
+			set { }
 		}
 
 		public int Count => 0;

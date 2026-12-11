@@ -127,7 +127,7 @@ namespace Kiloo.Common.Backend.Cloud
 
 		public int minimumSizeForCompression { get; set; }
 
-		public CompressionLevel compressionLevel { get; set; }
+		public Ionic.Zlib.CompressionLevel compressionLevel { get; set; }
 
 		public string kilooTag => null;
 

@@ -12,14 +12,10 @@ namespace SYBO.Components.Utilities
 
 		public int Count => 0;
 
-		// C# has no syntax for parameterized property 'Item'.
-		public Transform get_Item(string key)
+		public Transform this[string key]
 		{
-			return null;
-		}
-
-		public void set_Item(string key, Transform value)
-		{
+			get { return null; }
+			set { }
 		}
 
 		public ICollection<string> Keys => null;

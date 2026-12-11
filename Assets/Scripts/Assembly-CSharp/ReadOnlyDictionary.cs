@@ -6,24 +6,20 @@ public class ReadOnlyDictionary<TKey, TValue> : IDictionary<TKey, TValue>, IColl
 {
 	private readonly IDictionary<TKey, TValue> _dictionary;
 
-	// C# has no syntax for parameterized property 'System.Collections.Generic.IDictionary<TKey,TValue>.Item'.
-	TValue IDictionary<TKey, TValue>.get_Item(TKey key)
+	// Explicit IDictionary indexer retained from the recovered read-only wrapper.
+	TValue IDictionary<TKey, TValue>.this[TKey key]
 	{
-		return default;
-	}
-
-	void IDictionary<TKey, TValue>.set_Item(TKey key, TValue value)
-	{
+		get { return default; }
+		set { }
 	}
 
 	public ICollection<TKey> Keys => null;
 
 	public ICollection<TValue> Values => null;
 
-	// C# has no syntax for parameterized property 'Item'.
-	public TValue get_Item(TKey key)
+	public TValue this[TKey key]
 	{
-		return default;
+		get { return default; }
 	}
 
 	public int Count => 0;
