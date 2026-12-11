@@ -1,0 +1,14 @@
+using UnityEngine;
+
+namespace SYBO.Subway
+{
+	public class PerformanceLevelObjectDestroy : MonoBehaviour
+	{
+		[SerializeField]
+		private DeviceInfo.PerformanceLevel _minDevicePerformance;
+
+		private void Awake()
+		{
+		}
+	}
+}

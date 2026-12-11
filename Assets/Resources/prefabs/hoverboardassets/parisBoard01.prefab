@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: parisBoard01
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40a2a5f2f3786419cb30b409e5d95c4b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  customSets:
+  - ability: 8
+    baseModelPrefab: {fileID: 0}
+    modelPrefab: {fileID: 0}
+    VanityFxPrefab: {fileID: 1709254077376921, guid: 25f5b4356d9a7db49808815691c99809, type: 2}
+    VanityMenuFxPrefab: {fileID: 1709254077376921, guid: 74aae86d8183cf441a6c69c95d2cd015, type: 2}
+    useDefaultmodel: 0
+    useSuperSneakers: 0
+    ExtraFXPrefab: {fileID: 0}
+    ExtraMenuFXPrefab: {fileID: 0}
+  _serializedBoardId: parisBoard01
+  modelPrefab: {fileID: 1709254077376921, guid: 8e27080fc495c864d9cc0b38e98fd627, type: 2}
+  previewModelPrefab: {fileID: 0}

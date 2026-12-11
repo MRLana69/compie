@@ -1,0 +1,513 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class GlobalColors
+{
+	public const int COLOR_BUTTON_PRESSED_OFFSET = 30;
+
+	public static readonly Color32 AWARDS_NEW_STICKER_COLOR;
+
+	public static readonly Color32 AWARDS_COLLECTIBLE_STICKER_COLOR;
+
+	public static readonly Color32 TOP_RUN_STICKER_COLOR;
+
+	public static readonly Color32 GIFT_COLOR;
+
+	public static readonly Color32 GIFT_LABEL_COLOR;
+
+	public static readonly Color32 FOOTER_ME_COLOR;
+
+	private static readonly Color32 FOOTER_ME_COLOR_LIGHT;
+
+	private static readonly Color32 FOOTER_ME_COLOR_SELECTED;
+
+	public static readonly Color32 FOOTER_SHOP_COLOR;
+
+	private static readonly Color32 FOOTER_SHOP_COLOR_LIGHT;
+
+	private static readonly Color32 FOOTER_SHOP_COLOR_SELECTED;
+
+	public static readonly Color32 FOOTER_SOCIAL_COLOR;
+
+	private static readonly Color32 FOOTER_SOCIAL_COLOR_LIGHT;
+
+	private static readonly Color32 FOOTER_SOCIAL_COLOR_SELECTED;
+
+	public static readonly Color32 FOOTER_BACK_COLOR;
+
+	private static readonly Color32 FOOTER_BACK_COLOR_LIGHT;
+
+	public static readonly Color32 FOOTER_BIG_PLAY_RESUME_COLOR;
+
+	public static readonly Color32 FOOTER_BIG_WAIT_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_SPLASH_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_DESCRIPTION_BOX_JACKPOT_EVENT_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_DESCRIPTION_BOX_NORMAL_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_GLOW_DEFAULT_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_GLOW_JACKPOT_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_CATEGORY_DEFAULT_TITLE_LINE_1_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_CATEGORY_DEFAULT_TITLE_LINE_2_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_CATEGORY_DEFAULT_TIMER_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_CATEGORY_DEFAULT_TIMER_CONTENT_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_CATEGORY_VALENTINE_SPLASH_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_CATEGORY_VALENTINE_TITLE_LINE_1_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_CATEGORY_VALENTINE_TITLE_LINE_2_COLOR;
+
+	public static readonly Color32 EVENTS_POPUP_CATEGORY_VALENTINE_TIMER_COLOR;
+
+	public static readonly Color32 INACTIVE_HEADSTART_BUTTON_BACKGROUND_COLOR;
+
+	public static readonly Color32 INACTIVE_SCOREBOOSTER_BUTTON_BACKGROUND_COLOR;
+
+	public static readonly Color32 ACTIVE_HEADSTART_BUTTON_BACKGROUND_COLOR;
+
+	public static readonly Color32 ACTIVE_SCOREBOOSTER_BUTTON_BACKGROUND_COLOR;
+
+	public static readonly Color32 ACTIVE_HEADSTART_GEAR_BACKGROUND_COLOR;
+
+	public static readonly Color32 ACTIVE_HEADSTART_GEAR_COUNT_COLOR;
+
+	public static readonly Color32 ACTIVE_SCOREBOOSTER_GEAR_BACKGROUND_COLOR;
+
+	public static readonly Color32 ACTIVE_SCOREBOOSTER_GEAR_COUNT_COLOR;
+
+	public static readonly Color32 INACTIVE_GEAR_BACKGROUND_COLOR;
+
+	public static readonly Color32 INACTIVE_GEAR_COUNT_COLOR;
+
+	public static readonly Color32 INITIAL_GEAR_GLOW_COLOR;
+
+	public static readonly Color32 FINAL_GEAR_GLOW_COLOR;
+
+	public static readonly Color32 INITIAL_HEADSTART_BUTTON_GLOW_COLOR;
+
+	public static readonly Color32 FINAL_HEADSTART_BUTTON_GLOW_COLOR;
+
+	public static readonly Color32 PRIMARY_ACTION_COLOR;
+
+	private static readonly Color32 PRIMARY_ACTION_COLOR_LIGHT;
+
+	private static readonly Color32 PRIMARY_ACTION_COLOR_SELECTED;
+
+	public static readonly Color32 PRIMARY_ACTION_COLOR_UNAVAILABLE;
+
+	public static readonly Color32 COLOR_WHITE;
+
+	public static readonly Color32 COLOR_PRESSED;
+
+	public static readonly Color32 SECONDARY_ACTION_COLOR;
+
+	private static readonly Color32 SECONDARY_ACTION_COLOR_LIGHT;
+
+	public static readonly Color32 TERTIARY_ACTION_COLOR;
+
+	private static readonly Color32 TERTIARY_ACTION_COLOR_LIGHT;
+
+	private static readonly Color32 TERTIARY_ACTION_COLOR_SELECTED;
+
+	public static readonly Color32 TERTIARY_ACTION_COLOR_UNAVAILABLE;
+
+	public static readonly Color32 EXIT_COLOR;
+
+	private static readonly Color32 EXIT_COLOR_LIGHT;
+
+	public static readonly Color32 SEASONAL_COLOR_FILL_NORMAL;
+
+	public static readonly Color32 SEASONAL_COLOR_FILL_LIGHT;
+
+	public static readonly Color32 FACEBOOK_COLOR;
+
+	private static readonly Color32 FACEBOOK_COLOR_LIGHT;
+
+	public static readonly Color32 SOCIAL_GREY;
+
+	private static readonly Color32 SOCIAL_GRAY_OVERLAY;
+
+	public static readonly Color32 WEEKLYHUNT_CELEBRATION_TEXT_COLOR_STRIPED_BACKGROUND;
+
+	public static readonly Color32 WEEKLYHUNT_STRIPE_COLOR;
+
+	public static readonly Color32 WEEKLYHUNT_CELEBRATION_TEXT_COLOR;
+
+	public static readonly Color32 WEEKLYHUNT_CELEBRATION_TEXT_SHADOW_COLOR;
+
+	public static readonly Color32 CHARACTERS_CUSTOMIZATION_BASE_SKIN_FILL;
+
+	public static readonly Color32 CHARACTERS_CUSTOMIZATION_BASE_SKIN_ICON;
+
+	public static readonly Color32 HOVERBOARD_CUSTOMIZATION_BASE_SKIN_FILL;
+
+	public static readonly Color32 HOVERBOARD_CUSTOMIZATION_BASE_SKIN_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_HERO_SUPER_JUMP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_HERO_SUPER_JUMP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_HERO_TELEPORT_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_HERO_TELEPORT_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_STARBOARD_TRAIL_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_STARBOARD_TRAIL_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_STARBOARD_DOUBLE_JUMP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_STARBOARD_DOUBLE_JUMP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_GREAT_WHITE_SPEEDUP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_GREAT_WHITE_SPEEDUP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_GREAT_WHITE_GLIDER_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_GREAT_WHITE_GLIDER_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_SURF_BOARD_LOWRIDER_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_SURF_BOARD_LOWRIDER_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_SURF_BOARD_GLIDER_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_SURF_BOARD_GLIDER_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_MONSTER_SPEEDUP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_MONSTER_SPEEDUP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_MONSTER_JUMPER_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_MONSTER_JUMPER_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_FREESTYLER_DOUBLE_JUMP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_FREESTYLER_DOUBLE_JUMP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_FREESTYLER_SUPER_JUMP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_FREESTYLER_SUPER_JUMP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_MIAMI_PINK_TRAIL_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_MIAMI_PINK_TRAIL_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_MIAMI_SMOOTHDRIFT_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_MIAMI_SMOOTHDRIFT_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_SKULLFIRE_DOUBLE_JUMP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_SKULLFIRE_DOUBLE_JUMP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_SKULLFIRE_SPEEDUP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_SKULLFIRE_SPEEDUP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_ROME_ZAPSIDEWAYS_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_ROME_ZAPSIDEWAYS_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_ROME_SPEEDUP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_ROME_SPEEDUP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_LUMBERJACK_DOUBLE_JUMP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_LUMBERJACK_DOUBLE_JUMP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_LUMBERJACK_LOWRIDER_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_LUMBERJACK_LOWRIDER_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_LONDONBOARD01_TRAIL_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_LONDONBOARD01_TRAIL_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_LONDONBOARD01_SUPER_JUMP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_LONDONBOARD01_SUPER_JUMP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_CHICK_TRAIL_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_CHICK_TRAIL_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_CHICK_SPEEDUP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_CHICK_SPEEDUP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_VENICEBOARD02_GLIDER_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_VENICEBOARD02_GLIDER_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_SANFRANCISCOBOARD01_TRAIL_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_SANFRANCISCOBOARD01_TRAIL_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_HONGKONG_GLIDE_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_HONGKONG_GLIDE_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_BANGKOKBOARD01_TRAIL_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_BANGKOKBOARD01_TRAIL_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_ARABIABOARD01_TRAIL_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_ARABIABOARD01_TRAIL_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_CAIROBOARD02_SPEEDUP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_CAIROBOARD02_SPEEDUP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_CAIROBOARD02_GLIDER_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_CAIROBOARD02_GLIDER_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_MUMBAIBOARD02_SPEEDUP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_MUMBAIBOARD02_SPEEDUP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_MUMBAIBOARD02_ZAPSIDEWAYS_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_MUMBAIBOARD02_ZAPSIDEWAYS_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_STARTER_PACK_BOARD_01_MUSIC_TRAIL_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_STARTER_PACK_BOARD_01_MUSIC_TRAIL_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_MARRAKESHBOARD02_GLIDER_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_MARRAKESHBOARD02_GLIDER_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_MARRAKESHBOARD02_SUPER_JUMP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_MARRAKESHBOARD02_SUPER_JUMP_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_RIOBOARD03_SPARK_TRAIL_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_RIOBOARD03_SPARK_TRAIL_ICON;
+
+	public static readonly Color32 HOVERBOARD_THEME_RIOBOARD03_SUPER_SPEED_UP_FILL;
+
+	public static readonly Color32 HOVERBOARD_THEME_RIOBOARD03_SUPER_SPEED_UP_ICON;
+
+	public static readonly Color32 EVENTS_POPUP_STRIPES_JACKPOT;
+
+	public static readonly Color32 EVENTS_POPUP_STRIPES_NORMAL;
+
+	public static readonly Color32 COINS_ORIGINAL_COLOR;
+
+	public static readonly Color32 COINS_LIGHT_PURPLE;
+
+	public static readonly Color32 COINS_DARK_PURPLE;
+
+	public static readonly Color32 MULTIPLIER_LIGHT_PURPLE;
+
+	public static readonly Color32 MULTIPLIER_DARK_PURPLE;
+
+	public static readonly Color32 COUNTRY_POPUP_NORMAL_CELL_TEXT_COLOUR;
+
+	public static readonly Color32 COUNTRY_POPUP_SELECTED_CELL_TEXT_COLOUR;
+
+	public static readonly Color32 TOPRUN_ME_PLAYER_BACKGROUND_COLOUR;
+
+	public static readonly Color32 TOPRUN_NORMAL_PLAYER_TEXT_COLOUR;
+
+	public static readonly Color32 TOPRUN_POPUP_TEXT_BACKGROUND_PURPLE;
+
+	public static readonly Color32 TOPRUN_POPUP_DIAMOND_BACKGROUND;
+
+	public static readonly Color32 TOPRUN_POPUP_GOLD_BACKGROUND;
+
+	public static readonly Color32 TOPRUN_POPUP_SILVER_BACKGROUND;
+
+	public static readonly Color32 TOPRUN_POPUP_BRONZE_BACKGROUND;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_00_BACKGROUND_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_00_TITLE_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_00_TITLE_SHADOW_COLOUR;
+
+	public static readonly Color32 TOPRUN_PLAYER_BACKGOURD_00_DARK_COLOUR;
+
+	public static readonly Color32 TOPRUN_PLAYER_BACKGOURD_00_LIGHT_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_10_BACKGROUND_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_10_TITLE_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_10_TITLE_SHADOW_COLOUR;
+
+	public static readonly Color32 TOPRUN_PLAYER_BACKGOURD_10_DARK_COLOUR;
+
+	public static readonly Color32 TOPRUN_PLAYER_BACKGOURD_10_LIGHT_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_20_BACKGROUND_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_20_TITLE_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_20_TITLE_SHADOW_COLOUR;
+
+	public static readonly Color32 TOPRUN_PLAYER_BACKGOURD_20_DARK_COLOUR;
+
+	public static readonly Color32 TOPRUN_PLAYER_BACKGOURD_20_LIGHT_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_30_BACKGROUND_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_30_TITLE_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_30_TITLE_SHADOW_COLOUR;
+
+	public static readonly Color32 TOPRUN_PLAYER_BACKGOURD_30_DARK_COLOUR;
+
+	public static readonly Color32 TOPRUN_PLAYER_BACKGOURD_30_LIGHT_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_40_BACKGROUND_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_40_TITLE_COLOUR;
+
+	public static readonly Color32 TOPRUN_RANK_HEADER_40_TITLE_SHADOW_COLOUR;
+
+	public static readonly Color32 TOPRUN_PLAYER_BACKGOURD_40_DARK_COLOUR;
+
+	public static readonly Color32 TOPRUN_PLAYER_BACKGOURD_40_LIGHT_COLOUR;
+
+	public static readonly Color32 CHARACTERWORDEVENT_CELEBRATION_BLUE;
+
+	public static readonly Color32 CHARACTERWORDEVENT_CELEBRATION_WHITE;
+
+	public static readonly Color32 CHARACTERWORDEVENT_CELEBRATION_BLUESHADOW;
+
+	public static readonly Color32 CHARACTERWORDEVENT_CELEBRATION_WHITESHADOW;
+
+	public static readonly Color32 CHARACTERWORDEVENT_POPUP_NAME_ACTIVE;
+
+	public static readonly Color32 CHARACTERWORDEVENT_POPUP_NAME_INACTIVE;
+
+	public static readonly Color32 CHARACTERWORDEVENT_POPUP_NAME_SHADOW_ACTIVE;
+
+	public static readonly Color32 CHARACTERWORDEVENT_POPUP_NAME_SHADOW_INACTIVE;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_TITLE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_TITLE_COLOR_SHADOW;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_DESCRIPTION1_ACTIVE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_DESCRIPTION1_ACTIVE_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_DESCRIPTION1_INACTIVE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_DESCRIPTION1_INACTIVE_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_PRICE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_PRICE_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_LIMITED_TIME_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_LIMITED_TIME_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_DESCRIPTION2_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_DESCRIPTION2_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_LINE_THROUGH_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_BUTTON_LINE_THROUGH_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_STICKER_LABEL_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_WINTER_HOLIDAY_STICKER_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_TITLE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_TITLE_COLOR_SHADOW;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_DESCRIPTION1_ACTIVE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_DESCRIPTION1_ACTIVE_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_DESCRIPTION1_INACTIVE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_DESCRIPTION1_INACTIVE_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_PRICE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_PRICE_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_LIMITED_TIME_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_LIMITED_TIME_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_DESCRIPTION2_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_DESCRIPTION2_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_LINE_THROUGH_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_BUTTON_LINE_THROUGH_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_STICKER_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_NEW_YEAR_STICKER_LABEL_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_TITLE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_TITLE_COLOR_SHADOW;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_DESCRIPTION1_ACTIVE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_DESCRIPTION1_ACTIVE_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_DESCRIPTION1_INACTIVE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_DESCRIPTION1_INACTIVE_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_PRICE_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_PRICE_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_LIMITED_TIME_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_LIMITED_TIME_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_DESCRIPTION2_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_DESCRIPTION2_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_LINE_THROUGH_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_BUTTON_LINE_THROUGH_SHADOW_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_STICKER_COLOR;
+
+	public static readonly Color32 SPECIAL_DISCOUNT_BLACK_FRIDAY_STICKER_LABEL_COLOR;
+
+	public static readonly Color32 FIRST_PURCHASE_BONUS_BREADCRUMP_BUBBLE_COLOR;
+
+	public static readonly Dictionary<UIButtonOverlayOff.ButtonType, ButtonColorScheme> buttonColorData;
+
+	public static Color ApplyButtonPressColorOffset(Color32 col)
+	{
+		return default;
+	}
+
+	public static ButtonColorScheme GetButtonColorScheme(UIButtonOverlayOff.ButtonType buttonType, GameObject gameObject)
+	{
+		return default;
+	}
+}
