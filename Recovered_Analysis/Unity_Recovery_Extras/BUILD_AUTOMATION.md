@@ -26,7 +26,7 @@ Na tentativa registrada como build 9 do target `default-android8`:
 3. O processo Bee de compilação dos scripts concluiu com `ExitCode: 0`; o log contém milhares de avisos C# como `CS0169` e `CS0649`, mas não foi encontrado nenhum erro `error CS...`.
 4. Mais tarde, o wrapper do UBA registrou apenas `FATAL: Unity player export failed!` e `Build of 'default-android8' failed`.
 
-O log fornecido não contém a exceção interna nem a stack trace que expliquem a falha de exportação. Também não confirma a hipótese anterior de `NullReferenceException` no CIL Linker/ManagedStripped. A linha `FATAL` é o resumo do UBA, não a causa raiz. O erro real precisa ser obtido no Editor.log completo ou no build report/diagnostic artifacts do mesmo job.
+Este trecho descreve a tentativa 9. A tentativa 11 (`default-android8`, 2026-12-11) tem a stack trace completa; ver a seção seguinte. A linha `FATAL` é só o resumo do UBA.
 
 O manifesto de artefatos da tentativa lista `Assembly-CSharp.dll` e vários plugins gerenciados, o que é consistente com a etapa de compilação de scripts ter produzido assemblies. Os avisos de campos não utilizados, por si só, não explicam a falha de exportação.
 
@@ -55,3 +55,23 @@ Esse relatório ajuda a identificar danos na reconstrução, mas não substitui 
 Os arquivos C# gerados pelo AssetRipper/Cpp2IL não preservam a lógica original do jogo. A análise documenta 71.878 definições de métodos mapeadas, mas métodos de gameplay aparecem com corpos vazios ou retornos padrão. Por exemplo, `ChallengeManager.cs` preserva estrutura e assinaturas, não o comportamento original.
 
 Mesmo que o projeto gere um APK, ele será uma reconstrução técnica incompleta e não equivalente ao jogo original. Para restaurar o comportamento fielmente, será necessário recuperar o projeto-fonte original ou reimplementar a lógica ausente a partir de especificações e evidências legítimas. O APK sozinho não contém os arquivos-fonte completos.
+
+## Tentativa 11 (`default-android8`, 2026-12-11): causa e correções
+
+O log traz o erro real. Há duas falhas que travam o build:
+
+1. **CIL Linker com `NullReferenceException` em `ResolveFromAssemblyStep.ProcessExecutable`** (ManagedStripped, exit code 1).
+   Causa provável: as 63 DLLs que já estavam em `Assets/Plugins` (cópias do APK) não tinham o flag `IMAGE_FILE_DLL` (0x2000) no cabeçalho COFF. Com subsystem Console e sem entry point, o Cecil as classifica como executáveis, e o linker tenta ler um entry point que não existe.
+   Correção: flag 0x2000 ligada nas 64 DLLs de `Assets/` (inclusive a TMP restaurada). `Newtonsoft.Json.dll` tem strong name; alterar o cabeçalho muda o hash, mas Mono/IL2CPP não validam essa assinatura.
+
+2. **`Player export failed. Reason: Script attached to 'BoardValueText' ... is missing`** (1.097 avisos no log).
+   - 2.478 componentes TMP (`TextMeshProUGUI`, `TMP_InputField`, `TMP_Dropdown`, `TMP_Settings`, `TMP_StyleSheet`, `TMP_FontAsset`) apontavam para o GUID `67dfb1fd…`. Esse é o GUID da DLL `Unity.TextMeshPro.dll` do APK: os `fileID` são hashes por classe, o mesmo padrão usado pelos 383 componentes de UI que referenciam `UnityEngine.UI.dll` (GUID `d3e719b5…`) e nenhum referencia o pacote uGUI.
+   Correção: `Assets/Plugins/Unity.TextMeshPro.dll` restaurada com esse GUID (cópia idêntica de `assetripper_primary_content/Assemblies/`). `com.unity.textmeshpro` saiu de `Packages/manifest.json`, porque dois assemblies `Unity.TextMeshPro` causam conflito. `UnityEngine.UI.dll` passou a carregar também no Editor, já que o uGUI do pacote saiu junto.
+   - 22 scripts de debug (`DebugSettings`, `DebugSpawnSettings`, `DebugAchievementsSettings`, toggles de debug) não existem no repositório. Os GUIDs não aparecem em nenhum `.meta` nem na árvore recuperada. 32 componentes órfãos foram removidos de 5 prefabs de debug, e referências a eles viraram `{fileID: 0}`. O menu de debug desses prefabs perde esses comportamentos. Para recuperá-los, é preciso extrair as classes do APK e apontar o GUID original.
+   - 883 `.cs` estavam sem `.meta`. A Unity gera GUIDs novos a cada importação, e isso quebra referências. Agora todos têm `.meta` com GUID fixo.
+
+**Não verificado:** não há Unity Editor neste ambiente. As correções foram checadas por análise estática: GUIDs de scripts resolvidos (0 não resolvidos), DLLs com flag de library, YAML dos prefabs editados sem referências pendentes. Um build de verdade ainda precisa ser rodado no UBA.
+
+**Ainda aberto:** o log avisa `Loading addressable methods: Failed`. O pacote `com.unity.addressables` não está no manifest, e não foi adicionado porque a versão não pode ser confirmada a partir do repositório. Se o próximo log reclamar do Addressables, a versão precisa ser escolhida para 2022.3.
+
+**Próximo passo:** rodar o UBA de novo e guardar o Editor.log completo, não só o resumo do wrapper.

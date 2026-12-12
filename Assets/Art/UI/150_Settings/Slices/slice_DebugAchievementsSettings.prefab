@@ -9,7 +9,6 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   m_Component:
   - component: {fileID: 4094320201520353}
-  - component: {fileID: 114026196548002408}
   m_Layer: 5
   m_Name: slice_DebugAchievementsSettings
   m_TagString: Untagged
@@ -1346,27 +1345,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
---- !u!114 &114026196548002408
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1709254077376921}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ac85fdfa7b4999d4c32ac3ac6bd784db, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
-  _sliceName: slice_DebugAchievementsSettings
-  _cameraList:
-  - {fileID: 20384403120170545}
-  _animationTargets: {fileID: 114580109562975512}
-  Index: 0
-  _togglePrefab: {fileID: 114044625135789424, guid: 66cd8d76b9879dd43bf17501a1f2b6a0, type: 2}
-  _toggleRoot: {fileID: 224947810564538834}
-  _selectButton: {fileID: 114055535033279528}
-  _deselectButton: {fileID: 114231676679060417}
 --- !u!4 &4572839542275309
 Transform:
   m_ObjectHideFlags: 0
@@ -3829,7 +3807,7 @@ MonoBehaviour:
           m_StringArgument:
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 114026196548002408}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName:
         m_MethodName: Close
         m_Mode: 1
