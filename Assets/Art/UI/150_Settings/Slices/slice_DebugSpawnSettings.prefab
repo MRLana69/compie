@@ -9,7 +9,6 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   m_Component:
   - component: {fileID: 4924050743934937}
-  - component: {fileID: 114215879266689626}
   m_Layer: 5
   m_Name: slice_DebugSpawnSettings
   m_TagString: Untagged
@@ -1258,25 +1257,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
---- !u!114 &114215879266689626
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1709254077376921}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e4089a091178121bf7330cb932b57ac8, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
-  _sliceName: slice_DebugSpawnSettings
-  _cameraList:
-  - {fileID: 20743393880019028}
-  _animationTargets: {fileID: 114016782227057731}
-  Index: 0
-  _spawnTogglePrefab: {fileID: 114709867586078768, guid: 645a7b04f444328419726820a7f4a9c8, type: 2}
-  _toggleRoot: {fileID: 224947810564538834}
 --- !u!4 &4689364072382846
 Transform:
   m_ObjectHideFlags: 0
@@ -4944,7 +4924,7 @@ MonoBehaviour:
   OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 114215879266689626}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName:
         m_MethodName: ApplySettings
         m_Mode: 1

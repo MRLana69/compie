@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 224587765826080250}
   - component: {fileID: 114709867586078768}
-  - component: {fileID: 114044625135789424}
   m_Layer: 5
   m_Name: widget_DebugItemToggle
   m_TagString: Untagged
@@ -203,20 +202,6 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
---- !u!114 &114044625135789424
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1709254077376921}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b52d374cc0114fa2cfd99461b181ea3f, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
-  _nameText: {fileID: 114587397909062814}
-  _toggleButton: {fileID: 114705390221481576}
 --- !u!224 &224589667821646929
 RectTransform:
   m_ObjectHideFlags: 0
@@ -312,7 +297,7 @@ MonoBehaviour:
   OnToggle:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 114044625135789424}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName:
         m_MethodName: Toggle
         m_Mode: 1
