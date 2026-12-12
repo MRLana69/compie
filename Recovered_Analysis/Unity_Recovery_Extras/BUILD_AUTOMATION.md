@@ -75,3 +75,10 @@ O log traz o erro real. Há duas falhas que travam o build:
 **Ainda aberto:** o log avisa `Loading addressable methods: Failed`. O pacote `com.unity.addressables` não está no manifest, e não foi adicionado porque a versão não pode ser confirmada a partir do repositório. Se o próximo log reclamar do Addressables, a versão precisa ser escolhida para 2022.3.
 
 **Próximo passo:** rodar o UBA de novo e guardar o Editor.log completo, não só o resumo do wrapper.
+
+## Tentativa 13 (`default-android8`, 2026-12-12): TextCoreModule
+
+- O NRE do CIL Linker sumiu. O build agora passa do ManagedStripped e falha com `ILLink: error IL1999: Failed to resolve type TMPro.TMP_SpriteGlyph in assembly Unity.TextMeshPro`. Isso confirma que a correção do flag de DLL resolveu a primeira falha.
+- Causa da falha nova: a `Unity.TextMeshPro.dll` restaurada referencia `UnityEngine.TextCoreModule`, que não resolve com a lista de pacotes atual (`Unable to resolve reference 'UnityEngine.TextCoreModule'`). Sem o assembly TMP, o `Assembly-CSharp` não carrega ("Reference has errors 'Unity.TextMeshPro'"), e aparecem os missing scripts de `Bootstrap.unity` (`App`, `BootstrapsLoader`, `SafeAreaProvider`). Esses são todos scripts do `Assembly-CSharp`, então devem sumir junto com o TMP.
+- Comparando com a tentativa 11, a única diferença nos pacotes resolvidos é `com.unity.ugui@1.0.0` (e `com.unity.textmeshpro@3.0.6`, que não pode coexistir com a DLL restaurada). Por isso o `com.unity.ugui@1.0.0` voltou ao manifest, e o `UnityEngine.UI.dll` voltou a `Editor: enabled 0`, como estava no repositório original, para não duplicar o uGUI no Editor.
+- Hipótese, não confirmada: o TextCore entra via ugui. Se a próxima tentativa ainda reclamar de `UnityEngine.TextCoreModule`, o próximo passo é inspecionar quais pacotes do `Library/PackageCache` referenciam esse módulo.
