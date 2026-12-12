@@ -104,3 +104,15 @@ O log traz o erro real. Há duas falhas que travam o build:
 
 - Verificação estática: todo GUID de script resolve (38526 refs do repo, 2574 do pacote), e o diff altera só linhas de referência.
 - Não verificado: sem Unity Editor. Se o UBA reclamar de novo, o próximo passo é o `Loading addressable methods: Failed` (`com.unity.addressables` não está no manifest).
+
+## Tentativa 15 (default-android8, 2026-12-12): TMP passa, linker falha no Firebase
+
+- O TMP carregou: nenhum `Unable to resolve`, nenhum `will not be loaded`, nenhum missing script. O linker avançou até o nó 114/310 (tentativa 14 parou no 104/308).
+- Erro atual: `ILLink: error IL1005` em `Firebase.AppUtilPINVOKE.SWIGExceptionHelper.SWIGRegisterExceptionCallbacks_AppUtil` (assembly `Firebase.App.dll`), com `System.NullReferenceException` em `MarkStep.ProcessInteropMethod`. ExitCode 3.
+- A linha `Player export failed. Reason: ... IntInterval.cs ... CS0414` é só um warning que o wrapper capturou. A causa real é o linker.
+- Não é regressão do TMP. O `Firebase.App.dll` entrou no repo pela PR #2 (commit `1bd5b79a`) e nunca tinha passado do linker; os erros anteriores escondiam isso.
+- O DLL não está truncado: `Invoke`, `BeginInvoke`, `EndInvoke` e os tipos SWIG estão presentes, e o código-fonte recuperado bate com ele.
+- Suspeita: os DLLs do Firebase no repo não são os originais do SDK. O `Firebase.App.dll` original vem com characteristics `0x0022` (EXE, subsystem console), enquanto DLL compilada por csc/Unity sai como `0x2022`. A mudança de flag da tentativa 11 só trocou o NRE anterior (`ResolveFromAssemblyStep.ProcessExecutable`) por este.
+- Não confirmado: a causa exata do NRE no linker.
+- Próximo passo: substituir `Assets/Plugins/Firebase.*.dll` pelos DLLs oficiais do Firebase Unity SDK na mesma versão que o projeto usa. Alternativa de teste: Managed Stripping Level = Disabled no Android. Pode não pular o linker, e não foi testada.
+- Não verificado no Unity Editor.
