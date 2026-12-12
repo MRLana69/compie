@@ -82,3 +82,25 @@ O log traz o erro real. Há duas falhas que travam o build:
 - Causa da falha nova: a `Unity.TextMeshPro.dll` restaurada referencia `UnityEngine.TextCoreModule`, que não resolve com a lista de pacotes atual (`Unable to resolve reference 'UnityEngine.TextCoreModule'`). Sem o assembly TMP, o `Assembly-CSharp` não carrega ("Reference has errors 'Unity.TextMeshPro'"), e aparecem os missing scripts de `Bootstrap.unity` (`App`, `BootstrapsLoader`, `SafeAreaProvider`). Esses são todos scripts do `Assembly-CSharp`, então devem sumir junto com o TMP.
 - Comparando com a tentativa 11, a única diferença nos pacotes resolvidos é `com.unity.ugui@1.0.0` (e `com.unity.textmeshpro@3.0.6`, que não pode coexistir com a DLL restaurada). Por isso o `com.unity.ugui@1.0.0` voltou ao manifest, e o `UnityEngine.UI.dll` voltou a `Editor: enabled 0`, como estava no repositório original, para não duplicar o uGUI no Editor.
 - Hipótese, não confirmada: o TextCore entra via ugui. Se a próxima tentativa ainda reclamar de `UnityEngine.TextCoreModule`, o próximo passo é inspecionar quais pacotes do `Library/PackageCache` referenciam esse módulo.
+
+## Tentativa 14 (default-android8, 2026-12-12): TMP remapeado para o pacote
+
+- NRE do linker (tentativa 11): continua resolvido.
+- Erro restante: `Unable to resolve reference 'UnityEngine.TextCoreModule'` na `Unity.TextMeshPro.dll` legada. Sem ela carregar, o linker falha em `TMPro.TMP_SpriteGlyph` (IL1999) e o `Assembly-CSharp` não carrega junto. O módulo `UnityEngine.TextCoreModule` não existe no 2022.3.62f3; só existem `UnityEngine.TextCoreTextEngineModule` e `UnityEngine.TextCoreFontEngineModule`.
+- A hipótese da tentativa 13 (TextCore vindo do ugui) está descartada: o log 14 repete o erro com o ugui no manifest.
+- Correção: removida a DLL legada e o `.meta`; `com.unity.textmeshpro@3.0.6` voltou ao manifest. As 2574 referências que apontavam pro GUID `67dfb1fd…` (a DLL removida) foram trocadas pelos GUIDs dos scripts do pacote, com `fileID: 11500000`. Isso fecha o que a PR #2 deixou pela metade: o pacote estava no manifest, mas as cenas continuavam apontando pra DLL, e daí os missing scripts.
+- GUIDs dos scripts: tirados do log da tentativa 11, que importou o pacote 3.0.6 (`Start importing Packages/com.unity.textmeshpro/... using Guid(...)`). Não foi possível consultar o repo upstream.
+- fileID → classe: feito pelo conjunto de campos serializados de cada bloco, porque o fileID de script vindo de DLL não é o nome da classe.
+
+| fileID | Classe | Refs |
+|---|---|---|
+| 1453722849 | TextMeshProUGUI | 2543 (2447 em prefab/asset + 96 em `.anim`) |
+| 1908110080 | TMP_SubMeshUI | 6 |
+| 1148083418 | TMP_Dropdown | 12 |
+| -1620774994 | TMP_InputField | 2 |
+| -667331979 | TMP_FontAsset | 9 |
+| -395462249 | TMP_Settings | 1 |
+| -1936749209 | TMP_StyleSheet | 1 |
+
+- Verificação estática: todo GUID de script resolve (38526 refs do repo, 2574 do pacote), e o diff altera só linhas de referência.
+- Não verificado: sem Unity Editor. Se o UBA reclamar de novo, o próximo passo é o `Loading addressable methods: Failed` (`com.unity.addressables` não está no manifest).
